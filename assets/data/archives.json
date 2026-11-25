@@ -66,6 +66,15 @@
     "location": "50.10954574895396, 8.678540083580799"
   },
   {
+    "id": "ARC:BE_IMEP",
+    "name": "Institut Royal Supérieur de Musique et de Pédagogie",
+    "short_name": "IMEP",
+    "country": "Belgium",
+    "city": "Namur",
+    "url": "https://www.imep.be/mediatheque/",
+    "location": "50.465064448520366, 4.846767867655107"
+  },
+  {
     "id": "ARC:BE_KBR",
     "name": "Koninklijke Bibliotheek van België",
     "country": "Belgium",

@@ -7069,6 +7069,42 @@
     "date_modified": "2025-1-29"
   },
   {
+    "id": "CON:1939_04_03a",
+    "title": "Concert Spirituel",
+    "year": 1939,
+    "month": 4,
+    "day": 3,
+    "date": "3 April 1939",
+    "ensemble": "Lundis littéraires et artistiques du Collège Saint-Jean Berchmans; L'A Cappella Van de Velde",
+    "location": "Salle de la Rotonde, Palais des Beaux-Arts",
+    "city": "Brussels",
+    "country": "Belgium",
+    "google_maps_url": "https://maps.app.goo.gl/9mpNHgwHLfxsVM6k9",
+    "latitude": 50.84420954154327,
+    "longitude": 4.360029611113083,
+    "introduction": [
+      {
+        "id": "PER:R_P_Daubresse",
+        "name": "R P Daubresse"
+      }
+    ],
+    "direction": [
+      {
+        "id": "PER:Eugeen_van_de_Velde",
+        "name": "Eugeen van de Velde"
+      }
+    ],
+    "performers": [],
+    "archive_ids": [
+      "ARC:BE_IMEP"
+    ],
+    "signature": "Fonds Franz Mertens",
+    "image_permissions": "yes",
+    "image_source": "ARC:BE_IMEP",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1939_04_03a.pdf",
+    "date_added": "2026-11-24"
+  },
+  {
     "id": "CON:1939_06_17a",
     "title": "Concert du samedi 17 juin",
     "year": 1939,
@@ -7928,6 +7964,52 @@
     "date_added": "2025-3-7"
   },
   {
+    "id": "CON:1941_05_01a",
+    "title": "Musique de chambre, cinquième séance",
+    "year": 1941,
+    "month": 5,
+    "day": 1,
+    "date": "1 May 1941",
+    "ensemble": "Quatuor Vocal de Bruxelles",
+    "city": "Brussels",
+    "country": "Belgium",
+    "google_maps_url": "https://maps.app.goo.gl/AYBg8CpJHtVugdqM8",
+    "latitude": 50.848396209856624,
+    "longitude": 4.351040200924536,
+    "introduction": [],
+    "direction": [],
+    "performers": [
+      {
+        "id": "PER:Mariette_Martin-Metten",
+        "name": "Mariette Martin-Metten",
+        "role": "soprano"
+      },
+      {
+        "id": "PER:Yetty_Martens",
+        "name": "Yetty Martens",
+        "role": "alto"
+      },
+      {
+        "id": "PER:Franz_Mertens",
+        "name": "Franz Mertens",
+        "role": "tenor"
+      },
+      {
+        "id": "PER:Rene_Mazy",
+        "name": "Rene Mazy",
+        "role": "bass"
+      }
+    ],
+    "archive_ids": [
+      "ARC:BE_IMEP"
+    ],
+    "signature": "Fonds Franz Mertens",
+    "image_permissions": "yes",
+    "image_source": "ARC:BE_IMEP",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1941_05_01a.pdf",
+    "date_added": "2026-11-24"
+  },
+  {
     "id": "CON:1941_05_06a",
     "title": "Het Nederlands Kamerkoor",
     "year": 1941,
@@ -8074,14 +8156,16 @@
       }
     ],
     "archive_ids": [
-      "ARC:BE_KBR"
+      "ARC:BE_KBR",
+      "ARC:BE_IMEP"
     ],
-    "signature": "Fonds Paul Collaer, Mus. ms. 3970, Box Programmes de Concerts / Société Privé de Musique de Chambre 1942–1943, 1943–1944, 1944–1945 / Société de Musique Ancienne, 1935–1936, 1941, 1942",
+    "signature": "Fonds Paul Collaer, Mus. ms. 3970, Box Programmes de Concerts / Société Privé de Musique de Chambre 1942–1943, 1943–1944, 1944–1945 / Société de Musique Ancienne, 1935–1936, 1941, 1942; Fonds Franz Mertens",
     "image_permissions": "yes",
     "image_source": "ARC:BE_KBR",
     "externally_hosted_image": "https://uurl.kbr.be/2365714",
     "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1941_05_15a.pdf",
-    "date_added": "2026-7-1"
+    "date_added": "2026-7-1",
+    "date_modified": "2026-11-23"
   },
   {
     "id": "CON:1941_05_17a",
@@ -8511,6 +8595,52 @@
     "date_added": "2025-2-27"
   },
   {
+    "id": "CON:1941_10_07a",
+    "title": "1er Concert",
+    "year": 1941,
+    "month": 10,
+    "day": 7,
+    "date": "7 October 1941",
+    "ensemble": "Société Philharmonique de Bruxelles, Série des douze Concerts de Musique de Chambre; Quatuor Vocal de Bruxelles",
+    "city": "Brussels",
+    "country": "Belgium",
+    "google_maps_url": "https://maps.app.goo.gl/AYBg8CpJHtVugdqM8",
+    "latitude": 50.848396209856624,
+    "longitude": 4.351040200924536,
+    "introduction": [],
+    "direction": [],
+    "performers": [
+      {
+        "id": "PER:Mariette_Martin-Metten",
+        "name": "Mariette Martin-Metten",
+        "role": "soprano"
+      },
+      {
+        "id": "PER:Yetty_Martens",
+        "name": "Yetty Martens",
+        "role": "alto"
+      },
+      {
+        "id": "PER:Franz_Mertens",
+        "name": "Franz Mertens",
+        "role": "tenor"
+      },
+      {
+        "id": "PER:Rene_Mazy",
+        "name": "Rene Mazy",
+        "role": "bass"
+      }
+    ],
+    "archive_ids": [
+      "ARC:BE_IMEP"
+    ],
+    "signature": "Fonds Franz Mertens",
+    "image_permissions": "yes",
+    "image_source": "ARC:BE_IMEP",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1941_10_07a.pdf",
+    "date_added": "2026-11-24"
+  },
+  {
     "id": "CON:1941_12_08a",
     "title": "[Program of Mediaeval Music]",
     "year": 1941,
@@ -8762,13 +8892,15 @@
     ],
     "archive_ids": [
       "ARC:BE_CRB",
-      "ARC:BE_KBR"
+      "ARC:BE_KBR",
+      "ARC:BE_IMEP"
     ],
-    "signature": "Fonds Emma Piel, CR-04514/98; Fonds Paul Collaer, Mus. ms. 3970, Box Fonds Paul Collaer (Pro Arte & autres), Conservatoire Royal de Bruxelles, Conservertoire Royal de Bruxelles 1942, Concerts du Mercredi",
+    "signature": "Fonds Emma Piel, CR-04514/98; Fonds Paul Collaer, Mus. ms. 3970, Box Fonds Paul Collaer (Pro Arte & autres), Conservatoire Royal de Bruxelles, Conservertoire Royal de Bruxelles 1942, Concerts du Mercredi; Fonds Franz Mertens",
     "image_permissions": "yes",
     "image_source": "ARC:BE_CRB",
     "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1942_05_02a.pdf",
-    "date_added": "2025-4-24"
+    "date_added": "2025-4-24",
+    "date_modified": "2026-11-23"
   },
   {
     "id": "CON:1942_06_26a",
@@ -8970,6 +9102,133 @@
     "date_modified": "2025-1-29"
   },
   {
+    "id": "CON:1942_09_27a",
+    "title": "Orfeo de Monteverdi",
+    "year": 1942,
+    "month": 9,
+    "day": 27,
+    "date": "27 September 1942",
+    "ensemble": "Oeuvre des Artistes; Société de Musique Ancienne de Bruxelles",
+    "location": "Salle du Conservatoire Royal de Liège",
+    "city": "Liège",
+    "country": "Belgium",
+    "google_maps_url": "https://maps.app.goo.gl/4aYo8EzcdgEPrWat6",
+    "latitude": 50.635491505130695,
+    "longitude": 5.570703657864843,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:Paul_Collaer",
+        "name": "Paul Collaer"
+      }
+    ],
+    "performers": [
+      {
+        "id": "PER:Mariette_Martin-Metten",
+        "name": "Mariette Martin-Metten",
+        "role": "La Musique and soloist"
+      },
+      {
+        "id": "PER:Frederic_Anspach",
+        "name": "Frederic Anspach",
+        "role": "Orphée"
+      },
+      {
+        "id": "PER:Germaine_Teugels",
+        "name": "Germaine Teugels",
+        "role": "Eurydice"
+      },
+      {
+        "id": "PER:Georgette_Closson",
+        "name": "Georgette Closson",
+        "role": "soloist"
+      },
+      {
+        "id": "PER:Lina_Pollard",
+        "name": "Lina Pollard",
+        "role": "L'Espérance and soloist"
+      },
+      {
+        "id": "PER:Rene_Letroye",
+        "name": "Rene Letroye",
+        "role": "soloist"
+      },
+      {
+        "id": "PER:Jules_Daems",
+        "name": "Jules Daems",
+        "role": "Apollon and soloist"
+      },
+      {
+        "id": "PER:Franz_Mertens",
+        "name": "Franz Mertens",
+        "role": "soloist"
+      },
+      {
+        "id": "PER:Gilbert_Warnant",
+        "name": "Gilbert Warnant",
+        "role": "soloist"
+      },
+      {
+        "id": "PER:Lydia_Sariban",
+        "name": "Lydia Sariban",
+        "role": "La Messagère and Proserpine"
+      },
+      {
+        "id": "PER:Maurice_de_Groote",
+        "name": "Maurice de Groote",
+        "role": "Caron and Pluton"
+      },
+      {
+        "id": "PER:Pierre_De_Groote",
+        "name": "Pierre De Groote",
+        "role": "violin"
+      },
+      {
+        "id": "PER:Louis_Logie",
+        "name": "Louis Logie",
+        "role": "tenor violin"
+      },
+      {
+        "id": "PER:Lucien_De_Groote",
+        "name": "Lucien De Groote",
+        "role": "viola da gamba"
+      },
+      {
+        "id": "PER:Helene_de_Groote",
+        "name": "Helene de Groote",
+        "role": "chitarrone"
+      },
+      {
+        "id": "PER:Juliette_Bernier",
+        "name": "Juliette Bernier",
+        "role": "harp"
+      },
+      {
+        "id": "PER:Rachel_Linden-Thauvoye",
+        "name": "Rachel Linden-Thauvoye",
+        "role": "harpsichord"
+      },
+      {
+        "id": "PER:Charles_Hens",
+        "name": "Charles Hens",
+        "role": "organ"
+      },
+      {
+        "id": "PER:Fernand_Fontyn",
+        "name": "Fernand Fontyn",
+        "role": "contrabass viol"
+      }
+    ],
+    "archive_ids": [
+      "ARC:BE_IMEP"
+    ],
+    "signature": "Fonds Franz Mertens",
+    "image_permissions": "yes",
+    "image_source": "ARC:BE_IMEP",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1942_09_27a.pdf",
+    "date_added": "2026-11-24"
+  },
+  {
     "id": "CON:1942_12_06a",
     "title": "[Chorus and Instrumental Ensembles]",
     "year": 1942,
@@ -9001,6 +9260,127 @@
     "image_permissions": "no",
     "date_added": "2025-1-23",
     "date_modified": "2025-1-30"
+  },
+  {
+    "id": "CON:1942_12_16a",
+    "title": "Deuxieme Concert",
+    "year": 1942,
+    "month": 12,
+    "day": 16,
+    "date": "16 December 1942",
+    "ensemble": "Société Privée de Musique de Chambre",
+    "city": "Brussels",
+    "country": "Belgium",
+    "google_maps_url": "https://maps.app.goo.gl/AYBg8CpJHtVugdqM8",
+    "latitude": 50.848396209856624,
+    "longitude": 4.351040200924536,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:Paul_Collaer",
+        "name": "Paul Collaer"
+      }
+    ],
+    "performers": [
+      {
+        "id": "PER:Lydia_Sariban",
+        "name": "Lydia Sariban",
+        "role": "soprano"
+      },
+      {
+        "id": "PER:Germaine_Teugels",
+        "name": "Germaine Teugels",
+        "role": "soprano"
+      },
+      {
+        "id": "PER:Lina_Pollard",
+        "name": "Lina Pollard",
+        "role": "contralto"
+      },
+      {
+        "id": "PER:Frederic_Anspach",
+        "name": "Frederic Anspach",
+        "role": "tenor"
+      },
+      {
+        "id": "PER:Franz_Mertens",
+        "name": "Franz Mertens",
+        "role": "tenor"
+      },
+      {
+        "id": "PER:Maurice_de_Groote",
+        "name": "Maurice de Groote",
+        "role": "bass"
+      },
+      {
+        "id": "PER:Charles_Hens",
+        "name": "Charles Hens",
+        "role": "organ"
+      },
+      {
+        "id": "PER:Pierre_De_Groote",
+        "name": "Pierre De Groote",
+        "role": "violin"
+      },
+      {
+        "id": "PER:Georges_Maes",
+        "name": "Georges Maes",
+        "role": "violin"
+      },
+      {
+        "id": "PER:Louis_Logie",
+        "name": "Louis Logie",
+        "role": "viola"
+      },
+      {
+        "id": "PER:Lucien_De_Groote",
+        "name": "Lucien De Groote",
+        "role": "viola da gamba and chitarrone"
+      },
+      {
+        "id": "PER:Rene_Pousseele",
+        "name": "Rene Pousseele",
+        "role": "viola da gamba"
+      },
+      {
+        "id": "PER:Henri_Lenaerts",
+        "name": "Henri Lenaerts",
+        "role": "viola da gamba"
+      },
+      {
+        "id": "PER:Fernand_Fontyn",
+        "name": "Fernand Fontyn",
+        "role": "violone"
+      },
+      {
+        "id": "PER:Helene_de_Groote",
+        "name": "Helene de Groote",
+        "role": "lute"
+      },
+      {
+        "id": "PER:Rachel_Thauvoye",
+        "name": "Rachel Thauvoye",
+        "role": "harpsichord"
+      },
+      {
+        "id": "PER:Jules_Senterre",
+        "name": "Jules Senterre",
+        "role": "flute"
+      },
+      {
+        "id": "PER:Camille_De_Doncker",
+        "name": "Camille De Doncker",
+        "role": "flute"
+      }
+    ],
+    "archive_ids": [
+      "ARC:BE_IMEP"
+    ],
+    "signature": "Fonds Franz Mertens",
+    "image_permissions": "yes",
+    "image_source": "ARC:BE_IMEP",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1942_12_16a.pdf",
+    "date_added": "2026-11-24"
   },
   {
     "id": "CON:1942_12_21a",
@@ -9193,14 +9573,16 @@
       }
     ],
     "archive_ids": [
-      "ARC:BE_KBR"
+      "ARC:BE_KBR",
+      "ARC:BE_IMEP"
     ],
-    "signature": "Fonds Paul Collaer, Mus. ms. 3970, Box Programmes de Concerts / Société Privé de Musique de Chambre 1942–1943, 1943–1944, 1944–1945 / Société de Musique Ancienne, 1935–1936, 1941, 1942",
+    "signature": "Fonds Paul Collaer, Mus. ms. 3970, Box Programmes de Concerts / Société Privé de Musique de Chambre 1942–1943, 1943–1944, 1944–1945 / Société de Musique Ancienne, 1935–1936, 1941, 1942; Fonds Franz Mertens",
     "image_permissions": "yes",
     "image_source": "ARC:BE_KBR",
     "externally_hosted_image": "https://uurl.kbr.be/2365680",
     "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1943_02_17a.pdf",
-    "date_added": "2026-7-1"
+    "date_added": "2026-7-1",
+    "date_modified": "2026-11-23"
   },
   {
     "id": "CON:1943_03_01a",
@@ -11055,14 +11437,16 @@
       }
     ],
     "archive_ids": [
-      "ARC:BE_KBR"
+      "ARC:BE_KBR",
+      "ARC:BE_IMEP"
     ],
-    "signature": "Fonds Paul Collaer, Mus. ms. 3970, Fonds Paul Collaer (Pro Arte & autres)",
+    "signature": "Fonds Paul Collaer, Mus. ms. 3970, Fonds Paul Collaer (Pro Arte & autres); Fonds Franz Mertens",
     "image_permissions": "yes",
     "image_source": "ARC:BE_KBR",
     "externally_hosted_image": "https://uurl.kbr.be/2365717",
     "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1948_04_21a.pdf",
-    "date_added": "2026-7-2"
+    "date_added": "2026-7-2",
+    "date_modified": "2026-11-23"
   },
   {
     "id": "CON:1948_04_26a",
