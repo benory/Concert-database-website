@@ -1,5 +1,10 @@
 [
   {
+    "id": "PER:A_Delzenne",
+    "name": "A. Delzenne",
+    "aliases": []
+  },
+  {
     "id": "PER:A_Loft",
     "name": "A Loft",
     "aliases": []
@@ -22,6 +27,21 @@
   {
     "id": "PER:Achiel_van_Beveren",
     "name": "Achiel van Beveren",
+    "aliases": []
+  },
+  {
+    "id": "PER:Ad_Comte_Wilgocka",
+    "name": "Ad. Comte-Wilgocka",
+    "aliases": []
+  },
+  {
+    "id": "PER:Adam_Bukowinski",
+    "name": "Adam Bukowiński",
+    "aliases": []
+  },
+  {
+    "id": "PER:Adam_Dobosz",
+    "name": "Adam Dobosz",
     "aliases": []
   },
   {
@@ -84,6 +104,11 @@
   {
     "id": "PER:Aldo_Lustrissimi",
     "name": "Aldo Lustrissimi",
+    "aliases": []
+  },
+  {
+    "id": "PER:Aleksander_Karczynski",
+    "name": "Aleksander Karczyński",
     "aliases": []
   },
   {
@@ -186,6 +211,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Alvizet",
+    "name": "Alvizet",
+    "aliases": []
+  },
+  {
     "id": "PER:Amalie_Medtner",
     "name": "Amalie Medtner",
     "aliases": []
@@ -193,6 +223,11 @@
   {
     "id": "PER:Andre_Douvere",
     "name": "André Douvere",
+    "aliases": []
+  },
+  {
+    "id": "PER:Andre_Jouve",
+    "name": "André Jouve",
     "aliases": []
   },
   {
@@ -204,6 +239,11 @@
     "position": "singer",
     "education": "Conservatoire de Paris",
     "narrative_description": "A French bass admired for his firm, supple voice, wide range, and sensitive treatment of text. He studied at the Paris Conservatoire with André Gresse and made his operatic debut in Nice in 1921. After performing for seven years in the French provinces, he joined the Paris Opéra in 1928 and became its leading bass, later appearing at the Opéra-Comique. His celebrated roles included Boris Godunov, Don Quichotte, Méphistophélès, and Don Giovanni. He created title roles in Milhaud’s Maximilien (1932) and Enescu’s Oedipe (1936), performed throughout Europe, and appeared in the film adaptation of Charpentier’s Louise."
+  },
+  {
+    "id": "PER:Andre_Souris",
+    "name": "André Souris",
+    "aliases": []
   },
   {
     "id": "PER:Andrew_Minor",
@@ -282,6 +322,11 @@
   {
     "id": "PER:Anton_Stingl",
     "name": "Anton Stingl",
+    "aliases": []
+  },
+  {
+    "id": "PER:Antoni_Skarzynski",
+    "name": "Antoni Skarzyński",
     "aliases": []
   },
   {
@@ -381,6 +426,11 @@
     "viaf_url": "http://viaf.org/viaf/46948131"
   },
   {
+    "id": "PER:B_Rutkowski",
+    "name": "B. Rutkowski",
+    "aliases": []
+  },
+  {
     "id": "PER:Bailey_Brown",
     "name": "Bailey Brown",
     "aliases": []
@@ -406,6 +456,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Bernard_De_Pauw",
+    "name": "Bernard De Pauw",
+    "aliases": []
+  },
+  {
     "id": "PER:Bernard_E_Barrow",
     "name": "Bernard E Barrow",
     "aliases": []
@@ -419,6 +474,11 @@
     "position": "recorder player",
     "education": "Denver University, New York University",
     "narrative_description": "An American recorder player who helped establish the instrument as a serious concert medium in the United States. Originally a trombonist, he began playing recorder at twenty-one, studied music at Denver University, and pursued musicology with Gustave Reese at New York University. In 1952, he co-founded New York Pro Musica Antiqua with Noah Greenberg, remaining until 1959. He later toured with several ensembles bearing his name and promoted repertory spanning five centuries through performances and recordings. Admired for his superb technique and warm, vibrant tone, Krainis also served as president of the American Recorder Society and taught at several institutions and the Aston Magna Festival."
+  },
+  {
+    "id": "PER:Bernardin_Van_Eeckhout",
+    "name": "Bernardin Van Eeckhout",
+    "aliases": []
   },
   {
     "id": "PER:Bernhard_Heiden",
@@ -497,13 +557,28 @@
     "aliases": []
   },
   {
+    "id": "PER:Boleslaw_Wallek_Walewski",
+    "name": "Bolesław Wallek-Walewski",
+    "aliases": []
+  },
+  {
     "id": "PER:Boris_Ord",
     "name": "Boris Ord",
     "aliases": []
   },
   {
+    "id": "PER:Bourdariat",
+    "name": "Bourdariat",
+    "aliases": []
+  },
+  {
     "id": "PER:Bourmauch",
     "name": "Bourmauch",
+    "aliases": []
+  },
+  {
+    "id": "PER:Br_Gawronska",
+    "name": "Br. Gawrońska",
     "aliases": []
   },
   {
@@ -548,6 +623,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Catherine_Maniet-Auny",
+    "name": "Catherine Maniet-Auny",
+    "aliases": []
+  },
+  {
     "id": "PER:Catherine_Verhaeren",
     "name": "Catherine Verhaeren",
     "aliases": []
@@ -575,6 +655,11 @@
   {
     "id": "PER:Charles_Hens",
     "name": "Charles Hens",
+    "aliases": []
+  },
+  {
+    "id": "PER:Charles_Mac_Guire",
+    "name": "Charles Mac Guire",
     "aliases": []
   },
   {
@@ -608,6 +693,11 @@
   {
     "id": "PER:Christian_Legros",
     "name": "Christian Legros",
+    "aliases": []
+  },
+  {
+    "id": "PER:Christiane_Plessis",
+    "name": "Christiane Plessis",
     "aliases": []
   },
   {
@@ -658,6 +748,11 @@
   {
     "id": "PER:Cornelia_Schroder-Auerbach",
     "name": "Cornelia Schröder-Auerbach",
+    "aliases": []
+  },
+  {
+    "id": "PER:Crunelle",
+    "name": "Crunelle",
     "aliases": []
   },
   {
@@ -760,6 +855,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Dom_Lorenzo_Tardo",
+    "name": "Dom Lorenzo Tardo",
+    "aliases": []
+  },
+  {
     "id": "PER:Don_Martin",
     "name": "Don Martin",
     "aliases": []
@@ -819,6 +919,11 @@
     "aliases": []
   },
   {
+    "id": "PER:E_Pasquier",
+    "name": "E. Pasquier",
+    "aliases": []
+  },
+  {
     "id": "PER:Earl_Saxton",
     "name": "Earl Saxton",
     "aliases": []
@@ -861,6 +966,11 @@
   {
     "id": "PER:Edmund_Najera",
     "name": "Edmund Najera",
+    "aliases": []
+  },
+  {
+    "id": "PER:Edouard_de_Decker",
+    "name": "Edouard de Decker",
     "aliases": []
   },
   {
@@ -925,6 +1035,11 @@
   {
     "id": "PER:Elisabeth_Baur",
     "name": "Elisabeth Baur",
+    "aliases": []
+  },
+  {
+    "id": "PER:Elisabeth_Brasseur",
+    "name": "Elisabeth Brasseur",
     "aliases": []
   },
   {
@@ -1137,6 +1252,16 @@
     "aliases": []
   },
   {
+    "id": "PER:Eugeniusz_Walkiewicz",
+    "name": "Eugeniusz Walkiewicz",
+    "aliases": []
+  },
+  {
+    "id": "PER:Eugenjusz_Winiarczyk",
+    "name": "Eugenjusz Winiarczyk",
+    "aliases": []
+  },
+  {
     "id": "PER:Eva_Klengel",
     "name": "Eva Klengel",
     "aliases": []
@@ -1189,6 +1314,11 @@
     "gnd_url": "https://explore.gnd.network/gnd/134643828",
     "viaf_id": "61742772",
     "viaf_url": "http://viaf.org/viaf/61742772"
+  },
+  {
+    "id": "PER:Felix_Raugel",
+    "name": "Félix Raugel",
+    "aliases": []
   },
   {
     "id": "PER:Fenno_Heath",
@@ -1255,6 +1385,11 @@
   {
     "id": "PER:Francois_Lang",
     "name": "François Lang",
+    "aliases": []
+  },
+  {
+    "id": "PER:Franz_Clement",
+    "name": "Franz Clement",
     "aliases": []
   },
   {
@@ -1369,6 +1504,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Fritz_Hoyois",
+    "name": "Fritz Hoyois",
+    "aliases": []
+  },
+  {
     "id": "PER:Fritz_Jode",
     "name": "Fritz Jöde",
     "aliases": [
@@ -1414,6 +1554,16 @@
   {
     "id": "PER:Gaby_Altmann",
     "name": "Gaby Altmann",
+    "aliases": []
+  },
+  {
+    "id": "PER:Gaston_Fabian",
+    "name": "Gaston Fabian",
+    "aliases": []
+  },
+  {
+    "id": "PER:Gaston_Litaize",
+    "name": "Gaston Litaize",
     "aliases": []
   },
   {
@@ -1542,6 +1692,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Georges_Sion",
+    "name": "Georges Sion",
+    "aliases": []
+  },
+  {
     "id": "PER:Georgette_Closson",
     "name": "Georgette Closson",
     "aliases": []
@@ -1549,6 +1704,11 @@
   {
     "id": "PER:Georgette_Maebe",
     "name": "Georgette Maebe",
+    "aliases": []
+  },
+  {
+    "id": "PER:Gerard_Souzay",
+    "name": "Gérard Souzay",
     "aliases": []
   },
   {
@@ -1634,6 +1794,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Ginot",
+    "name": "Ginot",
+    "aliases": []
+  },
+  {
     "id": "PER:Giovanni_Pellini",
     "name": "Giovanni Pellini",
     "aliases": []
@@ -1674,6 +1839,16 @@
     "narrative_description": "A German choirmaster and musicologist who studied German philology and musicology in Cologne and Berlin. In 1950 he founded the Norddeutscher Singkreis, whose performances influenced the style of other choirs. His song-sheet series Das singende Jahr (1951–68) combined German repertory with folksongs from across Europe. With César Geoffray, Wolters co-founded the European Federation of Youth Choirs and helped develop its Europa Cantat festivals. He also composed choral music and edited works by Monteverdi and Carissimi."
   },
   {
+    "id": "PER:Grandmaison",
+    "name": "Grandmaison",
+    "aliases": []
+  },
+  {
+    "id": "PER:Graziella_Sciutti",
+    "name": "Graziella Sciutti",
+    "aliases": []
+  },
+  {
     "id": "PER:Grete_Heukeshoven",
     "name": "Grete Heukeshoven",
     "aliases": []
@@ -1684,6 +1859,11 @@
     "aliases": [],
     "birth_year": "1920",
     "death_year": "2018"
+  },
+  {
+    "id": "PER:Gromaire",
+    "name": "Gromaire",
+    "aliases": []
   },
   {
     "id": "PER:Gunter_Schulte",
@@ -1764,6 +1944,11 @@
   {
     "id": "PER:H_Hoffmann",
     "name": "H Hoffmann",
+    "aliases": []
+  },
+  {
+    "id": "PER:Halina_Adamska_Grossmannowa",
+    "name": "Halina Adamska-Grossmannowa",
     "aliases": []
   },
   {
@@ -1868,6 +2053,11 @@
   {
     "id": "PER:Harry_Welliver",
     "name": "Harry Welliver",
+    "aliases": []
+  },
+  {
+    "id": "PER:Haymo_Tauber",
+    "name": "Haymo Tauber",
     "aliases": []
   },
   {
@@ -2088,6 +2278,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Henry_de_Valck",
+    "name": "Henry de Valck",
+    "aliases": []
+  },
+  {
     "id": "PER:Henry_Expert",
     "name": "Henry Expert",
     "aliases": [
@@ -2108,6 +2303,11 @@
   {
     "id": "PER:Henry_Washington",
     "name": "Henry Washington",
+    "aliases": []
+  },
+  {
+    "id": "PER:Henryk_Stefanski",
+    "name": "Henryk Stefański",
     "aliases": []
   },
   {
@@ -2399,6 +2599,11 @@
     "aliases": []
   },
   {
+    "id": "PER:J_Pasquier",
+    "name": "J. Pasquier",
+    "aliases": []
+  },
+  {
     "id": "PER:J_Vergaelen",
     "name": "J Vergaelen",
     "aliases": []
@@ -2477,6 +2682,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Jean_Baily",
+    "name": "Jean Baily",
+    "aliases": []
+  },
+  {
     "id": "PER:Jean_Chan",
     "name": "Jean Chan",
     "aliases": []
@@ -2502,8 +2712,18 @@
     "narrative_description": "A French composer, organist, pianist, writer, and teacher associated with musical modernism and French cultural nationalism. After studying in Angers, he moved to Paris and joined Ravel, Koechlin, Fauré, and Vuillermoz on the founding committee of the Société Musicale Indépendante. A defender of Debussy, Huré articulated his aesthetic positions in Dogmes musicaux (1904–07) and later advocated music rooted in French and Breton identity. He toured Europe as a pianist and organist, eventually succeeding Eugène Gigout at Saint-Augustin. His chamber works combined chromaticism, modality, cyclic structures, and folk elements. He also founded musical institutions and periodicals and taught composers including Manuel Rosenthal."
   },
   {
+    "id": "PER:Jean_Lafon",
+    "name": "Jean Lafon",
+    "aliases": []
+  },
+  {
     "id": "PER:Jean_Peters",
     "name": "Jean Peters",
+    "aliases": []
+  },
+  {
+    "id": "PER:Jean_van_de_Cauter",
+    "name": "Jean van de Cauter",
     "aliases": []
   },
   {
@@ -2514,6 +2734,11 @@
   {
     "id": "PER:Jeanne_Deroubaix",
     "name": "Jeanne Deroubaix",
+    "aliases": []
+  },
+  {
+    "id": "PER:Jeanne_sHeeren",
+    "name": "Jeanne s'Heeren",
     "aliases": []
   },
   {
@@ -2637,6 +2862,11 @@
     "bmlo_url": "https://bmlo.de/k1983"
   },
   {
+    "id": "PER:Joseph_Bonnet",
+    "name": "Joseph Bonnet",
+    "aliases": []
+  },
+  {
     "id": "PER:Joseph_Dupont",
     "name": "Joseph Dupont",
     "aliases": []
@@ -2727,6 +2957,16 @@
     "gnd_url": "https://explore.gnd.network/gnd/1233207938",
     "viaf_id": "72899580",
     "viaf_url": "http://viaf.org/viaf/72899580"
+  },
+  {
+    "id": "PER:Jozef_Furmanik",
+    "name": "Józef Furmanik",
+    "aliases": []
+  },
+  {
+    "id": "PER:Jozef_Jarzebski",
+    "name": "Józef Jarzębski",
+    "aliases": []
   },
   {
     "id": "PER:Juan_Tercero",
@@ -2880,6 +3120,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Karol_T_Kowalski",
+    "name": "Karol T. Kowalski",
+    "aliases": []
+  },
+  {
     "id": "PER:Katharine_Schultze",
     "name": "Katharine Schultze",
     "aliases": []
@@ -3027,6 +3272,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Leila_Ben_Sedira",
+    "name": "Leila Ben Sedira",
+    "aliases": []
+  },
+  {
     "id": "PER:Leo_Kestenberg",
     "name": "Leo Kestenberg",
     "aliases": [],
@@ -3064,6 +3314,11 @@
   {
     "id": "PER:Leonce_de_Saint-Martin",
     "name": "Léonce de Saint-Martin",
+    "aliases": []
+  },
+  {
+    "id": "PER:Leopold_Binental",
+    "name": "Leopold Binental",
     "aliases": []
   },
   {
@@ -3108,6 +3363,11 @@
   {
     "id": "PER:Lillian_Edwards",
     "name": "Lillian Edwards",
+    "aliases": []
+  },
+  {
+    "id": "PER:Lily_Laskine",
+    "name": "Lily Laskine",
     "aliases": []
   },
   {
@@ -3211,6 +3471,11 @@
     "narrative_description": "An American composer whose music united Western traditions with Asian instruments, percussion ensembles, and alternative tuning systems. He studied composition with Henry Cowell and Arnold Schoenberg, collaborated with John Cage on pioneering percussion works, and conducted the premiere of Charles Ives’s Third Symphony. Harrison later explored just intonation and composed extensively for Indonesian gamelan, often combining it with Western instruments. With his partner William Colvig, he constructed an “American Gamelan” from unconventional materials. Despite wide stylistic interests, his music remained distinctly lyrical. Works such as La Koro Sutro, Young Caesar, and the Piano Concerto with Javanese Gamelan also reflected his commitments to pacifism, multiculturalism, environmentalism, and gay rights."
   },
   {
+    "id": "PER:Lou_van_Oppen",
+    "name": "Lou van Oppen",
+    "aliases": []
+  },
+  {
     "id": "PER:Louis_Devos",
     "name": "Louis Devos",
     "aliases": []
@@ -3307,6 +3572,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Luis_Morondo",
+    "name": "Luis Morondo",
+    "aliases": []
+  },
+  {
     "id": "PER:Luise_Schieri",
     "name": "Luise Schieri",
     "aliases": []
@@ -3322,6 +3592,11 @@
     "aliases": []
   },
   {
+    "id": "PER:M_A_Beghin",
+    "name": "M. A. Béghin",
+    "aliases": []
+  },
+  {
     "id": "PER:M_Cuenod",
     "name": "M. Cuenod",
     "aliases": []
@@ -3334,6 +3609,11 @@
   {
     "id": "PER:M_Etcheverry",
     "name": "M. Etcheverry",
+    "aliases": []
+  },
+  {
+    "id": "PER:M_F_Jorion",
+    "name": "M. F. Jorion",
     "aliases": []
   },
   {
@@ -3378,6 +3658,11 @@
   {
     "id": "PER:Magda_Fontaine",
     "name": "Magda Fontaine",
+    "aliases": []
+  },
+  {
+    "id": "PER:Maksymiljan_Bobilewicz",
+    "name": "Maksymiljan Bobilewicz",
     "aliases": []
   },
   {
@@ -3494,6 +3779,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Maria_Ceuppens",
+    "name": "Maria Ceuppens",
+    "aliases": []
+  },
+  {
     "id": "PER:Maria_Helbling",
     "name": "Maria Helbling",
     "aliases": []
@@ -3543,6 +3833,21 @@
   {
     "id": "PER:Marion_DeRonde",
     "name": "Marion DeRonde",
+    "aliases": []
+  },
+  {
+    "id": "PER:Marja_Szrajberowna",
+    "name": "Marja Szrajberówna",
+    "aliases": []
+  },
+  {
+    "id": "PER:Marja_Zulinska_Mikuszewska",
+    "name": "Marja Żulińska-Mikuszewska",
+    "aliases": []
+  },
+  {
+    "id": "PER:Marjorie_Yovanovic",
+    "name": "Marjorie Yovanovic",
     "aliases": []
   },
   {
@@ -3616,6 +3921,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Maurice_Durufle",
+    "name": "Maurice Duruflé",
+    "aliases": []
+  },
+  {
     "id": "PER:Maurice_Kessler",
     "name": "Maurice Kessler",
     "aliases": [],
@@ -3624,6 +3934,11 @@
   {
     "id": "PER:Maurice_Tangre",
     "name": "Maurice Tangre",
+    "aliases": []
+  },
+  {
+    "id": "PER:Maurice_Weynandt",
+    "name": "Maurice Weynandt",
     "aliases": []
   },
   {
@@ -3649,6 +3964,11 @@
     "viaf_url": "http://viaf.org/viaf/45932472"
   },
   {
+    "id": "PER:Melanie_Grafczynska",
+    "name": "Melanie Grafczyńska",
+    "aliases": []
+  },
+  {
     "id": "PER:Mgr_Loutil",
     "name": "Mgr Loutil",
     "aliases": []
@@ -3656,6 +3976,11 @@
   {
     "id": "PER:Michel_Podolski",
     "name": "Michel Podolski",
+    "aliases": []
+  },
+  {
+    "id": "PER:Mignot",
+    "name": "Mignot",
     "aliases": []
   },
   {
@@ -3681,6 +4006,11 @@
   {
     "id": "PER:Mitzi_Bentman",
     "name": "Mitzi Bentman",
+    "aliases": []
+  },
+  {
+    "id": "PER:Mlle_Gh_Voiturier",
+    "name": "Mlle Gh. Voiturier",
     "aliases": []
   },
   {
@@ -3726,6 +4056,11 @@
   {
     "id": "PER:Mme_Horiot",
     "name": "Mme. Horiot",
+    "aliases": []
+  },
+  {
+    "id": "PER:Mme_L_de_Ryckman",
+    "name": "Mme L. de Ryckman",
     "aliases": []
   },
   {
@@ -3776,6 +4111,11 @@
     "viaf_url": "http://viaf.org/viaf/57978074"
   },
   {
+    "id": "PER:Nanie_Sabord",
+    "name": "Nanie Sabord",
+    "aliases": []
+  },
+  {
     "id": "PER:Nathalie_Dolmetsch",
     "name": "Nathalie Dolmetsch",
     "aliases": [],
@@ -3824,6 +4164,11 @@
     "narrative_description": "An American conductor and musicologist who transformed the performance and reception of early music in the United States. Largely self-taught in medieval and Renaissance repertory, he established himself as a choral conductor after serving in the Merchant Marine. In 1952, Greenberg founded New York Pro Musica, which combined a performing ensemble with a library, research center, and school. He championed neglected repertory while insisting that performers on historical instruments meet modern standards of virtuosity. The ensemble’s influential revival of The Play of Daniel in 1957 brought medieval drama to international audiences. Greenberg’s brisk, rhythmically incisive performances rejected antiquarian quaintness, inspired numerous American early-music ensembles, and reshaped concert culture."
   },
   {
+    "id": "PER:Norbert_Dufourcq",
+    "name": "Norbert Dufourcq",
+    "aliases": []
+  },
+  {
     "id": "PER:Norma_Swinney_Heyde",
     "name": "Norma Swinney Heyde",
     "aliases": []
@@ -3860,6 +4205,11 @@
     "gnd_url": "https://explore.gnd.network/gnd/1089738307",
     "viaf_id": "281410451",
     "viaf_url": "http://viaf.org/viaf/281410451"
+  },
+  {
+    "id": "PER:Oskar_Hube",
+    "name": "Oskar Hube",
+    "aliases": []
   },
   {
     "id": "PER:Otto_Borkholder",
@@ -3901,6 +4251,16 @@
   {
     "id": "PER:Otto_Vielberth",
     "name": "Otto Vielberth",
+    "aliases": []
+  },
+  {
+    "id": "PER:P_Pasquier",
+    "name": "P. Pasquier",
+    "aliases": []
+  },
+  {
+    "id": "PER:Passerone",
+    "name": "Passerone",
     "aliases": []
   },
   {
@@ -3971,6 +4331,11 @@
     "gnd_url": "https://explore.gnd.network/gnd/118551256",
     "viaf_id": "24622167",
     "viaf_url": "http://viaf.org/viaf/24622167"
+  },
+  {
+    "id": "PER:Paul_Hooreman",
+    "name": "Paul Hooreman",
+    "aliases": []
   },
   {
     "id": "PER:Paul_Horn",
@@ -4083,6 +4448,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Pina_Agostini_Bitelli",
+    "name": "Pina Agostini Bitelli",
+    "aliases": []
+  },
+  {
     "id": "PER:Pouille",
     "name": "Pouille",
     "aliases": []
@@ -4100,6 +4470,11 @@
   {
     "id": "PER:R_P_Daubresse",
     "name": "R. P. Daubresse",
+    "aliases": []
+  },
+  {
+    "id": "PER:RP_Martin",
+    "name": "R.P. Martin",
     "aliases": []
   },
   {
@@ -4248,6 +4623,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Robert_Bernard",
+    "name": "Robert Bernard",
+    "aliases": []
+  },
+  {
     "id": "PER:Robert_Courte",
     "name": "Robert Courte",
     "aliases": []
@@ -4364,8 +4744,18 @@
     "narrative_description": "A French conductor and composer celebrated for persuasive performances of both early and contemporary music. He studied at the Paris Conservatoire and with Charles Koechlin, initially working as an orchestral flautist. Associated with the École d’Arcueil and Les Six, Désormière conducted premieres by Milhaud and Satie and worked with the Ballets Suédois and Diaghilev’s Ballets Russes. As director of the Société de Musique d’Autrefois, he recovered and edited works by Campra, Lalande, Rameau, and Renaissance composers. He later directed the Opéra-Comique, championed Messiaen and Boulez, and recorded an admired Pelléas et Mélisande. An aphasic disorder forced his retirement at the height of his career."
   },
   {
+    "id": "PER:Roger_Fowler",
+    "name": "Roger Fowler",
+    "aliases": []
+  },
+  {
     "id": "PER:Roger_Simonds",
     "name": "Roger Simonds",
+    "aliases": []
+  },
+  {
+    "id": "PER:Roland_Douat",
+    "name": "Roland Douat",
     "aliases": []
   },
   {
@@ -4549,6 +4939,16 @@
     "narrative_description": "A Dutch composer, conductor, and teacher who became a leading figure in his country’s choral and educational life. He studied in Amsterdam before pursuing composition and conducting with Hans Pfitzner in Berlin. Dresden directed the internationally acclaimed Madrigal Society, taught composition, and led the Amsterdam and Royal conservatories, training many prominent Dutch musicians. German occupation authorities dismissed him from The Hague because of his Jewish ancestry, but he continued composing during wartime internment and resumed his post after liberation. His tonal, often modal music combined French impressionism, Renaissance polyphony, Dutch traditional song, and long lyrical lines. He was especially distinguished for oratorios and festive choral works, including the wartime Chorus symphonicus."
   },
   {
+    "id": "PER:Serge_Moreux",
+    "name": "Serge Moreux",
+    "aliases": []
+  },
+  {
+    "id": "PER:Seweryn_Sniechowski",
+    "name": "Seweryn Śniechowski",
+    "aliases": []
+  },
+  {
     "id": "PER:Sheila_Jones",
     "name": "Sheila Jones",
     "aliases": []
@@ -4589,6 +4989,31 @@
     "aliases": []
   },
   {
+    "id": "PER:Stan_Kazury",
+    "name": "Stan. Kazury",
+    "aliases": []
+  },
+  {
+    "id": "PER:Stanislawa_Korwin_Szymanowska",
+    "name": "Stanisława Korwin-Szymanowska",
+    "aliases": []
+  },
+  {
+    "id": "PER:Stefan_Lechowicz",
+    "name": "Stefan Lechowicz",
+    "aliases": []
+  },
+  {
+    "id": "PER:Stefan_Schleichkorn",
+    "name": "Stefan Schleichkorn",
+    "aliases": []
+  },
+  {
+    "id": "PER:Stefan_Syryllo",
+    "name": "Stefan Syryłło",
+    "aliases": []
+  },
+  {
     "id": "PER:Susanne_Bloch",
     "name": "Susanne Bloch",
     "aliases": []
@@ -4621,6 +5046,16 @@
     "gnd_url": "https://explore.gnd.network/gnd/1032023759",
     "viaf_id": "66890505",
     "viaf_url": "http://viaf.org/viaf/66890505"
+  },
+  {
+    "id": "PER:Szczepan_Jankowski",
+    "name": "Szczepan Jankowski",
+    "aliases": []
+  },
+  {
+    "id": "PER:T_Kiesewetter",
+    "name": "T. Kiesewetter",
+    "aliases": []
   },
   {
     "id": "PER:Tanya_Sprager",
@@ -4733,6 +5168,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Tony_Vander_Heyde",
+    "name": "Tony Vander Heyde",
+    "aliases": []
+  },
+  {
     "id": "PER:Trudi_Straus",
     "name": "Trudi Straus",
     "aliases": []
@@ -4787,8 +5227,18 @@
     "aliases": []
   },
   {
+    "id": "PER:Veyron-Lacroix",
+    "name": "Veyron-Lacroix",
+    "aliases": []
+  },
+  {
     "id": "PER:Victor_Apostel",
     "name": "Victor Apostel",
+    "aliases": []
+  },
+  {
+    "id": "PER:W_Gieburowski",
+    "name": "W. Gieburowski",
     "aliases": []
   },
   {
@@ -4922,6 +5372,16 @@
     "aliases": []
   },
   {
+    "id": "PER:Wanda_Haburzanka",
+    "name": "Wanda Haburzanka",
+    "aliases": []
+  },
+  {
+    "id": "PER:Wanda_Landowska",
+    "name": "Wanda Landowska",
+    "aliases": []
+  },
+  {
     "id": "PER:Wayne_Dunlap",
     "name": "Wayne Dunlap",
     "aliases": []
@@ -4954,6 +5414,11 @@
   {
     "id": "PER:Werner_Landshoff",
     "name": "Werner Landshoff",
+    "aliases": []
+  },
+  {
+    "id": "PER:Viktor_Vaszy",
+    "name": "Wiktor Vaszy",
     "aliases": []
   },
   {
@@ -5128,8 +5593,18 @@
     "aliases": []
   },
   {
+    "id": "PER:Yves_Tessier",
+    "name": "Yves Tessier",
+    "aliases": []
+  },
+  {
     "id": "PER:Yves_Tinayre",
     "name": "Yves Tinayre",
+    "aliases": []
+  },
+  {
+    "id": "PER:Zelima_de_Herve",
+    "name": "Zélima de Herve",
     "aliases": []
   }
 ]

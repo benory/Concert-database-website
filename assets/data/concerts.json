@@ -164,6 +164,65 @@
     "date_added": "2025-1-23"
   },
   {
+    "id": "CON:1918_11_03a",
+    "title": "Koncert",
+    "year": 1918,
+    "month": 11,
+    "day": 3,
+    "date": "3 November 1918",
+    "ensemble": "Dyrekcya Koncertów Krakowski; Towarzystwo Muzyczne w Krakowie",
+    "location": "Sala \"Sokoła\"",
+    "city": "Krakow",
+    "country": "Poland",
+    "google_maps_url": "https://maps.app.goo.gl/saQ6e9assoDgURgE6",
+    "latitude": 50.05999577971252,
+    "longitude": 19.927726178724996,
+    "introduction": [],
+    "direction": [],
+    "performers": [
+      {
+        "id": "PER:Wanda_Landowska",
+        "name": "Wanda Landowska",
+        "role": "harpsichord"
+      }
+    ],
+    "archive_ids": [
+      "BIB:PL_Polona"
+    ],
+    "signature": "Biblioteka Narodowa, Dokumenty Życia Społecznego (DŻS), XIXA 5",
+    "image_permissions": "yes",
+    "image_source": "BIB:PL_Polona",
+    "externally_hosted_image": "https://polona.pl/preview/1f378624-0343-4108-a1f8-4a9ffc82acc1",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1918_11_03a.pdf",
+    "date_added": "2026-11-26"
+  },
+  {
+    "id": "CON:1919_06_21a",
+    "title": "Concert de musique polonaise ancienne vocale et instrumentale du XVI et XVII siècle",
+    "year": 1919,
+    "month": 6,
+    "day": 21,
+    "date": "21 June 1919",
+    "ensemble": "Ministère polonais des Beaux-Arts",
+    "city": "Paris",
+    "country": "France",
+    "google_maps_url": "https://maps.app.goo.gl/8vpuaoXVuKcnNB788",
+    "latitude": 48.858285717497104,
+    "longitude": 2.3545739897235105,
+    "introduction": [],
+    "direction": [],
+    "performers": [],
+    "archive_ids": [
+      "BIB:PL_Polona"
+    ],
+    "signature": "Biblioteka Narodowa, Dokumenty Życia Społecznego (DŻS), IL 2",
+    "image_permissions": "yes",
+    "image_source": "BIB:PL_Polona",
+    "externally_hosted_image": "https://polona.pl/preview/827b06b3-741c-453b-aaa8-5d71913ecbc7",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1919_06_21a.pdf",
+    "date_added": "2026-11-26"
+  },
+  {
     "id": "CON:1920_01_29a",
     "title": "L'Esthétique comparée des Ecoles Belge, Française et Allemande",
     "year": 1920,
@@ -193,6 +252,132 @@
     "image_source": "ARC:BE_CRB",
     "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1920_01_29a.pdf",
     "date_added": "2025-4-9"
+  },
+  {
+    "id": "CON:1920_04_24a",
+    "title": "Dawni mistrzowie polscy (w. XVI i XVII)",
+    "year": 1920,
+    "month": 4,
+    "day": 24,
+    "date": "24 April 1920",
+    "ensemble": "Ministerstwo Sztuki i Kultury; Chór oratoryjny",
+    "location": "Sala Konserwatorjum",
+    "city": "Warsaw",
+    "country": "Poland",
+    "google_maps_url": "https://maps.app.goo.gl/dxCWsbdnAonBEcyw8",
+    "latitude": 52.23663323329218,
+    "longitude": 21.023010644178502,
+    "introduction": [
+      {
+        "id": "PER:Leopold_Binental",
+        "name": "Leopold Binental"
+      }
+    ],
+    "direction": [
+      {
+        "id": "PER:Stan_Kazury",
+        "name": "Stan Kazury"
+      }
+    ],
+    "performers": [
+      {
+        "id": "PER:Jozef_Jarzebski",
+        "name": "Jozef Jarzebski",
+        "role": "violin"
+      },
+      {
+        "id": "PER:Marja_Szrajberowna",
+        "name": "Marja Szrajberowna",
+        "role": "violin"
+      },
+      {
+        "id": "PER:Adam_Bukowinski",
+        "name": "Adam Bukowinski",
+        "role": "violin"
+      },
+      {
+        "id": "PER:Jozef_Furmanik",
+        "name": "Jozef Furmanik",
+        "role": "organ and continuo"
+      },
+      {
+        "id": "PER:Ad_Comte_Wilgocka",
+        "name": "Ad Comte Wilgocka",
+        "role": "soprano"
+      },
+      {
+        "id": "PER:Seweryn_Sniechowski",
+        "name": "Seweryn Sniechowski",
+        "role": "oboe"
+      },
+      {
+        "id": "PER:Oskar_Hube",
+        "name": "Oskar Hube",
+        "role": "oboe"
+      },
+      {
+        "id": "PER:Adam_Dobosz",
+        "name": "Adam Dobosz",
+        "role": "tenor"
+      }
+    ],
+    "archive_ids": [
+      "BIB:PL_Polona"
+    ],
+    "signature": "Biblioteka Narodowa, Dokumenty Życia Społecznego (DŻS), XIXA 5",
+    "image_permissions": "yes",
+    "image_source": "BIB:PL_Polona",
+    "externally_hosted_image": "https://polona.pl/preview/09c14893-ceee-4f5f-a5eb-67c7aee6bf49",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1920_04_24a.pdf",
+    "date_added": "2026-11-26"
+  },
+  {
+    "id": "CON:1920_10_03a",
+    "title": "Wielki Koncert Religijny",
+    "year": 1920,
+    "month": 10,
+    "day": 3,
+    "date": "3 October 1920",
+    "ensemble": "Chór parafialny św. Cecylii",
+    "location": "Sts. Peter and Paul",
+    "city": "Chicago",
+    "country": "United States",
+    "google_maps_url": "https://maps.app.goo.gl/JhZPP5yQfKL4MZgFA",
+    "latitude": 41.826614200778096,
+    "longitude": -87.66722090132285,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:Aleksander_Karczynski",
+        "name": "Aleksander Karczynski"
+      }
+    ],
+    "performers": [
+      {
+        "id": "PER:Aleksander_Karczynski",
+        "name": "Aleksander Karczynski",
+        "role": "organ and tenor"
+      },
+      {
+        "id": "PER:Karol_T_Kowalski",
+        "name": "Karol T Kowalski",
+        "role": "tenor"
+      },
+      {
+        "id": "PER:Eugeniusz_Walkiewicz",
+        "name": "Eugeniusz Walkiewicz",
+        "role": "tenor"
+      }
+    ],
+    "archive_ids": [
+      "BIB:PL_Polona"
+    ],
+    "signature": "Biblioteka Narodowa, Dokumenty Życia Społecznego (DŻS), IL 2",
+    "image_permissions": "yes",
+    "image_source": "BIB:PL_Polona",
+    "externally_hosted_image": "https://polona.pl/preview/0570b245-5f66-4577-a4fe-516efdb83e7c",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1920_10_03a.pdf",
+    "date_added": "2026-11-26"
   },
   {
     "id": "CON:1920_11_19a",
@@ -998,6 +1183,38 @@
     "date_added": "2025-9-9"
   },
   {
+    "id": "CON:1926_03_21a",
+    "title": "Koncert",
+    "year": 1926,
+    "month": 3,
+    "day": 21,
+    "date": "21 March 1926",
+    "ensemble": "Chór Seminarjum Nauczycielskiego Żeńskiego im. Kr. Jadwigi; Chór Seminarjum Nauczycielskiego Męskiego im. Tomasza Zana",
+    "location": "Theatre Hall of Vilnius University",
+    "city": "Vilnius",
+    "country": "Lithuania",
+    "google_maps_url": "https://maps.app.goo.gl/oFzyKbNnr7Z9pEr99",
+    "latitude": 54.68234948856553,
+    "longitude": 25.2877465838894,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:Br_Gawronska",
+        "name": "Br Gawronska"
+      }
+    ],
+    "performers": [],
+    "archive_ids": [
+      "BIB:PL_Polona"
+    ],
+    "signature": "Biblioteka Narodowa, Dokumenty Życia Społecznego (DŻS), XIXA 5b",
+    "image_permissions": "yes",
+    "image_source": "BIB:PL_Polona",
+    "externally_hosted_image": "https://polona.pl/preview/a3c39671-a5df-4702-a942-bf9425e8471a",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1926_03_21a.pdf",
+    "date_added": "2026-11-26"
+  },
+  {
     "id": "CON:1926_07_29a",
     "title": "Musik des Späten Mittelalters",
     "year": 1926,
@@ -1417,6 +1634,38 @@
     "image_permissions": "no",
     "date_added": "2025-1-23",
     "date_modified": "2025-1-29"
+  },
+  {
+    "id": "CON:1927_05_06a",
+    "title": "Récital de Hlahol",
+    "year": 1927,
+    "month": 5,
+    "day": 6,
+    "date": "6 May 1927",
+    "ensemble": "Festival de Musique Polonaise; Hlahol",
+    "location": "Salle du Conservatoire, Emmaus Monastery (Na Slovanech)",
+    "city": "Prague",
+    "country": "Czechia",
+    "google_maps_url": "https://maps.app.goo.gl/z7MFX495ZLXE4iaQ9",
+    "latitude": 50.0722581475289,
+    "longitude": 14.417821367345086,
+    "introduction": [
+      {
+        "id": "PER:Melanie_Grafczynska",
+        "name": "Melanie Grafczynska"
+      }
+    ],
+    "direction": [],
+    "performers": [],
+    "archive_ids": [
+      "BIB:PL_Polona"
+    ],
+    "signature": "Biblioteka Narodowa, Dokumenty Życia Społecznego (DŻS), XIXA 5",
+    "image_permissions": "yes",
+    "image_source": "BIB:PL_Polona",
+    "externally_hosted_image": "https://polona.pl/preview/d38196a5-419d-4cb7-9970-32c74c3ec6ff",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1927_05_06a.pdf",
+    "date_added": "2026-11-26"
   },
   {
     "id": "CON:1927_05_16a",
@@ -2714,6 +2963,49 @@
     "date_added": "2025-10-29"
   },
   {
+    "id": "CON:1930_02_10a",
+    "title": "57 Audycja",
+    "year": 1930,
+    "month": 2,
+    "day": 10,
+    "date": "10 February 1930",
+    "ensemble": "Stowarzyszenie Miłośników Dawnej Muzyki w Warszawie",
+    "location": "Sala Konserwatorjum",
+    "city": "Warsaw",
+    "country": "Poland",
+    "google_maps_url": "https://maps.app.goo.gl/dxCWsbdnAonBEcyw8",
+    "latitude": 52.23663323329218,
+    "longitude": 21.023010644178502,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:B_Rutkowski",
+        "name": "B Rutkowski"
+      }
+    ],
+    "performers": [
+      {
+        "id": "PER:B_Rutkowski",
+        "name": "B Rutkowski",
+        "role": "conductor"
+      },
+      {
+        "id": "PER:Stanislawa_Korwin_Szymanowska",
+        "name": "Stanislawa Korwin Szymanowska",
+        "role": "soprano"
+      }
+    ],
+    "archive_ids": [
+      "BIB:PL_Polona"
+    ],
+    "signature": "Biblioteka Narodowa, Dokumenty Życia Społecznego (DŻS), XIXA 5",
+    "image_permissions": "yes",
+    "image_source": "BIB:PL_Polona",
+    "externally_hosted_image": "https://polona.pl/preview/74d33cfa-e6f8-4544-82d5-d02b50108134",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1930_02_10a.pdf",
+    "date_added": "2026-11-26"
+  },
+  {
     "id": "CON:1930_03_06a",
     "title": "Musik der Reformationszeit",
     "year": 1930,
@@ -2749,6 +3041,94 @@
     "image_source": "ARC:DE_UA_Erlangen",
     "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1930_03_06a.pdf",
     "date_added": "2025-1-30"
+  },
+  {
+    "id": "CON:1930_06_09a",
+    "title": "Koncert Historyczny",
+    "year": 1930,
+    "month": 6,
+    "day": 9,
+    "date": "9 June 1930",
+    "ensemble": "Polska Akademja Umiejętności w Krakowie",
+    "location": "Sala Koncertowa Starego Teatru",
+    "city": "Krakow",
+    "country": "Poland",
+    "google_maps_url": "https://maps.app.goo.gl/5wcYdoTvGSkqCK5S7",
+    "latitude": 50.0633145,
+    "longitude": 19.9354307,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:Boleslaw_Wallek_Walewski",
+        "name": "Boleslaw Wallek Walewski"
+      }
+    ],
+    "performers": [
+      {
+        "id": "PER:Boleslaw_Wallek_Walewski",
+        "name": "Boleslaw Wallek Walewski",
+        "role": "conductor"
+      },
+      {
+        "id": "PER:Stefan_Syryllo",
+        "name": "Stefan Syryllo",
+        "role": "lute or theorbo"
+      },
+      {
+        "id": "PER:Stefan_Lechowicz",
+        "name": "Stefan Lechowicz",
+        "role": "lute or theorbo"
+      },
+      {
+        "id": "PER:Eugenjusz_Winiarczyk",
+        "name": "Eugenjusz Winiarczyk",
+        "role": "lute or theorbo"
+      },
+      {
+        "id": "PER:Henryk_Stefanski",
+        "name": "Henryk Stefanski",
+        "role": "lute or theorbo"
+      },
+      {
+        "id": "PER:Wanda_Haburzanka",
+        "name": "Wanda Haburzanka",
+        "role": "dance director"
+      },
+      {
+        "id": "PER:Marja_Zulinska_Mikuszewska",
+        "name": "Marja Zulinska Mikuszewska",
+        "role": "dancer"
+      },
+      {
+        "id": "PER:Halina_Adamska_Grossmannowa",
+        "name": "Halina Adamska Grossmannowa",
+        "role": "violin"
+      },
+      {
+        "id": "PER:Maksymiljan_Bobilewicz",
+        "name": "Maksymiljan Bobilewicz",
+        "role": "viola"
+      },
+      {
+        "id": "PER:Stefan_Schleichkorn",
+        "name": "Stefan Schleichkorn",
+        "role": "viola"
+      },
+      {
+        "id": "PER:Antoni_Skarzynski",
+        "name": "Antoni Skarzynski",
+        "role": "violoncello"
+      }
+    ],
+    "archive_ids": [
+      "BIB:PL_Polona"
+    ],
+    "signature": "Biblioteka Narodowa, Dokumenty Życia Społecznego (DŻS), XIXA 5",
+    "image_permissions": "yes",
+    "image_source": "BIB:PL_Polona",
+    "externally_hosted_image": "https://polona.pl/preview/022d489a-1113-4651-8aca-84e63c010bcb",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1930_06_09a.pdf",
+    "date_added": "2026-11-26"
   },
   {
     "id": "CON:1930_06_10a",
@@ -4136,6 +4516,49 @@
     "date_added": "2025-2-25"
   },
   {
+    "id": "CON:1933_06_05b",
+    "title": "Występ Chóru Katedralnego Poznań",
+    "year": 1933,
+    "month": 6,
+    "day": 5,
+    "date": "5 June 1933",
+    "ensemble": "Trzeci Ogólnopolski Kongres Muzyki Kościelnej; Chór Katedralny Poznań",
+    "location": "Kościół św. Jana",
+    "city": "Torun",
+    "country": "Poland",
+    "google_maps_url": "https://maps.app.goo.gl/uPJ78veDJrxN2sty7",
+    "latitude": 53.0094436,
+    "longitude": 18.6061255,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:W_Gieburowski",
+        "name": "W Gieburowski"
+      }
+    ],
+    "performers": [
+      {
+        "id": "PER:W_Gieburowski",
+        "name": "W Gieburowski",
+        "role": "conductor"
+      },
+      {
+        "id": "PER:Szczepan_Jankowski",
+        "name": "Szczepan Jankowski",
+        "role": "organ"
+      }
+    ],
+    "archive_ids": [
+      "BIB:PL_Polona"
+    ],
+    "signature": "Biblioteka Narodowa, Dokumenty Życia Społecznego (DŻS), XIXA 5",
+    "image_permissions": "yes",
+    "image_source": "BIB:PL_Polona",
+    "externally_hosted_image": "https://polona.pl/preview/34b3402f-3731-4e81-b5c0-db6da293c8f5",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1933_06_05b.pdf",
+    "date_added": "2026-11-26"
+  },
+  {
     "id": "CON:1933_06_14a",
     "title": "Alte Musik",
     "year": 1933,
@@ -4145,7 +4568,7 @@
     "ensemble": "Musikwissenschaftliches Institut der Deutschen Universität",
     "location": "Obstmarkt 5/I (Ovocný trh 5)",
     "city": "Prague",
-    "country": "Czech Republic",
+    "country": "Czechia",
     "google_maps_url": "https://goo.gl/maps/vYQq5wGsAPR9LzMi9",
     "latitude": 50.08660331002827,
     "longitude": 14.42397728295411,
@@ -4184,8 +4607,9 @@
     ],
     "performers": [],
     "archive_ids": [
-      "BIB:Dezede"
+      "BIB:FR_Dezede"
     ],
+    "signature": "Bibliothèque nationale de France, Département de la musique, VM PROG-1301",
     "image_permissions": "no",
     "externally_hosted_image": "https://dezede.org/sources/id/90689/",
     "date_added": "2026-11-17"
@@ -5999,6 +6423,44 @@
     "date_added": "2025-12-10"
   },
   {
+    "id": "CON:1936_04_07a",
+    "title": "Chór Palestrina",
+    "year": 1936,
+    "month": 4,
+    "day": 7,
+    "date": "7 April 1936",
+    "ensemble": "Krakowskie Biuro Koncertowe E. Bujański; Budapesti Palestrina Kórus",
+    "location": "Stary Teatr",
+    "city": "Krakow",
+    "country": "Poland",
+    "google_maps_url": "https://maps.app.goo.gl/5wcYdoTvGSkqCK5S7",
+    "latitude": 50.0633145,
+    "longitude": 19.9354307,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:Viktor_Vaszy",
+        "name": "Viktor Vaszy"
+      }
+    ],
+    "performers": [
+      {
+        "id": "PER:Viktor_Vaszy",
+        "name": "Viktor Vaszy",
+        "role": "conductor"
+      }
+    ],
+    "archive_ids": [
+      "BIB:PL_Polona"
+    ],
+    "signature": "Biblioteka Narodowa, Dokumenty Życia Społecznego (DŻS), XIXA 5b",
+    "image_permissions": "yes",
+    "image_source": "BIB:PL_Polona",
+    "externally_hosted_image": "https://polona.pl/preview/e61a5773-7fe3-476e-841d-0380ce8d0184",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1936_04_07a.pdf",
+    "date_added": "2026-11-26"
+  },
+  {
     "id": "CON:1936_06_07a",
     "title": "Programm 16. Jahrhundert",
     "year": 1936,
@@ -6241,8 +6703,9 @@
       }
     ],
     "archive_ids": [
-      "BIB:Dezede"
+      "BIB:FR_Dezede"
     ],
+    "signature": "Archives de la Fondation Royaumont, Prog 1936-2",
     "image_permissions": "no",
     "externally_hosted_image": "https://dezede.org/sources/id/4471/",
     "date_added": "2026-11-17"
@@ -6322,6 +6785,44 @@
     "image_source": "ARC:US_HU_TC",
     "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1936_09_04a.pdf",
     "date_added": "2025-1-23"
+  },
+  {
+    "id": "CON:1936_10_19a",
+    "title": "Wiedeński Chór Chłopięcy",
+    "year": 1936,
+    "month": 10,
+    "day": 19,
+    "date": "19 October 1936",
+    "ensemble": "Administracja koncertów S. Płaskow; Wiedeński Chór Chłopięcy",
+    "location": "Sala Teatru Miejskiego na Pohulance",
+    "city": "Vilnius",
+    "country": "Lithuania",
+    "google_maps_url": "https://maps.app.goo.gl/MFUSMQLHmLqqAkgg9",
+    "latitude": 54.6810116,
+    "longitude": 25.2732104,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:Haymo_Tauber",
+        "name": "Haymo Tauber"
+      }
+    ],
+    "performers": [
+      {
+        "id": "PER:Haymo_Tauber",
+        "name": "Haymo Tauber",
+        "role": "conductor"
+      }
+    ],
+    "archive_ids": [
+      "BIB:PL_Polona"
+    ],
+    "signature": "Biblioteka Narodowa, Dokumenty Życia Społecznego (DŻS), XIXA 5b",
+    "image_permissions": "yes",
+    "image_source": "BIB:PL_Polona",
+    "externally_hosted_image": "https://polona.pl/preview/d3dbb306-2d3e-4366-9fda-a863539c93e5",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1936_10_19a.pdf",
+    "date_added": "2026-11-26"
   },
   {
     "id": "CON:1936_11_10a",
@@ -6684,6 +7185,43 @@
     "date_added": "2025-12-10"
   },
   {
+    "id": "CON:1937_06_12a",
+    "title": "Concert du samedi 12 juin",
+    "year": 1937,
+    "month": 6,
+    "day": 12,
+    "date": "12 June 1937",
+    "location": "Abbaye de Royaumont",
+    "city": "Asnières-sur-Oise",
+    "country": "France",
+    "google_maps_url": "https://maps.app.goo.gl/jvpTMaCyxXv9GpJn8",
+    "latitude": 49.147639121534944,
+    "longitude": 2.385211999398387,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:Felix_Raugel",
+        "name": "Felix Raugel",
+        "role": "conductor"
+      }
+    ],
+    "performers": [
+      {
+        "id": "PER:Joseph_Bonnet",
+        "name": "Joseph Bonnet",
+        "role": "organ"
+      }
+    ],
+    "archive_ids": [
+      "BIB:FR_Dezede"
+    ],
+    "signature": "Archives de la Fondation Royaumont, Prog 1937-1, 5-26 juin 1937",
+    "image_permissions": "no",
+    "image_source": "BIB:FR_Dezede",
+    "externally_hosted_image": "https://dezede.org/sources/id/4473/",
+    "date_added": "2026-11-26"
+  },
+  {
     "id": "CON:1937_06_13a",
     "title": "2. Konzert",
     "year": 1937,
@@ -6816,6 +7354,53 @@
     "image_source": "ARC:DE_UA_Freiburg",
     "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1937_06_17a.pdf",
     "date_added": "2025-9-10"
+  },
+  {
+    "id": "CON:1937_10_09b",
+    "title": "Koncert Stow. Miłośników Dawnej Muzyki",
+    "year": 1937,
+    "month": 10,
+    "day": 9,
+    "date": "9 October 1937",
+    "ensemble": "Stowarzyszenie Miłośników Dawnej Muzyki; Poznański Chór Katedralny; Zespół smyczkowy z organami Państwowego Konserwatorjum Warszawskiego",
+    "location": "Sala Konserwatorjum",
+    "city": "Warsaw",
+    "country": "Poland",
+    "google_maps_url": "https://maps.app.goo.gl/dxCWsbdnAonBEcyw8",
+    "latitude": 52.23663323329218,
+    "longitude": 21.023010644178502,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:W_Gieburowski",
+        "name": "W Gieburowski"
+      },
+      {
+        "id": "PER:T_Kiesewetter",
+        "name": "T Kiesewetter"
+      }
+    ],
+    "performers": [
+      {
+        "id": "PER:W_Gieburowski",
+        "name": "W Gieburowski",
+        "role": "conductor"
+      },
+      {
+        "id": "PER:T_Kiesewetter",
+        "name": "T Kiesewetter",
+        "role": "conductor"
+      }
+    ],
+    "archive_ids": [
+      "BIB:PL_Polona"
+    ],
+    "signature": "Biblioteka Narodowa, Dokumenty Życia Społecznego (DŻS), XIXA 5",
+    "image_permissions": "yes",
+    "image_source": "BIB:PL_Polona",
+    "externally_hosted_image": "https://polona.pl/preview/b9d3af7d-78a7-4187-b44c-3dd441acd2cf",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1937_10_09b.pdf",
+    "date_added": "2026-11-26"
   },
   {
     "id": "CON:1938_02_27a",
@@ -7105,6 +7690,65 @@
     "date_added": "2026-11-24"
   },
   {
+    "id": "CON:1939_04_18a",
+    "title": "Koncert Dawnej Muzyki Polskiej",
+    "year": 1939,
+    "month": 4,
+    "day": 18,
+    "date": "18 April 1939",
+    "ensemble": "Międzynarodowe Towarzystwo Muzyki Współczesnej",
+    "location": "Kościół Mariacki",
+    "city": "Krakow",
+    "country": "Poland",
+    "google_maps_url": "https://maps.app.goo.gl/4yArKu9CYsk6dakF7",
+    "latitude": 50.0616411,
+    "longitude": 19.9393903,
+    "introduction": [],
+    "direction": [],
+    "performers": [],
+    "archive_ids": [
+      "BIB:PL_Polona"
+    ],
+    "signature": "Biblioteka Narodowa, Dokumenty Życia Społecznego (DŻS), XIXA 5",
+    "image_permissions": "yes",
+    "image_source": "BIB:PL_Polona",
+    "externally_hosted_image": "https://polona.pl/preview/5e3da7fa-68a4-4b67-8969-84345eae78ab",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1939_04_18a.pdf",
+    "date_added": "2026-11-26"
+  },
+  {
+    "id": "CON:1939_06_10a",
+    "title": "Samedi 10 juin",
+    "year": 1939,
+    "month": 6,
+    "day": 10,
+    "date": "10 June 1939",
+    "ensemble": "Kammerchor de Bâle",
+    "location": "Abbaye de Royaumont",
+    "city": "Asnières-sur-Oise",
+    "country": "France",
+    "google_maps_url": "https://maps.app.goo.gl/jvpTMaCyxXv9GpJn8",
+    "latitude": 49.147639121534944,
+    "longitude": 2.385211999398387,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:Paul_Sacher",
+        "name": "Paul Sacher",
+        "role": "conductor"
+      }
+    ],
+    "performers": [],
+    "archive_ids": [
+      "BIB:FR_Dezede"
+    ],
+    "signature": "Archives de la Fondation Royaumont, Prog 1939-1, 10 juin-1er juillet 1939",
+    "image_permissions": "no",
+    "image_source": "BIB:FR_Dezede",
+    "externally_hosted_image": "https://dezede.org/sources/id/4509/",
+    "date_added": "2026-11-26"
+  },
+  {
     "id": "CON:1939_06_17a",
     "title": "Concert du samedi 17 juin",
     "year": 1939,
@@ -7127,11 +7771,39 @@
     ],
     "performers": [],
     "archive_ids": [
-      "BIB:Dezede"
+      "BIB:FR_Dezede"
     ],
+    "signature": "Archives de la Fondation Royaumont, Prog 1939-3",
     "image_permissions": "no",
     "externally_hosted_image": "https://dezede.org/sources/id/4476/",
     "date_added": "2026-11-17"
+  },
+  {
+    "id": "CON:1939_06_18a",
+    "title": "Wieczór Serenad",
+    "year": 1939,
+    "month": 6,
+    "day": 18,
+    "date": "18 June 1939",
+    "ensemble": "Festiwal Sztuki Dni Krakowa; Orkiestra i Chór Polskiego Radia",
+    "location": "Dziedziniec Biblioteki Jagiellońskiej",
+    "city": "Krakow",
+    "country": "Poland",
+    "google_maps_url": "https://maps.app.goo.gl/CZMD4GqkYagtKC5n6",
+    "latitude": 50.0615639,
+    "longitude": 19.9339309,
+    "introduction": [],
+    "direction": [],
+    "performers": [],
+    "archive_ids": [
+      "BIB:PL_Polona"
+    ],
+    "signature": "Biblioteka Narodowa, Dokumenty Życia Społecznego (DŻS), XIXA 3",
+    "image_permissions": "yes",
+    "image_source": "BIB:PL_Polona",
+    "externally_hosted_image": "https://polona.pl/preview/0ae80353-5382-43c8-aa82-c91e901a9219",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1939_06_18a.pdf",
+    "date_added": "2026-11-26"
   },
   {
     "id": "CON:1939_06_24a",
@@ -7162,8 +7834,9 @@
       }
     ],
     "archive_ids": [
-      "BIB:Dezede"
+      "BIB:FR_Dezede"
     ],
+    "signature": "Archives de la Fondation Royaumont, Prog 1939-4",
     "image_permissions": "no",
     "externally_hosted_image": "https://dezede.org/sources/id/4502/",
     "date_added": "2026-11-17"
@@ -7305,8 +7978,9 @@
       }
     ],
     "archive_ids": [
-      "BIB:Dezede"
+      "BIB:FR_Dezede"
     ],
+    "signature": "Archives de Royaumont, Archives privées",
     "image_permissions": "no",
     "externally_hosted_image": "https://dezede.org/sources/id/17376/",
     "date_added": "2026-11-17"
@@ -9833,6 +10507,107 @@
     "date_added": "2025-3-11"
   },
   {
+    "id": "CON:1944_06_18a",
+    "title": "Orlandi Lassi: Magnum Opus Musicum",
+    "year": 1944,
+    "month": 6,
+    "day": 18,
+    "date": "18 June 1944",
+    "ensemble": "Radio-Bruxelles; Choeur de Radio-Bruxelles",
+    "city": "Brussels",
+    "country": "Belgium",
+    "google_maps_url": "https://maps.app.goo.gl/AYBg8CpJHtVugdqM8",
+    "latitude": 50.848396209856624,
+    "longitude": 4.351040200924536,
+    "introduction": [
+      {
+        "id": "PER:Paul_Hooreman",
+        "name": "Paul Hooreman"
+      }
+    ],
+    "direction": [
+      {
+        "id": "PER:Andre_Souris",
+        "name": "Andre Souris"
+      },
+      {
+        "id": "PER:Maurice_Weynandt",
+        "name": "Maurice Weynandt",
+        "role": "choir director"
+      }
+    ],
+    "performers": [
+      {
+        "id": "PER:Germaine_Teugels",
+        "name": "Germaine Teugels",
+        "role": "singer"
+      },
+      {
+        "id": "PER:Mariette_Martin-Metten",
+        "name": "Mariette Martin-Metten",
+        "role": "singer"
+      },
+      {
+        "id": "PER:Lydia_Sariban",
+        "name": "Lydia Sariban",
+        "role": "singer"
+      },
+      {
+        "id": "PER:Jeanne_sHeeren",
+        "name": "Jeanne sHeeren",
+        "role": "singer"
+      },
+      {
+        "id": "PER:Jeanne_Deroubaix",
+        "name": "Jeanne Deroubaix",
+        "role": "singer"
+      },
+      {
+        "id": "PER:Yetty_Martens",
+        "name": "Yetty Martens",
+        "role": "singer"
+      },
+      {
+        "id": "PER:Frederic_Anspach",
+        "name": "Frederic Anspach",
+        "role": "singer"
+      },
+      {
+        "id": "PER:Jean_Villard",
+        "name": "Jean Villard",
+        "role": "singer"
+      },
+      {
+        "id": "PER:Franz_Mertens",
+        "name": "Franz Mertens",
+        "role": "singer"
+      },
+      {
+        "id": "PER:Franz_Clement",
+        "name": "Franz Clement",
+        "role": "singer"
+      },
+      {
+        "id": "PER:Maurice_de_Groote",
+        "name": "Maurice de Groote",
+        "role": "singer"
+      },
+      {
+        "id": "PER:Rene_Mazy",
+        "name": "Rene Mazy",
+        "role": "singer"
+      }
+    ],
+    "archive_ids": [
+      "ARC:BE_IMEP"
+    ],
+    "signature": "Fonds Franz Mertens",
+    "image_permissions": "yes",
+    "image_source": "ARC:BE_IMEP",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1944_06_18a.pdf",
+    "date_added": "2026-11-25"
+  },
+  {
     "id": "CON:1944_09_02a",
     "title": "Ninth Concert, First Music Institute",
     "year": 1944,
@@ -10146,6 +10921,237 @@
     "date_added": "2026-7-1"
   },
   {
+    "id": "CON:1945_10_19a",
+    "title": "Introduction a la musique anglaise, première séance: De Henry III a Henry VIII",
+    "year": 1945,
+    "month": 10,
+    "day": 19,
+    "date": "19 October 1945",
+    "ensemble": "Studio Musical du Séminaire des Arts; Société Philharmonique de Bruxelles",
+    "location": "Palais des Beaux-Arts",
+    "city": "Brussels",
+    "country": "Belgium",
+    "google_maps_url": "https://maps.app.goo.gl/9mpNHgwHLfxsVM6k9",
+    "latitude": 50.84420954154327,
+    "longitude": 4.360029611113083,
+    "introduction": [
+      {
+        "id": "PER:Paul_Hooreman",
+        "name": "Paul Hooreman"
+      }
+    ],
+    "direction": [
+      {
+        "id": "PER:Andre_Souris",
+        "name": "Andre Souris"
+      }
+    ],
+    "performers": [
+      {
+        "id": "PER:Mariette_Martin-Metten",
+        "name": "Mariette Martin-Metten",
+        "role": "soprano"
+      },
+      {
+        "id": "PER:Jeanne_Deroubaix",
+        "name": "Jeanne Deroubaix",
+        "role": "contralto"
+      },
+      {
+        "id": "PER:Frederic_Anspach",
+        "name": "Frederic Anspach",
+        "role": "tenor"
+      },
+      {
+        "id": "PER:Franz_Mertens",
+        "name": "Franz Mertens",
+        "role": "tenor"
+      },
+      {
+        "id": "PER:Bernardin_Van_Eeckhout",
+        "name": "Bernardin Van Eeckhout",
+        "role": "tenor"
+      },
+      {
+        "id": "PER:Maurice_de_Groote",
+        "name": "Maurice de Groote",
+        "role": "bass"
+      },
+      {
+        "id": "PER:Achiel_van_Beveren",
+        "name": "Achiel van Beveren",
+        "role": "baritone"
+      },
+      {
+        "id": "PER:Charles_Hens",
+        "name": "Charles Hens",
+        "role": "organ"
+      }
+    ],
+    "archive_ids": [
+      "ARC:BE_IMEP"
+    ],
+    "signature": "Fonds Franz Mertens",
+    "image_permissions": "yes",
+    "image_source": "ARC:BE_IMEP",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1945_10_19a.pdf",
+    "date_added": "2026-11-25"
+  },
+  {
+    "id": "CON:1945_10_26a",
+    "title": "Introduction a la musique anglaise, deuxième séance: La Réforme anglicane",
+    "year": 1945,
+    "month": 10,
+    "day": 26,
+    "date": "26 October 1945",
+    "ensemble": "Studio Musical du Séminaire des Arts; Société Philharmonique de Bruxelles",
+    "location": "Palais des Beaux-Arts",
+    "city": "Brussels",
+    "country": "Belgium",
+    "google_maps_url": "https://maps.app.goo.gl/9mpNHgwHLfxsVM6k9",
+    "latitude": 50.84420954154327,
+    "longitude": 4.360029611113083,
+    "introduction": [
+      {
+        "id": "PER:Paul_Hooreman",
+        "name": "Paul Hooreman"
+      }
+    ],
+    "direction": [
+      {
+        "id": "PER:Andre_Souris",
+        "name": "Andre Souris"
+      }
+    ],
+    "performers": [
+      {
+        "id": "PER:Lydia_Sariban",
+        "name": "Lydia Sariban",
+        "role": "soprano"
+      },
+      {
+        "id": "PER:Jeanne_sHeeren",
+        "name": "Jeanne sHeeren",
+        "role": "mezzo-soprano"
+      },
+      {
+        "id": "PER:Jeanne_Deroubaix",
+        "name": "Jeanne Deroubaix",
+        "role": "contralto"
+      },
+      {
+        "id": "PER:Lina_Dauby",
+        "name": "Lina Dauby",
+        "role": "contralto"
+      },
+      {
+        "id": "PER:Frederic_Anspach",
+        "name": "Frederic Anspach",
+        "role": "tenor"
+      },
+      {
+        "id": "PER:Franz_Mertens",
+        "name": "Franz Mertens",
+        "role": "tenor"
+      },
+      {
+        "id": "PER:Willy_Pourtois",
+        "name": "Willy Pourtois",
+        "role": "bass"
+      },
+      {
+        "id": "PER:Achiel_van_Beveren",
+        "name": "Achiel van Beveren",
+        "role": "bass"
+      },
+      {
+        "id": "PER:Charles_Hens",
+        "name": "Charles Hens",
+        "role": "organ"
+      }
+    ],
+    "archive_ids": [
+      "ARC:BE_IMEP"
+    ],
+    "signature": "Fonds Franz Mertens",
+    "image_permissions": "yes",
+    "image_source": "ARC:BE_IMEP",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1945_10_26a.pdf",
+    "date_added": "2026-11-25"
+  },
+  {
+    "id": "CON:1945_11_02a",
+    "title": "Introduction a la musique anglaise, troisième séance: Les Contemporains de Shakespeare",
+    "year": 1945,
+    "month": 11,
+    "day": 2,
+    "date": "2 November 1945",
+    "ensemble": "Studio Musical du Séminaire des Arts; Société Philharmonique de Bruxelles",
+    "location": "Palais des Beaux-Arts",
+    "city": "Brussels",
+    "country": "Belgium",
+    "google_maps_url": "https://maps.app.goo.gl/9mpNHgwHLfxsVM6k9",
+    "latitude": 50.84420954154327,
+    "longitude": 4.360029611113083,
+    "introduction": [
+      {
+        "id": "PER:Paul_Hooreman",
+        "name": "Paul Hooreman"
+      }
+    ],
+    "direction": [
+      {
+        "id": "PER:Andre_Souris",
+        "name": "Andre Souris"
+      }
+    ],
+    "performers": [
+      {
+        "id": "PER:Germaine_Teugels",
+        "name": "Germaine Teugels",
+        "role": "soprano"
+      },
+      {
+        "id": "PER:Jeanne_sHeeren",
+        "name": "Jeanne sHeeren",
+        "role": "mezzo-soprano"
+      },
+      {
+        "id": "PER:Jeanne_Deroubaix",
+        "name": "Jeanne Deroubaix",
+        "role": "contralto"
+      },
+      {
+        "id": "PER:Frederic_Anspach",
+        "name": "Frederic Anspach",
+        "role": "tenor"
+      },
+      {
+        "id": "PER:Franz_Mertens",
+        "name": "Franz Mertens",
+        "role": "tenor"
+      },
+      {
+        "id": "PER:Maurice_de_Groote",
+        "name": "Maurice de Groote",
+        "role": "bass"
+      },
+      {
+        "id": "PER:Zelima_de_Herve",
+        "name": "Zelima de Herve",
+        "role": "harpsichord"
+      }
+    ],
+    "archive_ids": [
+      "ARC:BE_IMEP"
+    ],
+    "signature": "Fonds Franz Mertens",
+    "image_permissions": "yes",
+    "image_source": "ARC:BE_IMEP",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1945_11_02a.pdf",
+    "date_added": "2026-11-25"
+  },
+  {
     "id": "CON:1945_11_04a",
     "title": "Motettenkunst des 16. und 17. Jahrhunderts",
     "year": 1945,
@@ -10181,6 +11187,184 @@
     "image_source": "ARC:DE_UA_Leipzig",
     "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1945_11_04a.pdf",
     "date_added": "2025-2-27"
+  },
+  {
+    "id": "CON:1945_11_07a",
+    "title": "Récital de chant",
+    "year": 1945,
+    "month": 11,
+    "day": 7,
+    "date": "7 November 1945",
+    "ensemble": "Société Philharmonique de Bruxelles",
+    "city": "Brussels",
+    "country": "Belgium",
+    "google_maps_url": "https://maps.app.goo.gl/AYBg8CpJHtVugdqM8",
+    "latitude": 50.848396209856624,
+    "longitude": 4.351040200924536,
+    "introduction": [],
+    "direction": [],
+    "performers": [
+      {
+        "id": "PER:Franz_Mertens",
+        "name": "Franz Mertens",
+        "role": "tenor"
+      },
+      {
+        "id": "PER:Catherine_Maniet-Auny",
+        "name": "Catherine Maniet-Auny",
+        "role": "piano"
+      }
+    ],
+    "archive_ids": [
+      "ARC:BE_IMEP"
+    ],
+    "signature": "Fonds Franz Mertens",
+    "image_permissions": "yes",
+    "image_source": "ARC:BE_IMEP",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1945_11_07a.pdf",
+    "date_added": "2026-11-25"
+  },
+  {
+    "id": "CON:1945_12_08a",
+    "title": "Introduction a la musique anglaise: Le Moyen Age et la Renaissance",
+    "year": 1945,
+    "month": 12,
+    "day": 8,
+    "date": "8 December 1945",
+    "ensemble": "British Council; Association Française d'Action Artistique",
+    "location": "Salle Gaveau",
+    "city": "Paris",
+    "country": "France",
+    "google_maps_url": "https://maps.app.goo.gl/ZLXESf97M17gX4wf7",
+    "latitude": 48.87360607697736,
+    "longitude": 2.3144011493236225,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:Andre_Souris",
+        "name": "Andre Souris"
+      }
+    ],
+    "performers": [
+      {
+        "id": "PER:Germaine_Teugels",
+        "name": "Germaine Teugels",
+        "role": "soprano"
+      },
+      {
+        "id": "PER:Lydia_Sariban",
+        "name": "Lydia Sariban",
+        "role": "soprano"
+      },
+      {
+        "id": "PER:Mariette_Martin-Metten",
+        "name": "Mariette Martin-Metten",
+        "role": "soprano"
+      },
+      {
+        "id": "PER:Jeanne_Deroubaix",
+        "name": "Jeanne Deroubaix",
+        "role": "contralto"
+      },
+      {
+        "id": "PER:Yetty_Martens",
+        "name": "Yetty Martens",
+        "role": "contralto"
+      },
+      {
+        "id": "PER:Henry_de_Valck",
+        "name": "Henry de Valck",
+        "role": "tenor"
+      },
+      {
+        "id": "PER:Franz_Mertens",
+        "name": "Franz Mertens",
+        "role": "tenor"
+      },
+      {
+        "id": "PER:Willy_Pourtois",
+        "name": "Willy Pourtois",
+        "role": "baritone"
+      },
+      {
+        "id": "PER:Edouard_de_Decker",
+        "name": "Edouard de Decker",
+        "role": "bass"
+      },
+      {
+        "id": "PER:Lily_Laskine",
+        "name": "Lily Laskine",
+        "role": "instrumentalist"
+      },
+      {
+        "id": "PER:Alvizet",
+        "name": "Alvizet",
+        "role": "instrumentalist"
+      },
+      {
+        "id": "PER:Bourdariat",
+        "name": "Bourdariat",
+        "role": "instrumentalist"
+      },
+      {
+        "id": "PER:Crunelle",
+        "name": "Crunelle",
+        "role": "instrumentalist"
+      },
+      {
+        "id": "PER:Ginot",
+        "name": "Ginot",
+        "role": "instrumentalist"
+      },
+      {
+        "id": "PER:Grandmaison",
+        "name": "Grandmaison",
+        "role": "instrumentalist"
+      },
+      {
+        "id": "PER:Gromaire",
+        "name": "Gromaire",
+        "role": "instrumentalist"
+      },
+      {
+        "id": "PER:Mignot",
+        "name": "Mignot",
+        "role": "instrumentalist"
+      },
+      {
+        "id": "PER:E_Pasquier",
+        "name": "E Pasquier",
+        "role": "instrumentalist"
+      },
+      {
+        "id": "PER:J_Pasquier",
+        "name": "J Pasquier",
+        "role": "instrumentalist"
+      },
+      {
+        "id": "PER:P_Pasquier",
+        "name": "P Pasquier",
+        "role": "instrumentalist"
+      },
+      {
+        "id": "PER:Passerone",
+        "name": "Passerone",
+        "role": "instrumentalist"
+      },
+      {
+        "id": "PER:Veyron-Lacroix",
+        "name": "Veyron-Lacroix",
+        "role": "instrumentalist"
+      }
+    ],
+    "archive_ids": [
+      "ARC:BE_IMEP"
+    ],
+    "signature": "Fonds Franz Mertens",
+    "image_permissions": "yes",
+    "image_source": "ARC:BE_IMEP",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1945_12_08a.pdf",
+    "date_added": "2026-11-26"
   },
   {
     "id": "CON:1946_03_08a",
@@ -11243,6 +12427,53 @@
     "date_added": "2025-1-23"
   },
   {
+    "id": "CON:1948_02_24a",
+    "title": "Concert of 16th & 17th Century Music",
+    "year": 1948,
+    "month": 2,
+    "day": 24,
+    "date": "24 February 1948",
+    "ensemble": "British Council; Quatuor Vocal de Bruxelles",
+    "location": "23 Avenue Marnix",
+    "city": "Brussels",
+    "country": "Belgium",
+    "google_maps_url": "https://maps.app.goo.gl/8Rvp2GiuwDWJ8pky9",
+    "latitude": 50.83974712551299,
+    "longitude": 4.364702940661746,
+    "introduction": [],
+    "direction": [],
+    "performers": [
+      {
+        "id": "PER:Mariette_Martin-Metten",
+        "name": "Mariette Martin-Metten",
+        "role": "soprano"
+      },
+      {
+        "id": "PER:Jeanne_Deroubaix",
+        "name": "Jeanne Deroubaix",
+        "role": "contralto"
+      },
+      {
+        "id": "PER:Franz_Mertens",
+        "name": "Franz Mertens",
+        "role": "tenor"
+      },
+      {
+        "id": "PER:Rene_Mazy",
+        "name": "Rene Mazy",
+        "role": "bass"
+      }
+    ],
+    "archive_ids": [
+      "ARC:BE_IMEP"
+    ],
+    "signature": "Fonds Franz Mertens",
+    "image_permissions": "yes",
+    "image_source": "ARC:BE_IMEP",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1948_02_24a.pdf",
+    "date_added": "2026-11-26"
+  },
+  {
     "id": "CON:1948_03_07a",
     "title": "Alte und neue Chormusik, Orchesterwerke",
     "year": 1948,
@@ -11582,6 +12813,47 @@
     "date_added": "2025-2-3"
   },
   {
+    "id": "CON:1948_07_03a",
+    "title": "Orgue et clavecin",
+    "year": 1948,
+    "month": 7,
+    "day": 3,
+    "date": "3 July 1948",
+    "location": "Abbaye de Royaumont",
+    "city": "Asnières-sur-Oise",
+    "country": "France",
+    "google_maps_url": "https://maps.app.goo.gl/jvpTMaCyxXv9GpJn8",
+    "latitude": 49.147639121534944,
+    "longitude": 2.385211999398387,
+    "introduction": [
+      {
+        "id": "PER:Norbert_Dufourcq",
+        "name": "Norbert Dufourcq"
+      }
+    ],
+    "direction": [],
+    "performers": [
+      {
+        "id": "PER:A_Marchal",
+        "name": "A Marchal",
+        "role": "organ"
+      },
+      {
+        "id": "PER:Marcelle_de_Lacour",
+        "name": "Marcelle de Lacour",
+        "role": "harpsichord"
+      }
+    ],
+    "archive_ids": [
+      "BIB:FR_Dezede"
+    ],
+    "signature": "Archives de la Fondation Royaumont, Prog 1948-5, 20 juin-4 juillet 1948",
+    "image_permissions": "no",
+    "image_source": "BIB:FR_Dezede",
+    "externally_hosted_image": "https://dezede.org/sources/id/17331/",
+    "date_added": "2026-11-26"
+  },
+  {
     "id": "CON:1948_07_06a",
     "title": "Das deutsche Lied um 1500",
     "year": 1948,
@@ -11742,8 +13014,9 @@
       }
     ],
     "archive_ids": [
-      "BIB:Dezede"
+      "BIB:FR_Dezede"
     ],
+    "signature": "Archives de la Fondation Royaumont, Centre culturel international de Royaumont-2 1948",
     "image_permissions": "no",
     "externally_hosted_image": "https://dezede.org/sources/id/22947/",
     "date_added": "2026-11-17"
@@ -12369,6 +13642,99 @@
     "date_added": "2025-3-26"
   },
   {
+    "id": "CON:1949_06_11a",
+    "title": "Primitifs français",
+    "year": 1949,
+    "month": 6,
+    "day": 11,
+    "date": "11 June 1949",
+    "location": "Abbaye de Royaumont",
+    "city": "Asnières-sur-Oise",
+    "country": "France",
+    "google_maps_url": "https://maps.app.goo.gl/jvpTMaCyxXv9GpJn8",
+    "latitude": 49.147639121534944,
+    "longitude": 2.385211999398387,
+    "introduction": [
+      {
+        "id": "PER:Serge_Moreux",
+        "name": "Serge Moreux"
+      }
+    ],
+    "direction": [
+      {
+        "id": "PER:Elisabeth_Brasseur",
+        "name": "Elisabeth Brasseur",
+        "role": "conductor"
+      }
+    ],
+    "performers": [
+      {
+        "id": "PER:Gaston_Litaize",
+        "name": "Gaston Litaize",
+        "role": "organ"
+      },
+      {
+        "id": "PER:Leila_Ben_Sedira",
+        "name": "Leila Ben Sedira"
+      },
+      {
+        "id": "PER:Yves_Tessier",
+        "name": "Yves Tessier"
+      },
+      {
+        "id": "PER:Jean_Lafon",
+        "name": "Jean Lafon",
+        "role": "guitar"
+      }
+    ],
+    "archive_ids": [
+      "BIB:FR_Dezede"
+    ],
+    "signature": "Archives de la Fondation Royaumont, Prog 1949-1, 11-26 juin 1949",
+    "image_permissions": "no",
+    "image_source": "BIB:FR_Dezede",
+    "externally_hosted_image": "https://dezede.org/sources/id/17333/",
+    "date_added": "2026-11-26"
+  },
+  {
+    "id": "CON:1949_06_19a",
+    "title": "Musique italienne",
+    "year": 1949,
+    "month": 6,
+    "day": 19,
+    "date": "19 June 1949",
+    "ensemble": "I Cantori Veronesi",
+    "location": "Abbaye de Royaumont",
+    "city": "Asnières-sur-Oise",
+    "country": "France",
+    "google_maps_url": "https://maps.app.goo.gl/jvpTMaCyxXv9GpJn8",
+    "latitude": 49.147639121534944,
+    "longitude": 2.385211999398387,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:Pina_Agostini_Bitelli",
+        "name": "Pina Agostini Bitelli",
+        "role": "conductor"
+      }
+    ],
+    "performers": [
+      {
+        "id": "PER:Gaston_Litaize",
+        "name": "Gaston Litaize",
+        "role": "organ"
+      }
+    ],
+    "archive_ids": [
+      "BIB:FR_Dezede"
+    ],
+    "signature": "Archives de la Fondation Royaumont, Prog 1949-1, 11-26 juin 1949",
+    "image_permissions": "no",
+    "image_source": "BIB:FR_Dezede",
+    "externally_hosted_image": "https://dezede.org/sources/id/17333/",
+    "date_added": "2026-11-26"
+  },
+  {
     "id": "CON:1949_06_21a",
     "title": "Klingende Musikgeschichte: Die Musik an der Universität Köln zur Humanistenzeit",
     "year": 1949,
@@ -12784,6 +14150,168 @@
     "date_added": "2026-9-25"
   },
   {
+    "id": "CON:1950_06_11a",
+    "title": "L'age d'or de la polyphonie",
+    "year": 1950,
+    "month": 6,
+    "day": 11,
+    "date": "11 June 1950",
+    "ensemble": "Musique oubliée; Ensemble vocal Marcel Couraud",
+    "location": "Abbaye de Royaumont",
+    "city": "Asnières-sur-Oise",
+    "country": "France",
+    "google_maps_url": "https://maps.app.goo.gl/jvpTMaCyxXv9GpJn8",
+    "latitude": 49.147639121534944,
+    "longitude": 2.385211999398387,
+    "introduction": [],
+    "direction": [],
+    "performers": [
+      {
+        "id": "PER:Maurice_Durufle",
+        "name": "Maurice Durufle",
+        "role": "organ"
+      }
+    ],
+    "archive_ids": [
+      "BIB:FR_Dezede"
+    ],
+    "signature": "Archives de la Fondation Royaumont, Prog 1950-2, 10 juin-2 juillet 1950",
+    "image_permissions": "no",
+    "image_source": "BIB:FR_Dezede",
+    "externally_hosted_image": "https://dezede.org/sources/id/17335/",
+    "date_added": "2026-11-26"
+  },
+  {
+    "id": "CON:1950_06_24a",
+    "title": "La grande époque de la Reine Elizabeth",
+    "year": 1950,
+    "month": 6,
+    "day": 24,
+    "date": "24 June 1950",
+    "location": "Abbaye de Royaumont",
+    "city": "Asnières-sur-Oise",
+    "country": "France",
+    "google_maps_url": "https://maps.app.goo.gl/jvpTMaCyxXv9GpJn8",
+    "latitude": 49.147639121534944,
+    "longitude": 2.385211999398387,
+    "introduction": [],
+    "direction": [],
+    "performers": [
+      {
+        "id": "PER:J_Liegner",
+        "name": "J Liegner",
+        "role": "soprano"
+      },
+      {
+        "id": "PER:Marjorie_Yovanovic",
+        "name": "Marjorie Yovanovic",
+        "role": "soprano"
+      },
+      {
+        "id": "PER:Nanie_Sabord",
+        "name": "Nanie Sabord",
+        "role": "contralto"
+      },
+      {
+        "id": "PER:Yves_Tessier",
+        "name": "Yves Tessier",
+        "role": "tenor"
+      },
+      {
+        "id": "PER:Roger_Fowler",
+        "name": "Roger Fowler",
+        "role": "bass"
+      },
+      {
+        "id": "PER:Marcelle_de_Lacour",
+        "name": "Marcelle de Lacour",
+        "role": "virginal"
+      },
+      {
+        "id": "PER:Gaston_Litaize",
+        "name": "Gaston Litaize",
+        "role": "organ"
+      },
+      {
+        "id": "PER:Gaston_Fabian",
+        "name": "Gaston Fabian",
+        "role": "lute"
+      }
+    ],
+    "archive_ids": [
+      "BIB:FR_Dezede"
+    ],
+    "signature": "Archives de la Fondation Royaumont, Prog 1950-2, 10 juin-2 juillet 1950",
+    "image_permissions": "no",
+    "image_source": "BIB:FR_Dezede",
+    "externally_hosted_image": "https://dezede.org/sources/id/17335/",
+    "date_added": "2026-11-26"
+  },
+  {
+    "id": "CON:1950_06_25a",
+    "title": "Musique espagnole",
+    "year": 1950,
+    "month": 6,
+    "day": 25,
+    "date": "25 June 1950",
+    "ensemble": "Agrupacion Coral de Camara de Pampelune",
+    "location": "Abbaye de Royaumont",
+    "city": "Asnières-sur-Oise",
+    "country": "France",
+    "google_maps_url": "https://maps.app.goo.gl/jvpTMaCyxXv9GpJn8",
+    "latitude": 49.147639121534944,
+    "longitude": 2.385211999398387,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:Luis_Morondo",
+        "name": "Luis Morondo",
+        "role": "conductor"
+      }
+    ],
+    "performers": [],
+    "archive_ids": [
+      "BIB:FR_Dezede"
+    ],
+    "signature": "Archives de la Fondation Royaumont, Prog 1950-2, 10 juin-2 juillet 1950",
+    "image_permissions": "no",
+    "image_source": "BIB:FR_Dezede",
+    "externally_hosted_image": "https://dezede.org/sources/id/17335/",
+    "date_added": "2026-11-26"
+  },
+  {
+    "id": "CON:1950_07_02a",
+    "title": "Musique sacrée",
+    "year": 1950,
+    "month": 7,
+    "day": 2,
+    "date": "2 July 1950",
+    "ensemble": "La Société des Chanteurs de Saint-Eustache",
+    "location": "Abbaye de Royaumont",
+    "city": "Asnières-sur-Oise",
+    "country": "France",
+    "google_maps_url": "https://maps.app.goo.gl/jvpTMaCyxXv9GpJn8",
+    "latitude": 49.147639121534944,
+    "longitude": 2.385211999398387,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:RP_Martin",
+        "name": "RP Martin",
+        "role": "conductor"
+      }
+    ],
+    "performers": [],
+    "archive_ids": [
+      "BIB:FR_Dezede"
+    ],
+    "signature": "Archives de la Fondation Royaumont, Prog 1950-2, 10 juin-2 juillet 1950",
+    "image_permissions": "no",
+    "image_source": "BIB:FR_Dezede",
+    "externally_hosted_image": "https://dezede.org/sources/id/17335/",
+    "date_added": "2026-11-26"
+  },
+  {
     "id": "CON:1951_02_25a",
     "title": "Motetten und Madrigale",
     "year": 1951,
@@ -12960,6 +14488,47 @@
     "date_added": "2025-2-28"
   },
   {
+    "id": "CON:1951_06_16b",
+    "title": "Musique italienne des XVIIe et XVIIIe siècles",
+    "year": 1951,
+    "month": 6,
+    "day": 16,
+    "date": "16 June 1951",
+    "ensemble": "Le Collegium Musicum de Paris",
+    "location": "Abbaye de Royaumont",
+    "city": "Asnières-sur-Oise",
+    "country": "France",
+    "google_maps_url": "https://maps.app.goo.gl/jvpTMaCyxXv9GpJn8",
+    "latitude": 49.147639121534944,
+    "longitude": 2.385211999398387,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:Roland_Douat",
+        "name": "Roland Douat",
+        "role": "conductor"
+      }
+    ],
+    "performers": [
+      {
+        "id": "PER:Graziella_Sciutti",
+        "name": "Graziella Sciutti"
+      },
+      {
+        "id": "PER:Gerard_Souzay",
+        "name": "Gerard Souzay"
+      }
+    ],
+    "archive_ids": [
+      "BIB:FR_Dezede"
+    ],
+    "signature": "Archives de la Fondation Royaumont, Prog 1951-3, 9-24 juin 1951",
+    "image_permissions": "no",
+    "image_source": "BIB:FR_Dezede",
+    "externally_hosted_image": "https://dezede.org/sources/id/17320/",
+    "date_added": "2026-11-26"
+  },
+  {
     "id": "CON:1951_06_17a",
     "title": "Serenade im Park: Volkslieder und Madrigale, Divertimenti für Bläser von Wolfgang Amadeus Mozart",
     "year": 1951,
@@ -13018,6 +14587,38 @@
     "signature": "Nederlands Kamerkoor, Box 18",
     "image_permissions": "no",
     "date_added": "2025-1-23"
+  },
+  {
+    "id": "CON:1951_06_23a",
+    "title": "Dix siècles de polyphonie espagnole",
+    "year": 1951,
+    "month": 6,
+    "day": 23,
+    "date": "23 June 1951",
+    "ensemble": "Agrupacion Coral de Camara de Pamplona",
+    "location": "Abbaye de Royaumont",
+    "city": "Asnières-sur-Oise",
+    "country": "France",
+    "google_maps_url": "https://maps.app.goo.gl/jvpTMaCyxXv9GpJn8",
+    "latitude": 49.147639121534944,
+    "longitude": 2.385211999398387,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:Luis_Morondo",
+        "name": "Luis Morondo",
+        "role": "conductor"
+      }
+    ],
+    "performers": [],
+    "archive_ids": [
+      "BIB:FR_Dezede"
+    ],
+    "signature": "Archives de la Fondation Royaumont, Prog 1951-3, 9-24 juin 1951",
+    "image_permissions": "no",
+    "image_source": "BIB:FR_Dezede",
+    "externally_hosted_image": "https://dezede.org/sources/id/17320/",
+    "date_added": "2026-11-26"
   },
   {
     "id": "CON:1951_07_10a",
@@ -13137,6 +14738,43 @@
     "signature": "Zug 800/34, Collegium Musicum, Chronik, 1947–1954",
     "image_permissions": "no",
     "date_added": "2025-3-26"
+  },
+  {
+    "id": "CON:1951_12_14a",
+    "title": "Audition de musique ancienne",
+    "year": 1951,
+    "month": 12,
+    "day": 14,
+    "date": "14 December 1951",
+    "ensemble": "Les Matinées de Saint-Grégoire; Groupe vocal de Saint-Grégoire",
+    "location": "École de Musique religieuse Saint-Grégoire, 46 rue Roc Saint-Nicaise",
+    "city": "Tournai",
+    "country": "Belgium",
+    "google_maps_url": "https://maps.app.goo.gl/KjwYRVmQFJ99Fq8S6",
+    "latitude": 50.60526220076262,
+    "longitude": 3.384464554047518,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:A_Delzenne",
+        "name": "A Delzenne"
+      }
+    ],
+    "performers": [
+      {
+        "id": "PER:Franz_Mertens",
+        "name": "Franz Mertens",
+        "role": "tenor"
+      }
+    ],
+    "archive_ids": [
+      "ARC:BE_IMEP"
+    ],
+    "signature": "Fonds Franz Mertens",
+    "image_permissions": "yes",
+    "image_source": "ARC:BE_IMEP",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1951_12_14a.pdf",
+    "date_added": "2026-11-26"
   },
   {
     "id": "CON:1951_12_22a",
@@ -13696,6 +15334,105 @@
     "date_added": "2025-1-23"
   },
   {
+    "id": "CON:1952_06_07a",
+    "title": "Merveilles du chant choral",
+    "year": 1952,
+    "month": 6,
+    "day": 7,
+    "date": "7 June 1952",
+    "ensemble": "Semaines Musicales Internationales de Royaumont; Agrupacion Coral de Camara de Pamplona",
+    "location": "Abbaye de Royaumont",
+    "city": "Asnières-sur-Oise",
+    "country": "France",
+    "google_maps_url": "https://maps.app.goo.gl/jvpTMaCyxXv9GpJn8",
+    "latitude": 49.147639121534944,
+    "longitude": 2.385211999398387,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:Luis_Morondo",
+        "name": "Luis Morondo"
+      }
+    ],
+    "performers": [],
+    "archive_ids": [
+      "ARC:BE_IMEP",
+      "BIB:FR_Dezede"
+    ],
+    "signature": "Fonds Franz Mertens; Archives de la Fondation Royaumont, Prog 1952-2, 7-22 juin 1952",
+    "image_permissions": "yes",
+    "image_source": "ARC:BE_IMEP",
+    "externally_hosted_image": "https://dezede.org/sources/id/17323/",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1952_06_07a.pdf",
+    "date_added": "2026-11-26",
+    "date_modified": "2026-11-27"
+  },
+  {
+    "id": "CON:1952_06_08a",
+    "title": "Victoria y el Renacimiento Español",
+    "year": 1952,
+    "month": 6,
+    "day": 8,
+    "date": "8 June 1952",
+    "ensemble": "Semaines Musicales Internationales de Royaumont; Agrupacion Coral de Camara de Pamplona",
+    "location": "Abbaye de Royaumont",
+    "city": "Asnières-sur-Oise",
+    "country": "France",
+    "google_maps_url": "https://maps.app.goo.gl/jvpTMaCyxXv9GpJn8",
+    "latitude": 49.147639121534944,
+    "longitude": 2.385211999398387,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:Luis_Morondo",
+        "name": "Luis Morondo"
+      }
+    ],
+    "performers": [],
+    "archive_ids": [
+      "ARC:BE_IMEP",
+      "BIB:FR_Dezede"
+    ],
+    "signature": "Fonds Franz Mertens; Archives de la Fondation Royaumont, Prog 1952-2, 7-22 juin 1952",
+    "image_permissions": "yes",
+    "image_source": "ARC:BE_IMEP",
+    "externally_hosted_image": "https://dezede.org/sources/id/17323/",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1952_06_08a.pdf",
+    "date_added": "2026-11-26",
+    "date_modified": "2026-11-27"
+  },
+  {
+    "id": "CON:1952_06_21a",
+    "title": "Polyphonie belge au XVIe siècle",
+    "year": 1952,
+    "month": 6,
+    "day": 21,
+    "date": "21 June 1952",
+    "ensemble": "Semaines Musicales Internationales de Royaumont; Groupe Vocal Fritz Hoyois",
+    "location": "Abbaye de Royaumont",
+    "city": "Asnières-sur-Oise",
+    "country": "France",
+    "google_maps_url": "https://maps.app.goo.gl/jvpTMaCyxXv9GpJn8",
+    "latitude": 49.147639121534944,
+    "longitude": 2.385211999398387,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:Fritz_Hoyois",
+        "name": "Fritz Hoyois"
+      }
+    ],
+    "performers": [],
+    "archive_ids": [
+      "ARC:BE_IMEP"
+    ],
+    "signature": "Fonds Franz Mertens",
+    "image_permissions": "yes",
+    "image_source": "ARC:BE_IMEP",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1952_06_21a.pdf",
+    "date_added": "2026-11-26"
+  },
+  {
     "id": "CON:1952_07_01a",
     "title": "Schlesische Musik des 15. und 16. Jahrhunderts",
     "year": 1952,
@@ -14174,6 +15911,96 @@
     "signature": "Zug 800/34, Collegium Musicum, Chronik, 1947–1954",
     "image_permissions": "no",
     "date_added": "2025-4-1"
+  },
+  {
+    "id": "CON:1953_04_23a",
+    "title": "Concert Spirituel - Geestelijk Concert",
+    "year": 1953,
+    "month": 4,
+    "day": 23,
+    "date": "23 April 1953",
+    "ensemble": "Les petits Chanteurs sans nom",
+    "location": "Eglise Notre-Dame de Lourdes",
+    "city": "Jette",
+    "country": "Belgium",
+    "google_maps_url": "https://maps.app.goo.gl/r8hc3pSmM9LSjVFK8",
+    "latitude": 50.87986750127639,
+    "longitude": 4.334634749973363,
+    "introduction": [],
+    "direction": [],
+    "performers": [],
+    "archive_ids": [
+      "ARC:BE_IMEP"
+    ],
+    "signature": "Fonds Franz Mertens",
+    "image_permissions": "yes",
+    "image_source": "ARC:BE_IMEP",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1953_04_23a.pdf",
+    "date_added": "2026-11-26"
+  },
+  {
+    "id": "CON:1953_06_07a",
+    "title": "Victoria ou le mysticisme musical Espagnol; La Tonadilla Espagnole",
+    "year": 1953,
+    "month": 6,
+    "day": 7,
+    "date": "7 June 1953",
+    "ensemble": "Agrupacion Coral de Camara de Pamplona",
+    "location": "Abbaye de Royaumont",
+    "city": "Asnières-sur-Oise",
+    "country": "France",
+    "google_maps_url": "https://maps.app.goo.gl/jvpTMaCyxXv9GpJn8",
+    "latitude": 49.147639121534944,
+    "longitude": 2.385211999398387,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:Luis_Morondo",
+        "name": "Luis Morondo",
+        "role": "conductor"
+      }
+    ],
+    "performers": [],
+    "archive_ids": [
+      "BIB:FR_Dezede"
+    ],
+    "signature": "Archives de la Fondation Royaumont, Prog 1953-2, 6-21 juin 1953",
+    "image_permissions": "no",
+    "image_source": "BIB:FR_Dezede",
+    "externally_hosted_image": "https://dezede.org/sources/id/17325/",
+    "date_added": "2026-11-26"
+  },
+  {
+    "id": "CON:1953_06_13a",
+    "title": "Musique française",
+    "year": 1953,
+    "month": 6,
+    "day": 13,
+    "date": "13 June 1953",
+    "ensemble": "Ensemble vocal de Paris",
+    "location": "Abbaye de Royaumont",
+    "city": "Asnières-sur-Oise",
+    "country": "France",
+    "google_maps_url": "https://maps.app.goo.gl/jvpTMaCyxXv9GpJn8",
+    "latitude": 49.147639121534944,
+    "longitude": 2.385211999398387,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:Andre_Jouve",
+        "name": "Andre Jouve",
+        "role": "conductor"
+      }
+    ],
+    "performers": [],
+    "archive_ids": [
+      "BIB:FR_Dezede"
+    ],
+    "signature": "Archives de la Fondation Royaumont, Prog 1953-2, 6-21 juin 1953",
+    "image_permissions": "no",
+    "image_source": "BIB:FR_Dezede",
+    "externally_hosted_image": "https://dezede.org/sources/id/17325/",
+    "date_added": "2026-11-26"
   },
   {
     "id": "CON:1953_06_30a",
@@ -14766,6 +16593,44 @@
     "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1954_05_15a.pdf",
     "date_added": "2025-1-23",
     "date_modified": "2026-9-25"
+  },
+  {
+    "id": "CON:1954_06_26a",
+    "title": "1er concert de musique ancienne byzantine",
+    "year": 1954,
+    "month": 6,
+    "day": 26,
+    "date": "26 June 1954",
+    "ensemble": "Schola Melurgica de l'Abbaye de Grottaferrata",
+    "location": "Abbaye de Royaumont",
+    "city": "Asnières-sur-Oise",
+    "country": "France",
+    "google_maps_url": "https://maps.app.goo.gl/jvpTMaCyxXv9GpJn8",
+    "latitude": 49.147639121534944,
+    "longitude": 2.385211999398387,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:Dom_Lorenzo_Tardo",
+        "name": "Dom Lorenzo Tardo",
+        "role": "conductor"
+      }
+    ],
+    "performers": [
+      {
+        "id": "PER:Maurice_Durufle",
+        "name": "Maurice Durufle",
+        "role": "organ"
+      }
+    ],
+    "archive_ids": [
+      "BIB:FR_Dezede"
+    ],
+    "signature": "Archives de la Fondation Royaumont, Prog 1954-1, 19 juin-4 juillet 1954",
+    "image_permissions": "no",
+    "image_source": "BIB:FR_Dezede",
+    "externally_hosted_image": "https://dezede.org/sources/id/17328/",
+    "date_added": "2026-11-26"
   },
   {
     "id": "CON:1954_07_08a",
@@ -16359,6 +18224,68 @@
     "date_added": "2025-3-25"
   },
   {
+    "id": "CON:1955_12_11a",
+    "title": "Audition de musique ancienne",
+    "year": 1955,
+    "month": 12,
+    "day": 11,
+    "date": "11 December 1955",
+    "ensemble": "Les Matinées de Saint-Grégoire; Groupe Vocal de Saint-Grégoire",
+    "location": "Salle de l'étage de la Halle-aux-Draps",
+    "city": "Tournai",
+    "country": "Belgium",
+    "google_maps_url": "https://maps.app.goo.gl/sQuUbKjjVXVoBzxv9",
+    "latitude": 50.60600367123969,
+    "longitude": 3.3870628509096825,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:A_Delzenne",
+        "name": "A Delzenne"
+      }
+    ],
+    "performers": [
+      {
+        "id": "PER:Franz_Mertens",
+        "name": "Franz Mertens",
+        "role": "tenor"
+      },
+      {
+        "id": "PER:Michel_Podolski",
+        "name": "Michel Podolski",
+        "role": "lute"
+      },
+      {
+        "id": "PER:Mme_L_de_Ryckman",
+        "name": "Mme L de Ryckman",
+        "role": "soloist"
+      },
+      {
+        "id": "PER:Mlle_Gh_Voiturier",
+        "name": "Mlle Gh Voiturier",
+        "role": "soloist"
+      },
+      {
+        "id": "PER:M_A_Beghin",
+        "name": "M A Beghin",
+        "role": "soloist"
+      },
+      {
+        "id": "PER:M_F_Jorion",
+        "name": "M F Jorion",
+        "role": "soloist"
+      }
+    ],
+    "archive_ids": [
+      "ARC:BE_IMEP"
+    ],
+    "signature": "Fonds Franz Mertens",
+    "image_permissions": "yes",
+    "image_source": "ARC:BE_IMEP",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1955_12_11a.pdf",
+    "date_added": "2026-11-26"
+  },
+  {
     "id": "CON:1955_12_18a",
     "title": "Muziek van de Ars nova",
     "year": 1955,
@@ -17808,6 +19735,53 @@
     "date_added": "2025-1-23"
   },
   {
+    "id": "CON:1957_04_05a",
+    "title": "Doulce France: sa musique, sa poesie, des trouveres a Poulenc",
+    "year": 1957,
+    "month": 4,
+    "day": 5,
+    "date": "5 April 1957",
+    "ensemble": "L'Atelier a.s.b.l.",
+    "location": "Rue de Commerce 51",
+    "city": "Brussels",
+    "country": "Belgium",
+    "google_maps_url": "https://maps.app.goo.gl/FTLZeD5CTvxsSksK9",
+    "latitude": 50.84212271866607,
+    "longitude": 4.368639526882826,
+    "introduction": [
+      {
+        "id": "PER:Georges_Sion",
+        "name": "Georges Sion"
+      }
+    ],
+    "direction": [],
+    "performers": [
+      {
+        "id": "PER:Lou_van_Oppen",
+        "name": "Lou van Oppen",
+        "role": "reciter"
+      },
+      {
+        "id": "PER:Franz_Mertens",
+        "name": "Franz Mertens",
+        "role": "tenor"
+      },
+      {
+        "id": "PER:Marcel_Druart",
+        "name": "Marcel Druart",
+        "role": "piano"
+      }
+    ],
+    "archive_ids": [
+      "ARC:BE_IMEP"
+    ],
+    "signature": "Fonds Franz Mertens",
+    "image_permissions": "yes",
+    "image_source": "ARC:BE_IMEP",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1957_04_05a.pdf",
+    "date_added": "2026-11-26"
+  },
+  {
     "id": "CON:1957_04_13a",
     "title": "Humanism in the Music of the Renaissance: North and South",
     "year": 1957,
@@ -18114,6 +20088,53 @@
     "signature": "Zug 800/35 (Collegium Musicum, Chronik, 1954–1961)",
     "image_permissions": "no",
     "date_added": "2025-3-24"
+  },
+  {
+    "id": "CON:1957_11_24a",
+    "title": "Concert d'Hiver",
+    "year": 1957,
+    "month": 11,
+    "day": 24,
+    "date": "24 November 1957",
+    "ensemble": "La Psallette du Séminaire",
+    "location": "Séminaire de Floreffe",
+    "city": "Floreffe",
+    "country": "Belgium",
+    "google_maps_url": "https://maps.app.goo.gl/ompHTkcyCTh7C8kD8",
+    "latitude": 50.432657022125504,
+    "longitude": 4.759422360698446,
+    "introduction": [],
+    "direction": [],
+    "performers": [
+      {
+        "id": "PER:Franz_Mertens",
+        "name": "Franz Mertens",
+        "role": "tenor"
+      },
+      {
+        "id": "PER:Charles_Mac_Guire",
+        "name": "Charles Mac Guire",
+        "role": "transverse flute"
+      },
+      {
+        "id": "PER:Jean_Baily",
+        "name": "Jean Baily",
+        "role": "bassoon"
+      },
+      {
+        "id": "PER:Jean_van_de_Cauter",
+        "name": "Jean van de Cauter",
+        "role": "continuo"
+      }
+    ],
+    "archive_ids": [
+      "ARC:BE_IMEP"
+    ],
+    "signature": "Fonds Franz Mertens",
+    "image_permissions": "yes",
+    "image_source": "ARC:BE_IMEP",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1957_11_24a.pdf",
+    "date_added": "2026-11-26"
   },
   {
     "id": "CON:1957_11_30a",
@@ -19040,6 +21061,77 @@
     "program_notes": "Too many changes to be sure who the performers were",
     "image_permissions": "no",
     "date_added": "2025-9-11"
+  },
+  {
+    "id": "CON:1959_01_19a",
+    "title": "Musiques ceremonielles",
+    "year": 1959,
+    "month": 1,
+    "day": 19,
+    "date": "19 January 1959",
+    "ensemble": "Emissions françaises; Les Choeurs de l'I.N.R.",
+    "location": "Studio 4",
+    "city": "Brussels",
+    "country": "Belgium",
+    "google_maps_url": "https://maps.app.goo.gl/pN2SSFDAMjDqWmNr6",
+    "latitude": 50.826851098011986,
+    "longitude": 4.373810112838221,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:Denis_Stevens",
+        "name": "Denis Stevens"
+      },
+      {
+        "id": "PER:Rene_Mazy",
+        "name": "Rene Mazy"
+      }
+    ],
+    "performers": [
+      {
+        "id": "PER:Maria_Ceuppens",
+        "name": "Maria Ceuppens",
+        "role": "soprano"
+      },
+      {
+        "id": "PER:Francine_Dandoy",
+        "name": "Francine Dandoy",
+        "role": "soprano"
+      },
+      {
+        "id": "PER:Jeanne_Deroubaix",
+        "name": "Jeanne Deroubaix",
+        "role": "contralto"
+      },
+      {
+        "id": "PER:Christiane_Plessis",
+        "name": "Christiane Plessis",
+        "role": "contralto"
+      },
+      {
+        "id": "PER:Bernard_De_Pauw",
+        "name": "Bernard De Pauw",
+        "role": "tenor"
+      },
+      {
+        "id": "PER:Franz_Mertens",
+        "name": "Franz Mertens",
+        "role": "tenor"
+      },
+      {
+        "id": "PER:Tony_Vander_Heyde",
+        "name": "Tony Vander Heyde",
+        "role": "bass"
+      }
+    ],
+    "archive_ids": [
+      "ARC:BE_IMEP"
+    ],
+    "signature": "Fonds Franz Mertens",
+    "image_permissions": "yes",
+    "image_source": "ARC:BE_IMEP",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1959_01_19a.pdf",
+    "date_added": "2026-11-26"
   },
   {
     "id": "CON:1959_01_28a",

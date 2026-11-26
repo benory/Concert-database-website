@@ -103,7 +103,7 @@
     "publication_year": "2002"
   },
   {
-    "id": "BIB:Dezede",
+    "id": "BIB:FR_Dezede",
     "container_title": "Dezède: archives et chronologie des spectacles"
   },
   {
@@ -559,6 +559,10 @@
     "location": "Paris",
     "publisher": "Félix Alcan",
     "publication_year": "1909"
+  },
+  {
+    "id": "BIB:PL_Polona",
+    "container_title": "Polona:"
   },
   {
     "id": "EDN:Molitor_1911",
