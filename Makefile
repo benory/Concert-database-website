@@ -7,7 +7,7 @@ COMPOSERS_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrm
 PEOPLE_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmWzRzMWzJjjU9kShRd4KU/gviz/tq?tqx=out:json&gid=1536272733&range=A:N&headers=1
 SOURCES_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmWzRzMWzJjjU9kShRd4KU/gviz/tq?tqx=out:json&gid=1344935347&range=A:G&headers=1
 EARLY_EDITIONS_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmWzRzMWzJjjU9kShRd4KU/gviz/tq?tqx=out:json&gid=327907017&range=A:L&headers=1
-BIBLIOGRAPHY_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmWzRzMWzJjjU9kShRd4KU/gviz/tq?tqx=out:json&gid=1591477092&range=A:L&headers=1
+BIBLIOGRAPHY_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmWzRzMWzJjjU9kShRd4KU/gviz/tq?tqx=out:json&gid=1591477092&range=A:O&headers=1
 ARCHIVES_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmWzRzMWzJjjU9kShRd4KU/gviz/tq?tqx=out:json&gid=1929140918&range=A:I&headers=1
 
 RAW_DIR := .cache/data

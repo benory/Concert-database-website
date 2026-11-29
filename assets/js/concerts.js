@@ -211,7 +211,7 @@
     const previewButton = fragment.querySelector("[data-program-select]");
     previewButton.setAttribute("aria-label", `Preview program for ${concert.title || "untitled concert"}`);
     previewButton.setAttribute("aria-expanded", String(concert.id === previewedId));
-    DB.renderLocation(fragment.querySelector("[data-program-meta]"), concert);
+    DB.renderLocation(fragment.querySelector("[data-program-meta]"), concert, { onMapSelect: focusConcertLocation });
     setCardLine(fragment.querySelector("[data-program-ensemble]"), ensemble);
     setCardLine(fragment.querySelector("[data-program-direction]"), directionLabel);
     renderCardHits(fragment.querySelector("[data-program-hits]"), concert, filters);
@@ -334,6 +334,16 @@
       window.requestAnimationFrame(() => {
         document.querySelector(`[data-concert-id="${CSS.escape(restoreId)}"] [data-program-select]`)?.focus({ preventScroll: true });
       });
+    }
+  }
+
+  function focusConcertLocation(concert) {
+    if (!maps) return;
+    hideProgramPreview({ restoreFocus: false, restoreMapView: false });
+    window.cancelAnimationFrame(previewMapRestoreFrame);
+    maps.focusConcert(concert);
+    if (window.matchMedia("(max-width: 1000px)").matches) {
+      mapView?.scrollIntoView({ behavior: "smooth", block: "start" });
     }
   }
 

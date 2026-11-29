@@ -91,6 +91,7 @@ function loadMaps() {
           this.zoom = zoom;
           return this;
         },
+        openPopup() { return this; },
         remove() {},
       };
       instances.push(map);
@@ -100,7 +101,7 @@ function loadMaps() {
     layerGroup() { return { addTo() {}, clearLayers() {}, addLayer() {} }; },
     circleMarker() { return { bindPopup() {}, on() {}, openPopup() {} }; },
   };
-  const window = { L: leaflet, ResizeObserver, ConcertDB: { normalize: (value) => String(value || "").toLowerCase() }, ...frame };
+  const window = { L: leaflet, ResizeObserver, ConcertDB: { normalize: (value) => String(value || "").toLowerCase(), programUrl: () => "/program/", escapeHtml: (value) => value, locationLabel: () => "Venue" }, ...frame };
   vm.runInNewContext(fs.readFileSync(path.join(root, "assets/js/maps.js"), "utf8"), {
     window,
     ResizeObserver,
@@ -174,6 +175,29 @@ check("a snapshot cannot move a map after its region changes", () => {
   assert.deepEqual(toggleRaw.calls, []);
 });
 
+check("location selection switches to America and zooms to the venue", () => {
+  const concert = { id: "ann-arbor", country: "United States", latitude: 42.28, longitude: -83.74 };
+  maps.buttons[0].click();
+  toggleRaw.calls.length = 0;
+  assert.equal(toggle.focusConcert(concert), true);
+  assert.equal(toggle.captureView().region, "us");
+  assert.deepEqual(toggleRaw.calls.find(([name]) => name === "setView"), ["setView", [42.28, -83.74], 14, { animate: false }]);
+});
+check("European location selection switches regions and preserves a closer zoom", () => {
+  assert.equal(maps.api.regionFor({ country: "Czechia" }), "europe");
+  assert.equal(maps.api.regionFor({ country: "Lithuania" }), "europe");
+  toggle.focusConcert({ id: "prague", country: "Czechia", latitude: 50.08, longitude: 14.42 });
+  assert.equal(toggle.captureView().region, "europe");
+  toggleRaw.zoom = 16;
+  toggle.focusConcert({ id: "berlin", country: "Germany", latitude: 52.52, longitude: 13.4 });
+  assert.equal(toggleRaw.zoom, 16);
+});
+check("missing coordinates do not change the map or region", () => {
+  toggleRaw.calls.length = 0;
+  assert.equal(toggle.focusConcert({ country: "United States" }), false);
+  assert.deepEqual(toggleRaw.calls, []);
+});
+
 function loadConcerts() {
   const frame = frames();
   const nodes = new Map([
@@ -194,6 +218,7 @@ function loadConcerts() {
     restoreView(view) { calls.push(["restoreView", plain(view)]); },
     invalidate() { calls.push(["invalidate"]); },
     render() { calls.push(["render"]); },
+    focusConcert(concert) { calls.push(["focusConcert", concert.id]); },
   };
   const database = {
     concerts: [],
@@ -220,7 +245,7 @@ function loadConcerts() {
   const source = fs.readFileSync(path.join(root, "assets/js/concerts.js"), "utf8");
   const insertion = `
   window.__previewTest = {
-    showProgramPreview, hideProgramPreview, renderMaps, currentFilters, update, applyUrlState,
+    showProgramPreview, hideProgramPreview, renderMaps, currentFilters, update, applyUrlState, focusConcertLocation,
     initialize(loaded, map) { database = loaded; maps = map; matchingConcerts = []; }
   };
 `;
@@ -290,6 +315,17 @@ check("URL changes dismiss previews without restoring obsolete framing", () => {
   concerts.api.applyUrlState();
   concerts.frame.flush();
   assert.equal(concerts.calls.some(([name]) => name === "restoreView"), false);
+});
+
+check("location selection closes a preview without restoring the old map view", () => {
+  concerts.api.showProgramPreview(a);
+  concerts.calls.length = 0;
+  concerts.api.focusConcertLocation(b);
+  concerts.frame.flush();
+  assert.equal(concerts.nodes.get("concert-program-preview").hidden, true);
+  assert.equal(concerts.nodes.get("concert-map-view").hidden, false);
+  assert.equal(concerts.calls.some(([name]) => name === "restoreView"), false);
+  assert.deepEqual(concerts.calls.filter(([name]) => name === "focusConcert"), [["focusConcert", "b"]]);
 });
 
 console.log(`Validated ${assertions} map view regression checks.`);

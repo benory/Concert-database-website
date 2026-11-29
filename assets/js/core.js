@@ -56,13 +56,30 @@
     return [concert.location, concert.city, concert.country].filter(Boolean).join(", ");
   }
 
-  function renderLocation(container, concert) {
+  function renderLocation(container, concert, options = {}) {
     if (!container) return;
     container.textContent = locationLabel(concert) || "Location not yet recorded";
+    if (typeof options.onMapSelect === "function") {
+      if (!Number.isFinite(concert.latitude) || !Number.isFinite(concert.longitude)) return;
+      const label = concert.location || concert.city || concert.country;
+      if (!label) return;
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "location-link";
+      button.textContent = label;
+      button.setAttribute("aria-label", `Show ${label} on the map`);
+      button.setAttribute("aria-controls", "concert-map");
+      button.addEventListener("click", () => options.onMapSelect(concert));
+      const remainder = concert.location ? [concert.city, concert.country] : concert.city ? [concert.country] : [];
+      container.replaceChildren(button);
+      if (remainder.filter(Boolean).length) container.append(`, ${remainder.filter(Boolean).join(", ")}`);
+      return;
+    }
     const mapsUrl = String(concert.google_maps_url || "").trim();
     if (!concert.location || !/^https?:\/\//i.test(mapsUrl)) return;
 
     const link = document.createElement("a");
+    link.className = "location-link";
     link.textContent = concert.location;
     link.href = mapsUrl;
     link.target = "_blank";

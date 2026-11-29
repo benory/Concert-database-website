@@ -316,7 +316,10 @@ def normalize_editions(records)
       "location" => clean(record["Location"] || record["location"]),
       "publisher" => clean(record["Publisher"] || record["publisher"]),
       "publication_year" => temporal(record["Publication Year"] || record["publication_year"]),
-      "pages" => clean(record["Pages"] || record["pages"])
+      "pages" => clean(record["Pages"] || record["pages"]),
+      "rights" => clean(record["Rights"] || record["License"] || record["rights"]),
+      "rights_url" => web_url(record["Rights URL"] || record["License URL"] || record["rights_url"]),
+      "url" => web_url(record["URL"] || record["url"])
     }.compact
   end
 end

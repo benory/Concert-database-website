@@ -389,23 +389,65 @@
     }
 
     let label = reference;
+    let imageSource;
     if (reference.startsWith("ARC:")) {
       const archive = database.archivesById.get(reference);
+      imageSource = archive;
       label = String(archive?.short_name || "").trim() || archive?.name || DB.displayIdentifier(reference) || reference;
     } else if (/^(?:BIB|EDN):/.test(reference)) {
       const edition = database.editionsById.get(reference);
+      imageSource = edition;
       label = String(edition?.container_title || "").trim() || String(edition?.article_title || "").trim()
         || DB.displayIdentifier(reference) || reference;
     }
 
+    const rights = String(imageSource?.rights || "").trim();
     const credit = String(label || "").trim().replace(/[.]+$/, "");
     const creditName = document.createElement(reference.startsWith("ARC:") ? "strong" : "span");
     appendWithCitations(creditName, credit, /^(?:BIB|EDN):/.test(reference) ? [credit] : []);
     container.replaceChildren(
-      document.createTextNode(reference.startsWith("ARC:") ? "Image reproduced by permission of " : "Image reproduced from "),
+      document.createTextNode(reference.startsWith("ARC:")
+        ? (rights ? "Image from " : "Image reproduced by permission of ")
+        : "Image reproduced from "),
       creditName,
       document.createTextNode("."),
     );
+    if (rights) {
+      const rightsRow = document.createElement("div");
+      rightsRow.className = "image-rights";
+      rightsRow.append(document.createTextNode("Rights: "));
+
+      let rightsUrl;
+      try {
+        const candidate = new URL(imageSource.rights_url);
+        if (["http:", "https:"].includes(candidate.protocol) && !candidate.username && !candidate.password) {
+          rightsUrl = candidate;
+        }
+      } catch (_) { /* Display the statement without a link when no valid URL is supplied. */ }
+
+      const rightsLabel = document.createElement(rightsUrl ? "a" : "span");
+      rightsLabel.className = "image-rights-link";
+      if (rightsUrl) {
+        rightsLabel.href = rightsUrl.href;
+        rightsLabel.target = "_blank";
+        rightsLabel.rel = "noopener noreferrer";
+        const creativeCommons = ["creativecommons.org", "www.creativecommons.org"].includes(rightsUrl.hostname)
+          && /^\/(?:licenses\/(?:by|by-sa|by-nd|by-nc|by-nc-sa|by-nc-nd)|publicdomain\/zero)\/\d+(?:\.\d+)?(?:\/|$)/.test(rightsUrl.pathname);
+        if (creativeCommons) {
+          rightsLabel.rel = "license noopener noreferrer";
+          const icon = document.createElement("img");
+          icon.src = DB.path("/assets/images/creative-commons.svg");
+          icon.alt = "";
+          icon.width = 22;
+          icon.height = 22;
+          icon.className = "image-rights-cc-icon";
+          rightsLabel.append(icon);
+        }
+      }
+      rightsLabel.append(document.createTextNode(rights));
+      rightsRow.append(rightsLabel);
+      container.append(rightsRow);
+    }
     section.hidden = false;
   }
 

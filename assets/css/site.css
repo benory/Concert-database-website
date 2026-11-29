@@ -775,6 +775,26 @@ select:focus-visible,
   min-width: 0;
 }
 
+.location-link {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+button.location-link {
+  display: inline;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  text-align: inherit;
+}
+
+.location-link:hover,
+.location-link:focus-visible {
+  color: var(--accent-hover);
+  text-decoration: underline;
+}
+
 .program-title {
   margin-bottom: 3px;
   overflow: hidden;
@@ -2706,6 +2726,29 @@ button.program-title:focus-visible {
 
 .image-source-value strong {
   font-weight: 650;
+}
+
+.image-rights {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 6px;
+  margin-top: 6px;
+  font-size: 0.875rem;
+}
+
+.image-rights-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.image-rights-cc-icon {
+  width: 22px;
+  height: 22px;
+  flex: 0 0 22px;
 }
 
 .source-url-value a {

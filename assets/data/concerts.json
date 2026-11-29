@@ -11708,7 +11708,9 @@
     "archive_ids": [
       "BIB:UMich_1946_47"
     ],
-    "image_permissions": "no",
+    "image_permissions": "yes",
+    "image_source": "BIB:UMich_1946_47",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1946_07_21a.pdf",
     "date_added": "2025-4-21"
   },
   {
@@ -11760,7 +11762,9 @@
     "archive_ids": [
       "BIB:UMich_1946_47"
     ],
-    "image_permissions": "no",
+    "image_permissions": "yes",
+    "image_source": "BIB:UMich_1946_47",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1946_07_23a.pdf",
     "date_added": "2025-4-21"
   },
   {
@@ -11812,7 +11816,9 @@
     "archive_ids": [
       "BIB:UMich_1946_47"
     ],
-    "image_permissions": "no",
+    "image_permissions": "yes",
+    "image_source": "BIB:UMich_1946_47",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1946_07_28b.pdf",
     "date_added": "2025-4-21"
   },
   {
@@ -11864,7 +11870,9 @@
     "archive_ids": [
       "BIB:UMich_1946_47"
     ],
-    "image_permissions": "no",
+    "image_permissions": "yes",
+    "image_source": "BIB:UMich_1946_47",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1946_07_30a.pdf",
     "date_added": "2025-4-21"
   },
   {
@@ -12039,7 +12047,9 @@
     "archive_ids": [
       "BIB:UMich_1946_47"
     ],
-    "image_permissions": "no",
+    "image_permissions": "yes",
+    "image_source": "BIB:UMich_1946_47",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1947_05_04a.pdf",
     "date_added": "2025-4-21"
   },
   {
@@ -12295,7 +12305,9 @@
     "archive_ids": [
       "BIB:UMich_1947_48"
     ],
-    "image_permissions": "no",
+    "image_permissions": "yes",
+    "image_source": "BIB:UMich_1947_48",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1947_11_16a.pdf",
     "date_added": "2025-4-3"
   },
   {
@@ -12918,8 +12930,9 @@
     "archive_ids": [
       "BIB:UMich_1948_49"
     ],
-    "image_permissions": "no",
-    "externally_hosted_image": "https://search.lib.umich.edu/catalog/record/990000461900106381",
+    "image_permissions": "yes",
+    "image_source": "BIB:UMich_1948_49",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1948_07_30a.pdf",
     "date_added": "2025-1-23"
   },
   {
@@ -13258,7 +13271,9 @@
     "archive_ids": [
       "BIB:UMich_1948_49"
     ],
-    "image_permissions": "no",
+    "image_permissions": "yes",
+    "image_source": "BIB:UMich_1948_49",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1948_12_08a.pdf",
     "date_added": "2025-1-23",
     "date_modified": "2025-4-17"
   },
@@ -13397,8 +13412,9 @@
     "archive_ids": [
       "BIB:UMich_1948_49"
     ],
-    "image_permissions": "no",
-    "externally_hosted_image": "https://search.lib.umich.edu/catalog/record/990000461900106381",
+    "image_permissions": "yes",
+    "image_source": "BIB:UMich_1948_49",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1948_12_16a.pdf",
     "date_added": "2025-1-23"
   },
   {
@@ -13442,7 +13458,9 @@
     "archive_ids": [
       "BIB:UMich_1948_49"
     ],
-    "image_permissions": "no",
+    "image_permissions": "yes",
+    "image_source": "BIB:UMich_1948_49",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1949_01_12a.pdf",
     "date_added": "2025-1-23",
     "date_modified": "2025-4-17"
   },
@@ -13476,7 +13494,9 @@
     "archive_ids": [
       "BIB:UMich_1948_49"
     ],
-    "image_permissions": "no",
+    "image_permissions": "yes",
+    "image_source": "BIB:UMich_1948_49",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1949_04_15a.pdf",
     "date_added": "2025-1-23"
   },
   {
@@ -13608,8 +13628,9 @@
     "archive_ids": [
       "BIB:UMich_1948_49"
     ],
-    "image_permissions": "no",
-    "externally_hosted_image": "https://search.lib.umich.edu/catalog/record/990000461900106381",
+    "image_permissions": "yes",
+    "image_source": "BIB:UMich_1948_49",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1949_05_12a.pdf",
     "date_added": "2025-1-23"
   },
   {
@@ -15512,7 +15533,9 @@
     "archive_ids": [
       "BIB:UMich_1952_53"
     ],
-    "image_permissions": "no",
+    "image_permissions": "yes",
+    "image_source": "BIB:UMich_1952_53",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1952_07_16a.pdf",
     "date_added": "2025-1-23"
   },
   {

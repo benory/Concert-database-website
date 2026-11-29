@@ -8,9 +8,11 @@
     "austria",
     "belgium",
     "czech republic",
+    "czechia",
     "denmark",
     "france",
     "germany",
+    "lithuania",
     "netherlands",
     "poland",
     "spain",
@@ -345,6 +347,18 @@
     return {
       render,
       setRegion,
+      focusConcert(concert) {
+        if (!hasCoordinates(concert)) return false;
+        window.cancelAnimationFrame(resizeFrame);
+        map.stop();
+        map.invalidateSize({ animate: false, pan: false });
+        map.setView([concert.latitude, concert.longitude], Math.max(map.getZoom(), 14), { animate: false });
+        map.openPopup(popupFor(concert), [concert.latitude, concert.longitude], {
+          className: "concert-popup-shell",
+          maxWidth: 340,
+        });
+        return true;
+      },
       setClarity(progress) {
         expansionClarity = clamp(progress, 0, 1);
         updateClarity();
@@ -425,6 +439,11 @@
         regionalMap.render(concerts, changedRegion ? { ...options, preserveView: false } : options);
       },
       captureView: () => ({ ...regionalMap.captureView(), region }),
+      focusConcert(concert) {
+        if (!hasCoordinates(concert)) return false;
+        selectRegion(regionFor(concert));
+        return regionalMap.focusConcert(concert);
+      },
       restoreView(view) {
         if (view?.region === region) regionalMap.restoreView(view);
       },
