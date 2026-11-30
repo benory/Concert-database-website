@@ -70,7 +70,8 @@ for (const rule of css.matchAll(/([^{}]+)\{([^{}]*)\}/g)) {
   }
 }
 assert.ok(exactSearchSize);
-assert.ok(/body\s*\{[^}]*font-size:\s*14px;/.test(css), "Default body text must be 14px");
+assert.ok(/body\s*\{[^}]*font-size:\s*15px;/.test(css), "Default body text must be 15px");
+assert.match(css, /h2\s*\{[^}]*font-size:\s*22px;/, "Default section headings must be 22px");
 assert.ok(readableStyles > compactStyles, "Most text styles must be at least 14px");
 assert.match(css, /small,\s*sup,\s*sub\s*\{\s*font-size:\s*max\(12px,\s*0\.833333em\)/, "Nested small text must not shrink below 12px");
-console.log(`Typography passed: ${readableStyles} text styles at least 14px, ${compactStyles} secondary styles at least 12px, search field exactly 14px`);
+console.log(`Typography passed: ${readableStyles} text styles at least 14px, ${compactStyles} secondary styles at least 12px, default body 15px, section headings 22px, search field exactly 14px`);
