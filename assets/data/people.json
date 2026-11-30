@@ -335,6 +335,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Arlene_Burt",
+    "name": "Arlene Burt",
+    "aliases": []
+  },
+  {
     "id": "PER:Armand_Van_de_Velde",
     "name": "Armand Van de Velde",
     "aliases": []
@@ -562,6 +567,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Bonnie_Elms",
+    "name": "Bonnie Elms",
+    "aliases": []
+  },
+  {
     "id": "PER:Boris_Ord",
     "name": "Boris Ord",
     "aliases": []
@@ -610,6 +620,11 @@
   {
     "id": "PER:Carl_Schmidt",
     "name": "Carl Schmidt",
+    "aliases": []
+  },
+  {
+    "id": "PER:Carlo_Cartaino",
+    "name": "Carlo Cartaino",
     "aliases": []
   },
   {
@@ -1015,6 +1030,11 @@
   {
     "id": "PER:Edwin_Weinberg",
     "name": "Edwin Weinberg",
+    "aliases": []
+  },
+  {
+    "id": "PER:Edwyn_Hames",
+    "name": "Edwyn Hames",
     "aliases": []
   },
   {
@@ -2451,6 +2471,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Howard_Hatton",
+    "name": "Howard Hatton",
+    "aliases": []
+  },
+  {
     "id": "PER:Howard_Kahl",
     "name": "Howard Kahl",
     "aliases": []
@@ -3762,6 +3787,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Marguerite_V_Hood",
+    "name": "Marguerite V. Hood",
+    "aliases": []
+  },
+  {
     "id": "PER:Marguerite_Wilson",
     "name": "Marguerite Wilson",
     "aliases": []
@@ -4125,6 +4155,11 @@
     "narrative_description": "An English viol player, editor, and scholar who helped re-establish the viola da gamba as a serious modern instrument. The daughter of Arnold and Mabel Dolmetsch, she grew up within the family’s pioneering early-music tradition. In 1948, Nathalie founded the Viola da Gamba Society, creating an enduring institutional center for performers, scholars, and instrument makers. She edited a substantial body of viol music and wrote introductions for facsimile editions of historical tutors by Christopher Simpson and John Playford. Her principal book, The Viola da Gamba: Its Origin and History, Its Technique and Musical Resources (1962), offered a comprehensive account of the instrument’s history, repertory, and performance practice."
   },
   {
+    "id": "PER:Nathan_Jones",
+    "name": "Nathan Jones",
+    "aliases": []
+  },
+  {
     "id": "PER:Nathaniel_Eckerman",
     "name": "Nathaniel Eckerman",
     "aliases": []
@@ -4271,6 +4306,11 @@
   {
     "id": "PER:Paul_Bihin",
     "name": "Paul Bihin",
+    "aliases": []
+  },
+  {
+    "id": "PER:Paul_Bryan",
+    "name": "Paul Bryan",
     "aliases": []
   },
   {
@@ -4524,6 +4564,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Raymond_Kendall",
+    "name": "Raymond Kendall",
+    "aliases": []
+  },
+  {
     "id": "PER:Raymond_Schepers",
     "name": "Raymond Schepers",
     "aliases": []
@@ -4727,6 +4772,16 @@
     "gnd_url": "https://explore.gnd.network/gnd/102347204X",
     "viaf_id": "18576023",
     "viaf_url": "http://viaf.org/viaf/18576023"
+  },
+  {
+    "id": "PER:Robert_Waltz",
+    "name": "Robert Waltz",
+    "aliases": []
+  },
+  {
+    "id": "PER:Robert_Warner",
+    "name": "Robert Warner",
+    "aliases": []
   },
   {
     "id": "PER:Robert_White",
@@ -5135,6 +5190,11 @@
     "position": "composer, conductor",
     "education": "Salzburg Mozarteum",
     "narrative_description": "An Austrian composer, conductor, flautist, and teacher whose career linked European and Middle Eastern musical institutions. The son of Johann Nepomuk David, he studied at the Thomasschule and Leipzig Musikhochschule before pursuing flute, keyboards, composition, and conducting at the Salzburg Mozarteum. After directing the Süddeutscher Madrigalchor, David taught composition in Vienna and established a university music school in Tehran while conducting Iran’s national television orchestra. He later led the Berlin Symphony Orchestra and Cairo Opera and served as president of the Austrian Composers’ Association. His accessible expanded-tonal idiom developed large structures from concise motives, combining accomplished polyphony, lyrical lines, and concertante dialogue between independent musical voices."
+  },
+  {
+    "id": "PER:Thomas_Gligoroff",
+    "name": "Thomas Gligoroff",
+    "aliases": []
   },
   {
     "id": "PER:Thomas_Webb_Hunt",
@@ -5565,6 +5625,16 @@
   {
     "id": "PER:William_Lacy",
     "name": "William Lacy",
+    "aliases": []
+  },
+  {
+    "id": "PER:William_Poland",
+    "name": "William Poland",
+    "aliases": []
+  },
+  {
+    "id": "PER:William_Weichlein",
+    "name": "William Weichlein",
     "aliases": []
   },
   {

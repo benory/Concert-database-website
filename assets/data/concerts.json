@@ -12053,6 +12053,36 @@
     "date_added": "2025-4-21"
   },
   {
+    "id": "CON:1947_05_14a",
+    "title": "The University of Michigan Women's Glee Club",
+    "year": 1947,
+    "month": 5,
+    "day": 14,
+    "date": "14 May 1947",
+    "ensemble": "Student Recital Series, University of Michigan, School of Music",
+    "location": "Lydia Mendelssohn Theater",
+    "city": "Ann Arbor",
+    "country": "United States",
+    "google_maps_url": "https://maps.app.goo.gl/E113Tuz3qEW5KEJm7",
+    "latitude": 42.27976082989906,
+    "longitude": -83.73701877625115,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:Marguerite_V_Hood",
+        "name": "Marguerite V Hood"
+      }
+    ],
+    "performers": [],
+    "archive_ids": [
+      "BIB:UMich_1946_47"
+    ],
+    "image_permissions": "yes",
+    "image_source": "BIB:UMich_1946_47",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1947_05_14a.pdf",
+    "date_added": "2026-11-30"
+  },
+  {
     "id": "CON:1947_05_22a",
     "title": "Concerts de la pleiade",
     "year": 1947,
@@ -12154,6 +12184,83 @@
     "image_source": "ARC:DE_UA_Leipzig",
     "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1947_07_06a.pdf",
     "date_added": "2025-2-28"
+  },
+  {
+    "id": "CON:1947_07_31a",
+    "title": "Panorama of Secular Music of the Middle Ages, Renaissance, and Baroque",
+    "year": 1947,
+    "month": 7,
+    "day": 31,
+    "date": "31 July 1947",
+    "ensemble": "Student Recital Series, University of Michigan, School of Music",
+    "location": "Rackham Assembly Hall, University of Michigan",
+    "city": "Ann Arbor",
+    "country": "United States",
+    "google_maps_url": "https://goo.gl/maps/RsUorBn7KUjcJfxU9",
+    "latitude": 42.280817403500144,
+    "longitude": -83.73804487295591,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:Paul_Bryan",
+        "name": "Paul Bryan",
+        "role": "brass ensemble"
+      },
+      {
+        "id": "PER:Wayne_Dunlap",
+        "name": "Wayne Dunlap",
+        "role": "madrigal group"
+      },
+      {
+        "id": "PER:Edwyn_Hames",
+        "name": "Edwyn Hames",
+        "role": "chamber orchestra"
+      }
+    ],
+    "performers": [
+      {
+        "id": "PER:Robert_Waltz",
+        "name": "Robert Waltz",
+        "role": "tenor"
+      },
+      {
+        "id": "PER:Howard_Hatton",
+        "name": "Howard Hatton",
+        "role": "baritone"
+      },
+      {
+        "id": "PER:Nathan_Jones",
+        "name": "Nathan Jones",
+        "role": "flute"
+      },
+      {
+        "id": "PER:Arlene_Burt",
+        "name": "Arlene Burt",
+        "role": "viola"
+      },
+      {
+        "id": "PER:Robert_Warner",
+        "name": "Robert Warner",
+        "role": "viola"
+      },
+      {
+        "id": "PER:William_Poland",
+        "name": "William Poland",
+        "role": "English horn"
+      },
+      {
+        "id": "PER:William_Weichlein",
+        "name": "William Weichlein",
+        "role": "bassoon"
+      }
+    ],
+    "archive_ids": [
+      "BIB:UMich_1947_48"
+    ],
+    "image_permissions": "yes",
+    "image_source": "BIB:UMich_1947_48",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1947_07_31a.pdf",
+    "date_added": "2026-11-30"
   },
   {
     "id": "CON:1947_09_18a",
@@ -12517,6 +12624,62 @@
     "date_added": "2025-2-28"
   },
   {
+    "id": "CON:1948_03_16a",
+    "title": "Chamber Music",
+    "year": 1948,
+    "month": 3,
+    "day": 16,
+    "date": "16 March 1948",
+    "ensemble": "Collegium Musicum; Student Recital Series, University of Michigan, School of Music",
+    "location": "Rackham Assembly Hall, University of Michigan",
+    "city": "Ann Arbor",
+    "country": "United States",
+    "google_maps_url": "https://goo.gl/maps/RsUorBn7KUjcJfxU9",
+    "latitude": 42.280817403500144,
+    "longitude": -83.73804487295591,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:Louise_Cuyler",
+        "name": "Louise Cuyler"
+      },
+      {
+        "id": "PER:Paul_Bryan",
+        "name": "Paul Bryan",
+        "role": "brass ensemble"
+      },
+      {
+        "id": "PER:Carlo_Cartaino",
+        "name": "Carlo Cartaino",
+        "role": "student choir"
+      }
+    ],
+    "performers": [
+      {
+        "id": "PER:Bonnie_Elms",
+        "name": "Bonnie Elms",
+        "role": "soprano"
+      },
+      {
+        "id": "PER:Robert_Waltz",
+        "name": "Robert Waltz",
+        "role": "tenor"
+      },
+      {
+        "id": "PER:Thomas_Gligoroff",
+        "name": "Thomas Gligoroff",
+        "role": "harpsichord"
+      }
+    ],
+    "archive_ids": [
+      "BIB:UMich_1947_48"
+    ],
+    "image_permissions": "yes",
+    "image_source": "BIB:UMich_1947_48",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1948_03_16a.pdf",
+    "date_added": "2026-11-30"
+  },
+  {
     "id": "CON:1948_04_02a",
     "title": "Alpha Mu Spring Concert",
     "year": 1948,
@@ -12585,6 +12748,57 @@
     "signature": "Nederlands Kamerkoor, Box 18",
     "image_permissions": "no",
     "date_added": "2026-11-18"
+  },
+  {
+    "id": "CON:1948_04_15a",
+    "title": "Music of the Middle Ages and the Renaissance",
+    "year": 1948,
+    "month": 4,
+    "day": 15,
+    "date": "15 April 1948",
+    "ensemble": "Vielle Trio; Assembly Series, University of Michigan, School of Music",
+    "location": "Rackham Lecture Hall",
+    "city": "Ann Arbor",
+    "country": "United States",
+    "google_maps_url": "https://goo.gl/maps/RsUorBn7KUjcJfxU9",
+    "latitude": 42.280817403500144,
+    "longitude": -83.73804487295591,
+    "introduction": [
+      {
+        "id": "PER:Raymond_Kendall",
+        "name": "Raymond Kendall"
+      }
+    ],
+    "direction": [],
+    "performers": [
+      {
+        "id": "PER:Franz_Siedersbeck",
+        "name": "Franz Siedersbeck",
+        "role": "alto vielle"
+      },
+      {
+        "id": "PER:Beatrice_Dohme",
+        "name": "Beatrice Dohme",
+        "role": "alto vielle"
+      },
+      {
+        "id": "PER:Werner_Landshoff",
+        "name": "Werner Landshoff",
+        "role": "tenor vielle"
+      },
+      {
+        "id": "PER:Du_Bose_Robertson",
+        "name": "Du Bose Robertson",
+        "role": "tenor"
+      }
+    ],
+    "archive_ids": [
+      "BIB:UMich_1947_48"
+    ],
+    "image_permissions": "yes",
+    "image_source": "BIB:UMich_1947_48",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1948_04_15a.pdf",
+    "date_added": "2026-11-30"
   },
   {
     "id": "CON:1948_04_21a",
@@ -13498,6 +13712,36 @@
     "image_source": "BIB:UMich_1948_49",
     "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1949_04_15a.pdf",
     "date_added": "2025-1-23"
+  },
+  {
+    "id": "CON:1949_04_20a",
+    "title": "Women's Glee Club",
+    "year": 1949,
+    "month": 4,
+    "day": 20,
+    "date": "20 April 1949",
+    "ensemble": "Student Recital Series, University of Michigan, School of Music",
+    "location": "Lydia Mendelssohn Theater",
+    "city": "Ann Arbor",
+    "country": "United States",
+    "google_maps_url": "https://maps.app.goo.gl/E113Tuz3qEW5KEJm7",
+    "latitude": 42.27976082989906,
+    "longitude": -83.73701877625115,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:Marguerite_V_Hood",
+        "name": "Marguerite V Hood"
+      }
+    ],
+    "performers": [],
+    "archive_ids": [
+      "BIB:UMich_1948_49"
+    ],
+    "image_permissions": "yes",
+    "image_source": "BIB:UMich_1948_49",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1949_04_20a.pdf",
+    "date_added": "2026-11-30"
   },
   {
     "id": "CON:1949_04_30a",
