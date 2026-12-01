@@ -8023,6 +8023,47 @@
     "source_sha256": "8f094f69fa2536a4fb1dbb3e97bb744b6250eb94418f19e65f5a69ce808e1a5b"
   },
   {
+    "id": "CON:1949_12_13a",
+    "preview_url": "/assets/images/program-previews/CON-1949_12_13a.webp?v=1a869b974bbc",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1949_12_13a.webp?v=1a869b974bbc",
+        "pixel_width": 1800,
+        "pixel_height": 2756
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/program-previews/pages/1a869b974bbc52a07b3a869024617ceb9675c630e35daca138eee1699c5b9065-w1800q78/page-002.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2684
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/program-previews/pages/1a869b974bbc52a07b3a869024617ceb9675c630e35daca138eee1699c5b9065-w1800q78/page-003.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2721
+      },
+      {
+        "page": 4,
+        "url": "/assets/images/program-previews/pages/1a869b974bbc52a07b3a869024617ceb9675c630e35daca138eee1699c5b9065-w1800q78/page-004.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2701
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1949_12_13a-thumb.webp?v=1a869b97w320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1949_12_13a.pdf",
+    "page_count": 4,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 2756,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 490,
+    "source_sha256": "1a869b974bbc52a07b3a869024617ceb9675c630e35daca138eee1699c5b9065"
+  },
+  {
     "id": "CON:1950_01_27a",
     "preview_url": "/assets/images/program-previews/CON-1950_01_27a.webp?v=eba395985584",
     "pages": [
@@ -8046,6 +8087,41 @@
     "source_sha256": "eba395985584c2dd89ee15a02c93052ff97fb5f4121f9269f0b41e524813a945"
   },
   {
+    "id": "CON:1950_04_17a",
+    "preview_url": "/assets/images/program-previews/CON-1950_04_17a.webp?v=b4d1846bb356",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1950_04_17a.webp?v=b4d1846bb356",
+        "pixel_width": 1800,
+        "pixel_height": 2710
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/program-previews/pages/b4d1846bb356a4de9337edbfe277888ad6f3b1d4b8197ccb4f03af6582a48c2b-w1800q78/page-002.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2725
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/program-previews/pages/b4d1846bb356a4de9337edbfe277888ad6f3b1d4b8197ccb4f03af6582a48c2b-w1800q78/page-003.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2722
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1950_04_17a-thumb.webp?v=b4d1846bw320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1950_04_17a.pdf",
+    "page_count": 3,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 2710,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 482,
+    "source_sha256": "b4d1846bb356a4de9337edbfe277888ad6f3b1d4b8197ccb4f03af6582a48c2b"
+  },
+  {
     "id": "CON:1950_04_24a",
     "preview_url": "/assets/images/program-previews/CON-1950_04_24a.webp?v=2658bfecba8e",
     "pages": [
@@ -8067,6 +8143,93 @@
     "thumbnail_pixel_width": 320,
     "thumbnail_pixel_height": 490,
     "source_sha256": "2658bfecba8eb61c58d53b9b16aab17ac4cf2e7d7f706c8ff6497b8618baba7c"
+  },
+  {
+    "id": "CON:1950_05_14a",
+    "preview_url": "/assets/images/program-previews/CON-1950_05_14a.webp?v=94640dfb4b4a",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1950_05_14a.webp?v=94640dfb4b4a",
+        "pixel_width": 1800,
+        "pixel_height": 2714
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/program-previews/pages/94640dfb4b4a89c9c839e0c886bcfa7438e96c418d42e6c70dfe1227d7dd9b23-w1800q78/page-002.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2741
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1950_05_14a-thumb.webp?v=94640dfbw320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1950_05_14a.pdf",
+    "page_count": 2,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 2714,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 483,
+    "source_sha256": "94640dfb4b4a89c9c839e0c886bcfa7438e96c418d42e6c70dfe1227d7dd9b23"
+  },
+  {
+    "id": "CON:1950_05_21a",
+    "preview_url": "/assets/images/program-previews/CON-1950_05_21a.webp?v=0a6606e77455",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1950_05_21a.webp?v=0a6606e77455",
+        "pixel_width": 1800,
+        "pixel_height": 2740
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/program-previews/pages/0a6606e77455ce0cab85be5e892dacd54a0d0e3dfaa7f4db3caf959af700a9a9-w1800q78/page-002.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2675
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1950_05_21a-thumb.webp?v=0a6606e7w320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1950_05_21a.pdf",
+    "page_count": 2,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 2740,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 488,
+    "source_sha256": "0a6606e77455ce0cab85be5e892dacd54a0d0e3dfaa7f4db3caf959af700a9a9"
+  },
+  {
+    "id": "CON:1950_05_22a",
+    "preview_url": "/assets/images/program-previews/CON-1950_05_22a.webp?v=2adf498d065d",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1950_05_22a.webp?v=2adf498d065d",
+        "pixel_width": 1800,
+        "pixel_height": 2735
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/program-previews/pages/2adf498d065db1091d99fa7ac99ac67fba1ea93b4b6fa3d72834dd81a6b7b251-w1800q78/page-002.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2737
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1950_05_22a-thumb.webp?v=2adf498dw320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1950_05_22a.pdf",
+    "page_count": 2,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 2735,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 487,
+    "source_sha256": "2adf498d065db1091d99fa7ac99ac67fba1ea93b4b6fa3d72834dd81a6b7b251"
   },
   {
     "id": "CON:1951_02_25a",
@@ -8096,6 +8259,35 @@
     "thumbnail_pixel_width": 320,
     "thumbnail_pixel_height": 472,
     "source_sha256": "1f4e7d5e4b2cc84fa1ed9ece931e933b69b701e03f71e843e7d0242e7c6f4551"
+  },
+  {
+    "id": "CON:1951_05_15a",
+    "preview_url": "/assets/images/program-previews/CON-1951_05_15a.webp?v=5a9a814d5838",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1951_05_15a.webp?v=5a9a814d5838",
+        "pixel_width": 1800,
+        "pixel_height": 2754
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/program-previews/pages/5a9a814d5838271b3fd41ab7da71b57afe75fd6f66bdb5f0d6b7dff3adc04563-w1800q78/page-002.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2788
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1951_05_15a-thumb.webp?v=5a9a814dw320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1951_05_15a.pdf",
+    "page_count": 2,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 2754,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 490,
+    "source_sha256": "5a9a814d5838271b3fd41ab7da71b57afe75fd6f66bdb5f0d6b7dff3adc04563"
   },
   {
     "id": "CON:1951_06_17a",
@@ -8131,6 +8323,64 @@
     "thumbnail_pixel_width": 320,
     "thumbnail_pixel_height": 428,
     "source_sha256": "45f0f752d95409cc81ed9d4162b7441095cc213c51f3d361f850f8b9f57d4139"
+  },
+  {
+    "id": "CON:1951_11_18a",
+    "preview_url": "/assets/images/program-previews/CON-1951_11_18a.webp?v=bd92c27b4f04",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1951_11_18a.webp?v=bd92c27b4f04",
+        "pixel_width": 1800,
+        "pixel_height": 2736
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/program-previews/pages/bd92c27b4f04f9ec30bce1c944ee6ba3bd29cd97ca3467b886af1361a1c9408a-w1800q78/page-002.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2711
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1951_11_18a-thumb.webp?v=bd92c27bw320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1951_11_18a.pdf",
+    "page_count": 2,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 2736,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 487,
+    "source_sha256": "bd92c27b4f04f9ec30bce1c944ee6ba3bd29cd97ca3467b886af1361a1c9408a"
+  },
+  {
+    "id": "CON:1951_11_26a",
+    "preview_url": "/assets/images/program-previews/CON-1951_11_26a.webp?v=72de75f7b377",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1951_11_26a.webp?v=72de75f7b377",
+        "pixel_width": 1800,
+        "pixel_height": 2737
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/program-previews/pages/72de75f7b377bef5b32aef700b0d6199acc644962822b6b1ef3ab82cf1312d3a-w1800q78/page-002.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2695
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1951_11_26a-thumb.webp?v=72de75f7w320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1951_11_26a.pdf",
+    "page_count": 2,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 2737,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 487,
+    "source_sha256": "72de75f7b377bef5b32aef700b0d6199acc644962822b6b1ef3ab82cf1312d3a"
   },
   {
     "id": "CON:1951_11_29a",
@@ -8184,6 +8434,47 @@
     "thumbnail_pixel_width": 320,
     "thumbnail_pixel_height": 472,
     "source_sha256": "9ae43fa3daabd5ba79e169d0fc8834850460e922044e2b9ec39c4dc17a5a9970"
+  },
+  {
+    "id": "CON:1951_12_13a",
+    "preview_url": "/assets/images/program-previews/CON-1951_12_13a.webp?v=831717f7eef7",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1951_12_13a.webp?v=831717f7eef7",
+        "pixel_width": 1800,
+        "pixel_height": 2731
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/program-previews/pages/831717f7eef7f043db8df0df2923dcd0a645899e803a7cb78033a171e682637d-w1800q78/page-002.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2700
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/program-previews/pages/831717f7eef7f043db8df0df2923dcd0a645899e803a7cb78033a171e682637d-w1800q78/page-003.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2734
+      },
+      {
+        "page": 4,
+        "url": "/assets/images/program-previews/pages/831717f7eef7f043db8df0df2923dcd0a645899e803a7cb78033a171e682637d-w1800q78/page-004.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2709
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1951_12_13a-thumb.webp?v=831717f7w320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1951_12_13a.pdf",
+    "page_count": 4,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 2731,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 486,
+    "source_sha256": "831717f7eef7f043db8df0df2923dcd0a645899e803a7cb78033a171e682637d"
   },
   {
     "id": "CON:1951_12_14a",
@@ -8260,6 +8551,64 @@
     "thumbnail_pixel_width": 320,
     "thumbnail_pixel_height": 513,
     "source_sha256": "da52894a4971a0c6b3816102db1bf89a6cb183f58a4b3b5a1eb6190503e5a3ba"
+  },
+  {
+    "id": "CON:1952_01_13a",
+    "preview_url": "/assets/images/program-previews/CON-1952_01_13a.webp?v=99ce72e799a5",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1952_01_13a.webp?v=99ce72e799a5",
+        "pixel_width": 1800,
+        "pixel_height": 2734
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/program-previews/pages/99ce72e799a54fd529cb59984a43c1d43dd70736766013f06970bf318d6e2602-w1800q78/page-002.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2713
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1952_01_13a-thumb.webp?v=99ce72e7w320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1952_01_13a.pdf",
+    "page_count": 2,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 2734,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 487,
+    "source_sha256": "99ce72e799a54fd529cb59984a43c1d43dd70736766013f06970bf318d6e2602"
+  },
+  {
+    "id": "CON:1952_01_15b",
+    "preview_url": "/assets/images/program-previews/CON-1952_01_15b.webp?v=3d122e4b0077",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1952_01_15b.webp?v=3d122e4b0077",
+        "pixel_width": 1800,
+        "pixel_height": 2750
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/program-previews/pages/3d122e4b007704dd4f0c2f9356d315bae7500e3f68cb909996498c662bd53344-w1800q78/page-002.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2712
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1952_01_15b-thumb.webp?v=3d122e4bw320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1952_01_15b.pdf",
+    "page_count": 2,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 2750,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 489,
+    "source_sha256": "3d122e4b007704dd4f0c2f9356d315bae7500e3f68cb909996498c662bd53344"
   },
   {
     "id": "CON:1952_04_30a",
@@ -8353,6 +8702,35 @@
     "thumbnail_pixel_width": 320,
     "thumbnail_pixel_height": 462,
     "source_sha256": "ae65a864e7720dd1be10e95f9c2e60696b0fa515acd29b810b2514a1d2a68fa3"
+  },
+  {
+    "id": "CON:1952_05_14a",
+    "preview_url": "/assets/images/program-previews/CON-1952_05_14a.webp?v=d53fa63a0614",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1952_05_14a.webp?v=d53fa63a0614",
+        "pixel_width": 1800,
+        "pixel_height": 2707
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/program-previews/pages/d53fa63a06148690b15a29c47f319151179098f281faba478db259d180048a1f-w1800q78/page-002.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2721
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1952_05_14a-thumb.webp?v=d53fa63aw320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1952_05_14a.pdf",
+    "page_count": 2,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 2707,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 482,
+    "source_sha256": "d53fa63a06148690b15a29c47f319151179098f281faba478db259d180048a1f"
   },
   {
     "id": "CON:1952_05_18a",
@@ -8996,6 +9374,35 @@
     "source_sha256": "68834de162e24e0d2da401e5839632a8f5ae18156cf049fb5ff15c9796cb02cf"
   },
   {
+    "id": "CON:1953_03_22a",
+    "preview_url": "/assets/images/program-previews/CON-1953_03_22a.webp?v=e441dc536f1a",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1953_03_22a.webp?v=e441dc536f1a",
+        "pixel_width": 1800,
+        "pixel_height": 2800
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/program-previews/pages/e441dc536f1ac57ef04e60c1ceee1a27db2ed9ce01f2068558c12699c7bce4b9-w1800q78/page-002.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2784
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1953_03_22a-thumb.webp?v=e441dc53w320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1953_03_22a.pdf",
+    "page_count": 2,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 2800,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 498,
+    "source_sha256": "e441dc536f1ac57ef04e60c1ceee1a27db2ed9ce01f2068558c12699c7bce4b9"
+  },
+  {
     "id": "CON:1953_04_23a",
     "preview_url": "/assets/images/program-previews/CON-1953_04_23a.webp?v=eb4f921db8ff",
     "pages": [
@@ -9029,6 +9436,105 @@
     "thumbnail_pixel_width": 320,
     "thumbnail_pixel_height": 469,
     "source_sha256": "eb4f921db8ff72950bb2c897d697a54ebf33edf3ab011783130fb0e39558e5b6"
+  },
+  {
+    "id": "CON:1953_05_21a",
+    "preview_url": "/assets/images/program-previews/CON-1953_05_21a.webp?v=45a4587f4f65",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1953_05_21a.webp?v=45a4587f4f65",
+        "pixel_width": 1800,
+        "pixel_height": 2766
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/program-previews/pages/45a4587f4f65a4c95c4544deba56754823da2ac13dce9b3e12c874a7ec7b139a-w1800q78/page-002.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2841
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/program-previews/pages/45a4587f4f65a4c95c4544deba56754823da2ac13dce9b3e12c874a7ec7b139a-w1800q78/page-003.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2770
+      },
+      {
+        "page": 4,
+        "url": "/assets/images/program-previews/pages/45a4587f4f65a4c95c4544deba56754823da2ac13dce9b3e12c874a7ec7b139a-w1800q78/page-004.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2824
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1953_05_21a-thumb.webp?v=45a4587fw320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1953_05_21a.pdf",
+    "page_count": 4,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 2766,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 492,
+    "source_sha256": "45a4587f4f65a4c95c4544deba56754823da2ac13dce9b3e12c874a7ec7b139a"
+  },
+  {
+    "id": "CON:1953_05_22a",
+    "preview_url": "/assets/images/program-previews/CON-1953_05_22a.webp?v=cd0c1d7bb23b",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1953_05_22a.webp?v=cd0c1d7bb23b",
+        "pixel_width": 1800,
+        "pixel_height": 2797
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/program-previews/pages/cd0c1d7bb23b3fccc88c6ae645ccd48e5e67dc4158b3409db03488851e9c0ed1-w1800q78/page-002.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2833
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1953_05_22a-thumb.webp?v=cd0c1d7bw320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1953_05_22a.pdf",
+    "page_count": 2,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 2797,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 498,
+    "source_sha256": "cd0c1d7bb23b3fccc88c6ae645ccd48e5e67dc4158b3409db03488851e9c0ed1"
+  },
+  {
+    "id": "CON:1953_05_23a",
+    "preview_url": "/assets/images/program-previews/CON-1953_05_23a.webp?v=b11a0557e8c8",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1953_05_23a.webp?v=b11a0557e8c8",
+        "pixel_width": 1800,
+        "pixel_height": 2773
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/program-previews/pages/b11a0557e8c8eb92150749c38b35f9a847203c5da356013e842f2a6f71e2453f-w1800q78/page-002.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2794
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1953_05_23a-thumb.webp?v=b11a0557w320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1953_05_23a.pdf",
+    "page_count": 2,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 2773,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 493,
+    "source_sha256": "b11a0557e8c8eb92150749c38b35f9a847203c5da356013e842f2a6f71e2453f"
   },
   {
     "id": "CON:1953_07_04a",
@@ -9226,6 +9732,71 @@
     "thumbnail_pixel_width": 320,
     "thumbnail_pixel_height": 493,
     "source_sha256": "6f441d69861c9ccc40e0857810e467aee96d5bded54efdb79f7f9969c8dc383c"
+  },
+  {
+    "id": "CON:1954_04_02a",
+    "preview_url": "/assets/images/program-previews/CON-1954_04_02a.webp?v=525f9f568fe1",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1954_04_02a.webp?v=525f9f568fe1",
+        "pixel_width": 1800,
+        "pixel_height": 2697
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/program-previews/pages/525f9f568fe14dfadaff3b489b97fe8811db9127525e8a5a5078ae68e851345a-w1800q78/page-002.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2676
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/program-previews/pages/525f9f568fe14dfadaff3b489b97fe8811db9127525e8a5a5078ae68e851345a-w1800q78/page-003.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2702
+      },
+      {
+        "page": 4,
+        "url": "/assets/images/program-previews/pages/525f9f568fe14dfadaff3b489b97fe8811db9127525e8a5a5078ae68e851345a-w1800q78/page-004.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2615
+      },
+      {
+        "page": 5,
+        "url": "/assets/images/program-previews/pages/525f9f568fe14dfadaff3b489b97fe8811db9127525e8a5a5078ae68e851345a-w1800q78/page-005.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2622
+      },
+      {
+        "page": 6,
+        "url": "/assets/images/program-previews/pages/525f9f568fe14dfadaff3b489b97fe8811db9127525e8a5a5078ae68e851345a-w1800q78/page-006.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2633
+      },
+      {
+        "page": 7,
+        "url": "/assets/images/program-previews/pages/525f9f568fe14dfadaff3b489b97fe8811db9127525e8a5a5078ae68e851345a-w1800q78/page-007.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2692
+      },
+      {
+        "page": 8,
+        "url": "/assets/images/program-previews/pages/525f9f568fe14dfadaff3b489b97fe8811db9127525e8a5a5078ae68e851345a-w1800q78/page-008.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2707
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1954_04_02a-thumb.webp?v=525f9f56w320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1954_04_02a.pdf",
+    "page_count": 8,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 2697,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 480,
+    "source_sha256": "525f9f568fe14dfadaff3b489b97fe8811db9127525e8a5a5078ae68e851345a"
   },
   {
     "id": "CON:1954_05_15a",
@@ -12415,6 +12986,35 @@
     "source_sha256": "2c1064f38b22d5d7a78cbe59ed6dec017682f2490caebe545f3e4ad2be3d58b6"
   },
   {
+    "id": "CON:1955_03_06a",
+    "preview_url": "/assets/images/program-previews/CON-1955_03_06a.webp?v=141112587bd1",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1955_03_06a.webp?v=141112587bd1",
+        "pixel_width": 1800,
+        "pixel_height": 2735
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/program-previews/pages/141112587bd167f9599902529cfc455928265bfdf17c04244dcf46f2ec57d92a-w1800q78/page-002.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2728
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1955_03_06a-thumb.webp?v=14111258w320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1955_03_06a.pdf",
+    "page_count": 2,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 2735,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 487,
+    "source_sha256": "141112587bd167f9599902529cfc455928265bfdf17c04244dcf46f2ec57d92a"
+  },
+  {
     "id": "CON:1955_03_15a",
     "preview_url": "/assets/images/program-previews/CON-1955_03_15a.webp?v=5d7ed5536f78",
     "pages": [
@@ -12436,6 +13036,47 @@
     "thumbnail_pixel_width": 320,
     "thumbnail_pixel_height": 504,
     "source_sha256": "5d7ed5536f7809b915f308f2162fe63fcaed3a7869c39b91294b133dfc42da0f"
+  },
+  {
+    "id": "CON:1955_04_03a",
+    "preview_url": "/assets/images/program-previews/CON-1955_04_03a.webp?v=a979974a0d1d",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1955_04_03a.webp?v=a979974a0d1d",
+        "pixel_width": 1800,
+        "pixel_height": 2718
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/program-previews/pages/a979974a0d1dc9e3179635a10d827cca232f38ed858a1693c8d12d1ce619d27c-w1800q78/page-002.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2740
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/program-previews/pages/a979974a0d1dc9e3179635a10d827cca232f38ed858a1693c8d12d1ce619d27c-w1800q78/page-003.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2728
+      },
+      {
+        "page": 4,
+        "url": "/assets/images/program-previews/pages/a979974a0d1dc9e3179635a10d827cca232f38ed858a1693c8d12d1ce619d27c-w1800q78/page-004.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2746
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1955_04_03a-thumb.webp?v=a979974aw320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1955_04_03a.pdf",
+    "page_count": 4,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 2718,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 484,
+    "source_sha256": "a979974a0d1dc9e3179635a10d827cca232f38ed858a1693c8d12d1ce619d27c"
   },
   {
     "id": "CON:1955_04_13a",
@@ -13036,6 +13677,35 @@
     "thumbnail_pixel_width": 320,
     "thumbnail_pixel_height": 402,
     "source_sha256": "126d31ea1f21a683a414a6cc336d3b7cbc1afe922d9118eb0341d4f9727b3424"
+  },
+  {
+    "id": "CON:1956_07_23a",
+    "preview_url": "/assets/images/program-previews/CON-1956_07_23a.webp?v=4f64eb6c14af",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1956_07_23a.webp?v=4f64eb6c14af",
+        "pixel_width": 1800,
+        "pixel_height": 2756
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/program-previews/pages/4f64eb6c14afceb4a952ae4012b66e7c8ccf0f1767726d654ec7e4ebb34c688d-w1800q78/page-002.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2730
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1956_07_23a-thumb.webp?v=4f64eb6cw320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1956_07_23a.pdf",
+    "page_count": 2,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 2756,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 490,
+    "source_sha256": "4f64eb6c14afceb4a952ae4012b66e7c8ccf0f1767726d654ec7e4ebb34c688d"
   },
   {
     "id": "CON:1956_07_24a",
@@ -13801,6 +14471,29 @@
     "source_sha256": "fcc73352437cd4f19ff235bf93c249fbc636a98edfb296de903ead801da5d59f"
   },
   {
+    "id": "CON:1958_01_11a",
+    "preview_url": "/assets/images/program-previews/CON-1958_01_11a.webp?v=d881e254448e",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1958_01_11a.webp?v=d881e254448e",
+        "pixel_width": 1800,
+        "pixel_height": 2661
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1958_01_11a-thumb.webp?v=d881e254w320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1958_01_11a.pdf",
+    "page_count": 1,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 2661,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 474,
+    "source_sha256": "d881e254448eeaa983094e2a9f298842d287b4a82c177f830d0c8857bcea344d"
+  },
+  {
     "id": "CON:1958_03_22a",
     "preview_url": "/assets/images/program-previews/CON-1958_03_22a.webp?v=ef5cc18d686f",
     "pages": [
@@ -13933,6 +14626,35 @@
     "thumbnail_pixel_width": 320,
     "thumbnail_pixel_height": 403,
     "source_sha256": "d230510c8b938fc86a09a2aa581f362d3fc5c0e96e1db36d21f30b96ebeca668"
+  },
+  {
+    "id": "CON:1958_08_03a",
+    "preview_url": "/assets/images/program-previews/CON-1958_08_03a.webp?v=150e2958f251",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1958_08_03a.webp?v=150e2958f251",
+        "pixel_width": 1800,
+        "pixel_height": 2691
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/program-previews/pages/150e2958f2512e279315571fd6bdfa6e02b9aa757c33b441d1722921a069951a-w1800q78/page-002.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2681
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1958_08_03a-thumb.webp?v=150e2958w320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1958_08_03a.pdf",
+    "page_count": 2,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 2691,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 479,
+    "source_sha256": "150e2958f2512e279315571fd6bdfa6e02b9aa757c33b441d1722921a069951a"
   },
   {
     "id": "CON:1958_09_27a",
@@ -14422,6 +15144,35 @@
     "thumbnail_pixel_width": 320,
     "thumbnail_pixel_height": 505,
     "source_sha256": "1f16ef69d066a5b10d566e3da780a86e9111119d7248b4f09184b3dd2fe5509e"
+  },
+  {
+    "id": "CON:1959_12_04a",
+    "preview_url": "/assets/images/program-previews/CON-1959_12_04a.webp?v=a0013cb968e5",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1959_12_04a.webp?v=a0013cb968e5",
+        "pixel_width": 1800,
+        "pixel_height": 2732
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/program-previews/pages/a0013cb968e511a59c2f5ad8f9fc77a2f43be9542c08b717071d63fa7befe945-w1800q78/page-002.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2720
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1959_12_04a-thumb.webp?v=a0013cb9w320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1959_12_04a.pdf",
+    "page_count": 2,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 2732,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 486,
+    "source_sha256": "a0013cb968e511a59c2f5ad8f9fc77a2f43be9542c08b717071d63fa7befe945"
   },
   {
     "id": "CON:1959_12_12b",

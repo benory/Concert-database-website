@@ -65,6 +65,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Albert_G_Hess",
+    "name": "Albert G. Hess",
+    "aliases": []
+  },
+  {
     "id": "PER:Albert_Klaus",
     "name": "Albert Klaus",
     "aliases": []
@@ -181,6 +186,16 @@
     "aliases": []
   },
   {
+    "id": "PER:Alfred_Neumann",
+    "name": "Alfred Neumann",
+    "aliases": []
+  },
+  {
+    "id": "PER:Alice_Sano",
+    "name": "Alice Sano",
+    "aliases": []
+  },
+  {
     "id": "PER:Alice_van_Haaren",
     "name": "Alice van Haaren",
     "aliases": []
@@ -188,6 +203,11 @@
   {
     "id": "PER:Aline_Kahlau",
     "name": "Aline Kahlau",
+    "aliases": []
+  },
+  {
+    "id": "PER:Allen_L_Downs",
+    "name": "Allen L. Downs",
     "aliases": []
   },
   {
@@ -402,6 +422,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Arthur_Snook",
+    "name": "Arthur Snook",
+    "aliases": []
+  },
+  {
     "id": "PER:Arthur_Squires",
     "name": "Arthur Squires",
     "aliases": []
@@ -523,6 +548,11 @@
     "viaf_url": "http://viaf.org/viaf/5223602"
   },
   {
+    "id": "PER:Bertram_Gable",
+    "name": "Bertram Gable",
+    "aliases": []
+  },
+  {
     "id": "PER:Bertram_Strickland",
     "name": "Bertram Strickland",
     "aliases": []
@@ -633,6 +663,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Carol_Neilson",
+    "name": "Carol Neilson",
+    "aliases": []
+  },
+  {
     "id": "PER:Carole_Litherland",
     "name": "Carole Litherland",
     "aliases": []
@@ -668,6 +703,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Charles_Green",
+    "name": "Charles Green",
+    "aliases": []
+  },
+  {
     "id": "PER:Charles_Hens",
     "name": "Charles Hens",
     "aliases": []
@@ -680,6 +720,11 @@
   {
     "id": "PER:Charles_Piper",
     "name": "Charles Piper",
+    "aliases": []
+  },
+  {
+    "id": "PER:Charles_Schaefer",
+    "name": "Charles Schaefer",
     "aliases": []
   },
   {
@@ -718,6 +763,11 @@
   {
     "id": "PER:Claire_Riegner",
     "name": "Claire Riegner",
+    "aliases": []
+  },
+  {
+    "id": "PER:Claribel_Baird",
+    "name": "Claribel Baird",
     "aliases": []
   },
   {
@@ -792,6 +842,16 @@
   {
     "id": "PER:David_Garvin",
     "name": "David Garvin",
+    "aliases": []
+  },
+  {
+    "id": "PER:David_Murray",
+    "name": "David Murray",
+    "aliases": []
+  },
+  {
+    "id": "PER:David_Van_Fleet",
+    "name": "David Van Fleet",
     "aliases": []
   },
   {
@@ -882,6 +942,11 @@
   {
     "id": "PER:Donald_P_Morgan",
     "name": "Donald P. Morgan",
+    "aliases": []
+  },
+  {
+    "id": "PER:Donald_Plott",
+    "name": "Donald Plott",
     "aliases": []
   },
   {
@@ -1073,6 +1138,16 @@
     "aliases": []
   },
   {
+    "id": "PER:Elizabeth_Bowman",
+    "name": "Elizabeth Bowman",
+    "aliases": []
+  },
+  {
+    "id": "PER:Elizabeth_Wehrman",
+    "name": "Elizabeth Wehrman",
+    "aliases": []
+  },
+  {
     "id": "PER:Ella_Schmidlin",
     "name": "Ella Schmidlin",
     "aliases": []
@@ -1085,6 +1160,11 @@
   {
     "id": "PER:Elsa_Scherz-Meister",
     "name": "Elsa Scherz-Meister",
+    "aliases": []
+  },
+  {
+    "id": "PER:Elsie_M_Ruotsinoja",
+    "name": "Elsie M. Ruotsinoja",
     "aliases": []
   },
   {
@@ -1110,6 +1190,11 @@
   {
     "id": "PER:Emile_Quaring",
     "name": "Emile Quaring",
+    "aliases": []
+  },
+  {
+    "id": "PER:Emile_Simonel",
+    "name": "Emile Simonel",
     "aliases": []
   },
   {
@@ -1378,6 +1463,11 @@
     "narrative_description": "A Belgian organist, composer, and teacher whose international career advanced the modern organ tradition. At the Lemmens Institute, he studied Gregorian chant with Jules Van Nuffel, organ with Oscar Depuydt, and composition with Lodewijk Mortelmans. He later taught at conservatories in Ghent, Tilburg, and Antwerp, directing the latter from 1952 to 1968, while giving more than 1,200 recitals worldwide. Peeters’s influential teaching publications included Ars organi and practical editions of early Flemish music. His organ compositions combined classical forms and contrapuntal discipline with Gregorian chant, Renaissance polyphony, Flemish folksong, polyrhythm, and polytonality. He received international honors and was created Baron Peeters in 1971."
   },
   {
+    "id": "PER:Florence_Lazarski",
+    "name": "Florence Lazarski",
+    "aliases": []
+  },
+  {
     "id": "PER:Floris_van_der_Mueren",
     "name": "Floris van der Mueren",
     "aliases": [],
@@ -1405,6 +1495,11 @@
   {
     "id": "PER:Francois_Lang",
     "name": "François Lang",
+    "aliases": []
+  },
+  {
+    "id": "PER:Frank_Stillings",
+    "name": "Frank Stillings",
     "aliases": []
   },
   {
@@ -1886,6 +1981,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Grover_Schiltz",
+    "name": "Grover Schiltz",
+    "aliases": []
+  },
+  {
     "id": "PER:Gunter_Schulte",
     "name": "Günter Schulte",
     "aliases": []
@@ -2346,6 +2446,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Herbert_L_Martin",
+    "name": "Herbert L. Martin",
+    "aliases": []
+  },
+  {
     "id": "PER:Herlin_van_Boterdael",
     "name": "Herlin van Boterdael",
     "aliases": []
@@ -2662,6 +2767,11 @@
     "aliases": []
   },
   {
+    "id": "PER:James_E_Smith",
+    "name": "James E. Smith",
+    "aliases": []
+  },
+  {
     "id": "PER:James_Mearns",
     "name": "James Mearns",
     "aliases": []
@@ -2684,6 +2794,11 @@
   {
     "id": "PER:Jane_Torrence",
     "name": "Jane Torrence",
+    "aliases": []
+  },
+  {
+    "id": "PER:Janet_L_McEldowney",
+    "name": "Janet L. McEldowney",
     "aliases": []
   },
   {
@@ -2742,6 +2857,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Jean_Paul_Slusser",
+    "name": "Jean Paul Slusser",
+    "aliases": []
+  },
+  {
     "id": "PER:Jean_Peters",
     "name": "Jean Peters",
     "aliases": []
@@ -2779,6 +2899,11 @@
   {
     "id": "PER:Joachim_Ernst",
     "name": "Joachim Ernst",
+    "aliases": []
+  },
+  {
+    "id": "PER:Joan_St_Denis",
+    "name": "Joan St. Denis",
     "aliases": []
   },
   {
@@ -2825,6 +2950,11 @@
     "position": "harpsichord maker",
     "education": "Michigan",
     "narrative_description": "An American harpsichord and clavichord maker renowned for innovative construction and exceptional craftsmanship. Trained in piano, organ, metalwork, and precision tooling, he traveled to England in 1926 to study historical keyboard instruments with Arnold Dolmetsch and later received the first Dolmetsch Foundation scholarship for craftsmen. Returning to America, Challis established workshops in Michigan and New York. Rather than copying historical models, he developed instruments suited to North America’s variable climate, experimenting with metal and plastic components and even metal soundboards to improve stability. He also built pedal harpsichords and experimental pianos. His distinctive designs influenced American harpsichord making, and his apprentices included William Dowd and Frank Rutkowski."
+  },
+  {
+    "id": "PER:John_Flower",
+    "name": "John Flower",
+    "aliases": []
   },
   {
     "id": "PER:John_Keyes",
@@ -2939,6 +3069,11 @@
     "narrative_description": "An Austrian priest, organist, conductor, and composer closely associated with Salzburg Cathedral and its musical tradition. After studying at Innsbruck University and being ordained, he pursued organ and composition at the Akademie der Tonkunst in Munich. Messner returned to Salzburg Cathedral, where he had sung as a choirboy, becoming organist in 1922 and Kapellmeister in 1926. He directed cathedral concerts during the Salzburg Festival and led the church-music seminar at the Mozarteum. Celebrated as an organ improviser, he composed extensively, particularly for the church. His sacred works continued the monumental Austrian tradition of Bruckner, while his songs reflected the expressive influence of Mahler."
   },
   {
+    "id": "PER:Joseph_Moore",
+    "name": "Joseph Moore",
+    "aliases": []
+  },
+  {
     "id": "PER:Joseph_Muller-Blattau",
     "name": "Joseph Müller-Blattau",
     "aliases": [
@@ -3008,6 +3143,16 @@
     "viaf_url": "http://viaf.org/viaf/70962541"
   },
   {
+    "id": "PER:Judy_Hauman",
+    "name": "Judy Hauman",
+    "aliases": []
+  },
+  {
+    "id": "PER:Judy_Tatham",
+    "name": "Judy Tatham",
+    "aliases": []
+  },
+  {
     "id": "PER:Jules_Daems",
     "name": "Jules Daems",
     "aliases": []
@@ -3040,6 +3185,11 @@
   {
     "id": "PER:Julius_Scheir",
     "name": "Julius Scheir",
+    "aliases": []
+  },
+  {
+    "id": "PER:Karen_Decker",
+    "name": "Karen Decker",
     "aliases": []
   },
   {
@@ -3183,6 +3333,11 @@
   {
     "id": "PER:Kenneth_Kurtz",
     "name": "Kenneth Kurtz",
+    "aliases": []
+  },
+  {
+    "id": "PER:Kenneth_Miesen",
+    "name": "Kenneth Miesen",
     "aliases": []
   },
   {
@@ -3362,6 +3517,11 @@
     "narrative_description": "An Austrian musicologist and editor who studied at the Vienna Academy and Vienna University, earning his doctorate with a dissertation on Renaissance German song. He taught at Vienna University and directed the music collection of the Austrian National Library from 1946 to 1969, overseeing its postwar reconstruction. Nowak was a leading Bruckner scholar and prepared critical editions of most of the composer’s symphonies and masses. He also edited Mozart’s Requiem, distinguishing Mozart’s incomplete autograph from the later contributions of Eybler and Süssmayr."
   },
   {
+    "id": "PER:Leslie_Bennett",
+    "name": "Leslie Bennett",
+    "aliases": []
+  },
+  {
     "id": "PER:Li_Stadelmann",
     "name": "Li Stadelmann",
     "aliases": [],
@@ -3421,6 +3581,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Linda_Reck",
+    "name": "Linda Reck",
+    "aliases": []
+  },
+  {
     "id": "PER:Lionel_de_la_Laurencie",
     "name": "Lionel de la Laurencie",
     "aliases": [
@@ -3471,6 +3636,11 @@
     "viaf_url": "http://viaf.org/viaf/4198174"
   },
   {
+    "id": "PER:Lloyd_Ketterling",
+    "name": "Lloyd Ketterling",
+    "aliases": []
+  },
+  {
     "id": "PER:Lode_Backx",
     "name": "Lode Backx",
     "aliases": []
@@ -3478,6 +3648,11 @@
   {
     "id": "PER:Lore_Isensee",
     "name": "Lore Isensee",
+    "aliases": []
+  },
+  {
+    "id": "PER:Lorraine_Jones",
+    "name": "Lorraine Jones",
     "aliases": []
   },
   {
@@ -3752,6 +3927,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Margaret_Eddie",
+    "name": "Margaret Eddie",
+    "aliases": []
+  },
+  {
     "id": "PER:Margaret_Field-Hyde",
     "name": "Margaret Field-Hyde",
     "aliases": []
@@ -3906,6 +4086,16 @@
     "aliases": []
   },
   {
+    "id": "PER:Mary_Catherine_Hutchins",
+    "name": "Mary Catherine Hutchins",
+    "aliases": []
+  },
+  {
+    "id": "PER:Mary_Ellen_Henkel",
+    "name": "Mary Ellen Henkel",
+    "aliases": []
+  },
+  {
     "id": "PER:Mary_Jane_Stephan",
     "name": "Mary Jane Stephan",
     "aliases": []
@@ -3928,6 +4118,16 @@
   {
     "id": "PER:Mary_Oyer",
     "name": "Mary Oyer",
+    "aliases": []
+  },
+  {
+    "id": "PER:Mary_Pfotenhauer",
+    "name": "Mary Pfotenhauer",
+    "aliases": []
+  },
+  {
+    "id": "PER:Mary_Roosa",
+    "name": "Mary Roosa",
     "aliases": []
   },
   {
@@ -4114,6 +4314,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Monica_Wildfang",
+    "name": "Monica Wildfang",
+    "aliases": []
+  },
+  {
     "id": "PER:Morris_Newman",
     "name": "Morris Newman",
     "aliases": []
@@ -4121,6 +4326,11 @@
   {
     "id": "PER:Mrs_Jarrel",
     "name": "Mrs. Jarrel",
+    "aliases": []
+  },
+  {
+    "id": "PER:Mrs_Kenneth_W_Frye",
+    "name": "Mrs. Kenneth W. Frye",
     "aliases": []
   },
   {
@@ -4165,6 +4375,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Nelson_Hauenstein",
+    "name": "Nelson Hauenstein",
+    "aliases": []
+  },
+  {
     "id": "PER:Nestor_Higuet",
     "name": "Nestor Higuet",
     "aliases": []
@@ -4206,6 +4421,11 @@
   {
     "id": "PER:Norma_Swinney_Heyde",
     "name": "Norma Swinney Heyde",
+    "aliases": []
+  },
+  {
+    "id": "PER:Norman_Bradley",
+    "name": "Norman Bradley",
     "aliases": []
   },
   {
@@ -4703,6 +4923,16 @@
     "aliases": []
   },
   {
+    "id": "PER:Robert_Elson",
+    "name": "Robert Elson",
+    "aliases": []
+  },
+  {
+    "id": "PER:Robert_Fountain",
+    "name": "Robert Fountain",
+    "aliases": []
+  },
+  {
     "id": "PER:Robert_Gartside",
     "name": "Robert Gartside",
     "aliases": [],
@@ -4735,6 +4965,11 @@
   {
     "id": "PER:Robert_Haass",
     "name": "Robert Haass",
+    "aliases": []
+  },
+  {
+    "id": "PER:Robert_Kerns",
+    "name": "Robert Kerns",
     "aliases": []
   },
   {
@@ -4772,6 +5007,11 @@
     "gnd_url": "https://explore.gnd.network/gnd/102347204X",
     "viaf_id": "18576023",
     "viaf_url": "http://viaf.org/viaf/18576023"
+  },
+  {
+    "id": "PER:Robert_Pearson",
+    "name": "Robert Pearson",
+    "aliases": []
   },
   {
     "id": "PER:Robert_Waltz",
@@ -4838,8 +5078,18 @@
     "aliases": []
   },
   {
+    "id": "PER:Rose_Marie_Jun",
+    "name": "Rose Marie Jun",
+    "aliases": []
+  },
+  {
     "id": "PER:Roslyn_Rensch",
     "name": "Roslyn Rensch",
+    "aliases": []
+  },
+  {
+    "id": "PER:Ross_Finney",
+    "name": "Ross Finney",
     "aliases": []
   },
   {
@@ -4937,6 +5187,11 @@
     "position": "countertenor",
     "education": "Diploma, Juilliard School of Music, 1951",
     "narrative_description": "An American countertenor and teacher who helped revive both early repertory and the countertenor voice in the United States. After studying at the Juilliard School, he became a founding member of New York Pro Musica in 1952, performing medieval, Renaissance, and Baroque music with Noah Greenberg. Admired for his virile yet sweet tone and subtle phrasing, Oberlin reached wide audiences through concerts and influential recordings. In 1961, he sang Oberon in the first Covent Garden production and American premiere of Britten’s A Midsummer Night’s Dream. He later concentrated on teaching, lectures, and lecture-recitals and became professor and director of the Vocal Collegium at Hunter College."
+  },
+  {
+    "id": "PER:Ruth_Orr",
+    "name": "Ruth Orr",
+    "aliases": []
   },
   {
     "id": "PER:Ruth_Steiner",
@@ -5113,6 +5368,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Tait_Sanford",
+    "name": "Tait Sanford",
+    "aliases": []
+  },
+  {
     "id": "PER:Tanya_Sprager",
     "name": "Tanya Sprager",
     "aliases": []
@@ -5138,6 +5398,11 @@
     "aliases": []
   },
   {
+    "id": "PER:Theodore_Heger",
+    "name": "Theodore Heger",
+    "aliases": []
+  },
+  {
     "id": "PER:Theodore_Karp",
     "name": "Theodore Karp",
     "aliases": [
@@ -5152,6 +5417,11 @@
     "gnd_url": "https://explore.gnd.network/gnd/1028233809",
     "viaf_id": "91929916",
     "viaf_url": "http://viaf.org/viaf/91929916"
+  },
+  {
+    "id": "PER:Theodore_Powell",
+    "name": "Theodore Powell",
+    "aliases": []
   },
   {
     "id": "PER:Thomas_Armstrong",
@@ -5314,6 +5584,11 @@
   {
     "id": "PER:Waldtraut_Klein",
     "name": "Waldtraut Klein",
+    "aliases": []
+  },
+  {
+    "id": "PER:Wallace_Bjorke",
+    "name": "Wallace Bjorke",
     "aliases": []
   },
   {
@@ -5608,6 +5883,16 @@
     "aliases": []
   },
   {
+    "id": "PER:William_Cole",
+    "name": "William Cole",
+    "aliases": []
+  },
+  {
+    "id": "PER:William_Doppmann",
+    "name": "William Doppmann",
+    "aliases": []
+  },
+  {
     "id": "PER:William_Gore",
     "name": "William Gore",
     "aliases": []
@@ -5630,6 +5915,11 @@
   {
     "id": "PER:William_Poland",
     "name": "William Poland",
+    "aliases": []
+  },
+  {
+    "id": "PER:William_Stubbins",
+    "name": "William Stubbins",
     "aliases": []
   },
   {
