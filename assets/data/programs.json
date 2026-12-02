@@ -31529,6 +31529,66 @@
     "work_key": "tobacco s but an indian weed::com anonymous"
   },
   {
+    "piece_id": "CON:1955_04_03a_p01",
+    "concert_id": "CON:1955_04_03a",
+    "order": 1,
+    "work_name": "Ave Verum Corpus",
+    "standardized_work_name": "Ave Verum Corpus",
+    "composer_name": "Josquin de Prez",
+    "composer_id": "COM:Josquin_des_Prez",
+    "work_key": "ave verum corpus::com josquin des prez"
+  },
+  {
+    "piece_id": "CON:1955_04_03a_p02",
+    "concert_id": "CON:1955_04_03a",
+    "order": 2,
+    "work_name": "Judas Mercator Pessimus",
+    "standardized_work_name": "Judas Mercator Pessimus",
+    "composer_name": "Tomas Luis de Victoria",
+    "composer_id": "COM:Tomas_Luis_de_Victoria",
+    "work_key": "judas mercator pessimus::com tomas luis de victoria"
+  },
+  {
+    "piece_id": "CON:1955_04_03a_p03",
+    "concert_id": "CON:1955_04_03a",
+    "order": 3,
+    "work_name": "Stabat Mater",
+    "standardized_work_name": "Stabat Mater",
+    "composer_name": "Palestrina",
+    "composer_id": "COM:Giovanni_Pierluigi_da_Palestrina",
+    "work_key": "stabat mater::com giovanni pierluigi da palestrina"
+  },
+  {
+    "piece_id": "CON:1955_04_03a_p04",
+    "concert_id": "CON:1955_04_03a",
+    "order": 4,
+    "work_name": "Ah dolente partita",
+    "standardized_work_name": "Ah dolente partita",
+    "composer_name": "Giaches Wert",
+    "composer_id": "COM:Giaches_de_Wert",
+    "work_key": "ah dolente partita::com giaches de wert"
+  },
+  {
+    "piece_id": "CON:1955_04_03a_p05",
+    "concert_id": "CON:1955_04_03a",
+    "order": 5,
+    "work_name": "The Silver Swan",
+    "standardized_work_name": "The Silver Swan",
+    "composer_name": "Orlando Gibbons",
+    "composer_id": "COM:Orlando_Gibbons",
+    "work_key": "the silver swan::com orlando gibbons"
+  },
+  {
+    "piece_id": "CON:1955_04_03a_p06",
+    "concert_id": "CON:1955_04_03a",
+    "order": 6,
+    "work_name": "Joy Fille My Heart",
+    "standardized_work_name": "Joy Fille My Heart",
+    "composer_name": "Giovanni Gabrieli",
+    "composer_id": "COM:Giovanni_Gabrieli",
+    "work_key": "joy fille my heart::com giovanni gabrieli"
+  },
+  {
     "piece_id": "CON:1955_04_13a_p01",
     "concert_id": "CON:1955_04_13a",
     "order": 1,
@@ -33614,6 +33674,46 @@
     "composer_name": "Heinrich Isaac",
     "composer_id": "COM:Heinrich_Isaac",
     "work_key": "innsbruck ich muß dich lassen::com heinrich isaac"
+  },
+  {
+    "piece_id": "CON:1956_07_23a_p01",
+    "concert_id": "CON:1956_07_23a",
+    "order": 1,
+    "work_name": "Down in a Flow'ry Vale",
+    "standardized_work_name": "Down in a Flow'ry Vale",
+    "composer_name": "Festa",
+    "composer_id": "COM:Costanzo_Festa",
+    "work_key": "down in a flow ry vale::com costanzo festa"
+  },
+  {
+    "piece_id": "CON:1956_07_23a_p02",
+    "concert_id": "CON:1956_07_23a",
+    "order": 2,
+    "work_name": "Ah, Could My Eyes Behold Thee",
+    "standardized_work_name": "Ah, Could My Eyes Behold Thee",
+    "composer_name": "Lassus",
+    "composer_id": "COM:Orlando_di_Lasso",
+    "work_key": "ah could my eyes behold thee::com orlando di lasso"
+  },
+  {
+    "piece_id": "CON:1956_07_23a_p03",
+    "concert_id": "CON:1956_07_23a",
+    "order": 3,
+    "work_name": "To Woodland Glades I Must Fare",
+    "standardized_work_name": "To Woodland Glades I Must Fare",
+    "composer_name": "C. Tessier",
+    "composer_id": "COM:Charles_Tessier",
+    "work_key": "to woodland glades i must fare::com charles tessier"
+  },
+  {
+    "piece_id": "CON:1956_07_23a_p04",
+    "concert_id": "CON:1956_07_23a",
+    "order": 4,
+    "work_name": "Fire, Fire, My Heart",
+    "standardized_work_name": "Fire, Fire, My Heart",
+    "composer_name": "Morley",
+    "composer_id": "COM:Thomas_Morley",
+    "work_key": "fire fire my heart::com thomas morley"
   },
   {
     "piece_id": "CON:1956_07_24a_p01",
@@ -36473,6 +36573,96 @@
     "work_key": "the play of daniel::com anonymous"
   },
   {
+    "piece_id": "CON:1958_01_11a_p01",
+    "concert_id": "CON:1958_01_11a",
+    "order": 1,
+    "work_name": "Innsbruck, Ich Muss dich Lassen",
+    "standardized_work_name": "Innsbruck, Ich Muss dich Lassen",
+    "composer_name": "Isaac",
+    "composer_id": "COM:Heinrich_Isaac",
+    "work_key": "innsbruck ich muss dich lassen::com heinrich isaac"
+  },
+  {
+    "piece_id": "CON:1958_01_11a_p02",
+    "concert_id": "CON:1958_01_11a",
+    "order": 2,
+    "work_name": "Ich Weiss mir ein Madlein Hubsch and Fein",
+    "standardized_work_name": "Ich Weiss mir ein Madlein Hubsch and Fein",
+    "composer_name": "Di Lasso",
+    "composer_id": "COM:Orlando_di_Lasso",
+    "work_key": "ich weiss mir ein madlein hubsch and fein::com orlando di lasso"
+  },
+  {
+    "piece_id": "CON:1958_01_11a_p03",
+    "concert_id": "CON:1958_01_11a",
+    "order": 3,
+    "work_name": "O Occhi Manza Mia",
+    "standardized_work_name": "O Occhi Manza Mia",
+    "composer_name": "Di Lasso",
+    "composer_id": "COM:Orlando_di_Lasso",
+    "work_key": "o occhi manza mia::com orlando di lasso"
+  },
+  {
+    "piece_id": "CON:1958_01_11a_p04",
+    "concert_id": "CON:1958_01_11a",
+    "order": 4,
+    "work_name": "The Little White Hen",
+    "standardized_work_name": "The Little White Hen",
+    "composer_name": "Scandello",
+    "composer_id": "COM:Antonio_Scandello",
+    "work_key": "the little white hen::com antonio scandello"
+  },
+  {
+    "piece_id": "CON:1958_01_11a_p05",
+    "concert_id": "CON:1958_01_11a",
+    "order": 5,
+    "work_name": "Petite Nymfe folatre",
+    "standardized_work_name": "Petite Nymfe folatre",
+    "composer_name": "Regnard",
+    "composer_id": "COM:Francois_Regnart",
+    "work_key": "petite nymfe folatre::com francois regnart"
+  },
+  {
+    "piece_id": "CON:1958_01_11a_p06",
+    "concert_id": "CON:1958_01_11a",
+    "order": 6,
+    "work_name": "Bonjour, mon Coeur",
+    "standardized_work_name": "Bonjour, mon Coeur",
+    "composer_name": "Di Lasso",
+    "composer_id": "COM:Orlando_di_Lasso",
+    "work_key": "bonjour mon coeur::com orlando di lasso"
+  },
+  {
+    "piece_id": "CON:1958_01_11a_p07",
+    "concert_id": "CON:1958_01_11a",
+    "order": 7,
+    "work_name": "The Silver Swan",
+    "standardized_work_name": "The Silver Swan",
+    "composer_name": "Gibbons",
+    "composer_id": "COM:Orlando_Gibbons",
+    "work_key": "the silver swan::com orlando gibbons"
+  },
+  {
+    "piece_id": "CON:1958_01_11a_p08",
+    "concert_id": "CON:1958_01_11a",
+    "order": 8,
+    "work_name": "Sing We and Chant It",
+    "standardized_work_name": "Sing We and Chant It",
+    "composer_name": "Morley",
+    "composer_id": "COM:Thomas_Morley",
+    "work_key": "sing we and chant it::com thomas morley"
+  },
+  {
+    "piece_id": "CON:1958_01_11a_p09",
+    "concert_id": "CON:1958_01_11a",
+    "order": 9,
+    "work_name": "All Creatures Now Are Merry Minded",
+    "standardized_work_name": "All Creatures Now Are Merry Minded",
+    "composer_name": "Benet",
+    "composer_id": "COM:John_Bennet",
+    "work_key": "all creatures now are merry minded::com john bennet"
+  },
+  {
     "piece_id": "CON:1958_01_23a_p01",
     "concert_id": "CON:1958_01_23a",
     "order": 1,
@@ -37065,6 +37255,56 @@
     "composer_name": "Orlando di Lasso",
     "composer_id": "COM:Orlando_di_Lasso",
     "work_key": "quand mon mary::com orlando di lasso"
+  },
+  {
+    "piece_id": "CON:1958_08_03a_p01",
+    "concert_id": "CON:1958_08_03a",
+    "order": 1,
+    "work_name": "Hosanna to the Son of David",
+    "standardized_work_name": "Hosanna to the Son of David",
+    "composer_name": "Gesius",
+    "composer_id": "COM:Bartholomaus_Gesius",
+    "work_key": "hosanna to the son of david::com bartholomaus gesius"
+  },
+  {
+    "piece_id": "CON:1958_08_03a_p02",
+    "concert_id": "CON:1958_08_03a",
+    "order": 2,
+    "work_name": "Ascendit Deus",
+    "standardized_work_name": "Ascendit Deus",
+    "composer_name": "Gallus",
+    "composer_id": "COM:Jacobus_Handl",
+    "work_key": "ascendit deus::com jacobus handl"
+  },
+  {
+    "piece_id": "CON:1958_08_03a_p03",
+    "concert_id": "CON:1958_08_03a",
+    "order": 3,
+    "work_name": "All Creatures Now Are Merry Minded",
+    "standardized_work_name": "All Creatures Now Are Merry Minded",
+    "composer_name": "Bennet",
+    "composer_id": "COM:John_Bennet",
+    "work_key": "all creatures now are merry minded::com john bennet"
+  },
+  {
+    "piece_id": "CON:1958_08_03a_p04",
+    "concert_id": "CON:1958_08_03a",
+    "order": 4,
+    "work_name": "Sie ist mir lieb'",
+    "standardized_work_name": "Sie ist mir lieb'",
+    "composer_name": "Praetorius",
+    "composer_id": "COM:Michael_Praetorius",
+    "work_key": "sie ist mir lieb::com michael praetorius"
+  },
+  {
+    "piece_id": "CON:1958_08_03a_p05",
+    "concert_id": "CON:1958_08_03a",
+    "order": 5,
+    "work_name": "La, la, la, je ne l'ose dire",
+    "standardized_work_name": "La, la, la, je ne l'ose dire",
+    "composer_name": "Certon",
+    "composer_id": "COM:Pierre_Certon",
+    "work_key": "la la la je ne l ose dire::com pierre certon"
   },
   {
     "piece_id": "CON:1958_09_27a_p01",
@@ -39894,6 +40134,57 @@
     "composer_name": "Claudio Monteverdi",
     "composer_id": "COM:Claudio_Monteverdi",
     "work_key": "litany of the blessed virgin::com claudio monteverdi"
+  },
+  {
+    "piece_id": "CON:1959_12_04a_p01",
+    "concert_id": "CON:1959_12_04a",
+    "order": 1,
+    "work_name": "Gloria",
+    "standardized_work_name": "Gloria",
+    "composer_name": "Guillermus Dufay",
+    "composer_id": "COM:Guillaume_Du_Fay",
+    "work_key": "gloria::com guillaume du fay"
+  },
+  {
+    "piece_id": "CON:1959_12_04a_p02",
+    "concert_id": "CON:1959_12_04a",
+    "order": 2,
+    "work_name": "Fahren wir froh in Nachen",
+    "standardized_work_name": "Fahren wir froh in Nachen",
+    "composer_name": "Giovanni Gastoldi",
+    "composer_id": "COM:Giovanni_Giacomo_Gastoldi",
+    "work_key": "fahren wir froh in nachen::com giovanni giacomo gastoldi"
+  },
+  {
+    "piece_id": "CON:1959_12_04a_p03",
+    "concert_id": "CON:1959_12_04a",
+    "order": 3,
+    "work_name": "O occhi, manza mia",
+    "standardized_work_name": "O occhi, manza mia",
+    "composer_name": "Orlandus Lassus",
+    "composer_id": "COM:Orlando_di_Lasso",
+    "work_key": "o occhi manza mia::com orlando di lasso"
+  },
+  {
+    "piece_id": "CON:1959_12_04a_p04",
+    "concert_id": "CON:1959_12_04a",
+    "order": 4,
+    "work_name": "Au joly bois",
+    "standardized_work_name": "Au joly bois",
+    "composer_name": "Claudin de Sermisy",
+    "composer_id": "COM:Claudin_de_Sermisy",
+    "work_key": "au joly bois::com claudin de sermisy"
+  },
+  {
+    "piece_id": "CON:1959_12_04a_p05",
+    "concert_id": "CON:1959_12_04a",
+    "order": 5,
+    "work_name": "Missa Solemne",
+    "standardized_work_name": "Missa Solemne",
+    "composer_name": "Heinrich Isaac",
+    "composer_id": "COM:Heinrich_Isaac",
+    "edition": "Transcribed by Louise Cuyler",
+    "work_key": "missa solemne::com heinrich isaac"
   },
   {
     "piece_id": "CON:1959_12_12a_p01",

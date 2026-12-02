@@ -917,6 +917,11 @@
     "viaf_url": "http://viaf.org/viaf/22406644"
   },
   {
+    "id": "COM:Charles_Tessier",
+    "name": "Charles Tessier",
+    "aliases": []
+  },
+  {
     "id": "COM:Christoph_Demantius",
     "name": "Christoph Demantius",
     "aliases": [
@@ -6338,6 +6343,11 @@
     "gnd_url": "https://explore.gnd.network/gnd/130876704",
     "viaf_id": "38034911",
     "viaf_url": "http://viaf.org/viaf/38034911"
+  },
+  {
+    "id": "COM:Pierre_Certon",
+    "name": "Pierre Certon",
+    "aliases": []
   },
   {
     "id": "COM:Pierre_de_La_Rue",
