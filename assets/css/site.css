@@ -4196,6 +4196,69 @@ select.record-dialog-button { max-width: 100%; appearance: auto; color: var(--in
   margin-top: 10px;
 }
 
+.about-program-layout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "text image"
+    "caption image";
+  align-items: start;
+  gap: 20px 28px;
+  margin: 0;
+}
+
+.about-program-text {
+  grid-area: text;
+}
+
+.about-program-example {
+  grid-area: image;
+  display: block;
+  width: min(100%, 400px);
+  margin-inline: auto;
+}
+
+.about-program-example img {
+  width: 100%;
+  height: auto;
+}
+
+.about-program-caption {
+  grid-area: caption;
+  align-self: end;
+  width: min(100%, 400px);
+  margin-inline: auto;
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.about-program-credit {
+  display: block;
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.support-logos {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(16px, 4vw, 48px);
+  margin-top: 24px;
+}
+
+.support-logo-fwo {
+  width: min(32%, 230px);
+  height: auto;
+}
+
+.support-logo-ams {
+  width: min(58%, 410px);
+  height: auto;
+}
+
 .about-acknowledgments {
   margin-top: 26px;
   padding-top: 20px;
@@ -4486,6 +4549,22 @@ select.record-dialog-button { max-width: 100%; appearance: auto; color: var(--in
   .primary-nav a {
     padding-inline: 10px;
     font-size: 1rem;
+  }
+}
+
+@media (max-width: 800px) {
+  .about-program-layout {
+    grid-template-columns: 1fr;
+    grid-template-rows: none;
+    grid-template-areas:
+      "text"
+      "image"
+      "caption";
+    gap: 20px;
+  }
+
+  .about-program-position {
+    display: none;
   }
 }
 
