@@ -8,57 +8,56 @@ description: Documentation for the Early Music Concerts dataset, its sources, fi
 <div class="documentation-layout">
   <nav class="documentation-nav" aria-label="Documentation sections">
     <strong>Documentation</strong>
-    <a href="#scope">Scope</a>
-    <a href="#data-model">Data model</a>
-    <a href="#transcription">Transcription</a>
-    <a href="#identifiers">Identifiers</a>
-    <a href="#places">Places and mapping</a>
-    <a href="#limitations">Limitations</a>
+    <a href="#program-processing">Selecting programs</a>
+    <a href="#standardization">Names, places and sources</a>
+    <a href="#biographical-information">People and composers</a>
+    <a href="#technical-documentation">Technical documentation</a>
   </nav>
 
   <article class="prose-page documentation-page">
     <header>
-      <p class="eyebrow">Project methods</p>
       <h1>Documentation</h1>
-      <p class="lead">How concert programs become searchable, comparable records—and how the site preserves the relationship between standardized data and historical evidence.</p>
     </header>
 
-    <section id="scope">
-      <h2>Scope</h2>
-      <p>The project documents performances of medieval and Renaissance music between 1915 and 1960. A concert enters the dataset when a surviving program or archival description provides enough evidence to identify the event and at least part of its repertory.</p>
+    <section id="program-processing">
+      <h2>Selecting concert programs</h2>
+      <ul class="documentation-points">
+        <li id="programs-included"><strong>Programs included.</strong> The project includes programs with at least three early music works, or one larger-scale work, such as Monteverdi’s <cite>Orfeo</cite> or an entire mass.</li>
+        <li id="chronology"><strong>Chronology.</strong> The chronological cut-off is 1600, with some flexibility to include the English Renaissance, which runs somewhat later. Inclusion depends primarily on composers’ central years of activity. Composers must have started their active careers by 1610.</li>
+        <li id="repeat-performances"><strong>Repeat concerts.</strong> Repeat concerts in the same place are not tracked. Repeats are considered only when they take place in a different location, and even then are generally omitted because they would skew the data.</li>
+      </ul>
+      <p id="work-identification"><strong>Identifying individual works.</strong> The project does not track individual compositions across programs. This would be a considerable amount of work and could introduce bias. A program listing Josquin’s <cite>Ave Maria</cite>, for example, could indicate a work for four or six voices. The four-voice work is generally assumed, but it is hard to say for sure.</p>
     </section>
 
-    <section id="data-model">
-      <h2>Data model</h2>
-      <div class="data-model" role="list">
-        <div role="listitem"><strong>Program</strong><span>Event, date, place, source, and scan</span></div>
-        <div role="listitem"><strong>Performed item</strong><span>Order and wording in one program</span></div>
-        <div role="listitem"><strong>Piece</strong><span>Provisional grouping of performed occurrences</span></div>
-        <div role="listitem"><strong>Person</strong><span>Composer, performer, or other role</span></div>
-      </div>
-      <p>Program records and their performed items are separate. This lets the site preserve the order and language of the historical document while linking repeated performances to standardized people and pieces.</p>
+    <section id="standardization">
+      <h2>Names, places and sources</h2>
+      <ul class="documentation-points">
+        <li id="locations"><strong>Locations.</strong> As much as possible, locations use their modern names as they appear in Google Maps.</li>
+        <li><strong>Instruments and composers.</strong> Instrument names are standardized in English, along with composer names, which can vary widely.</li>
+        <li><strong>Musical sources.</strong> Source names and shelfmarks are also standardized. Programs often refer to sources by archival shelfmarks that are no longer in use. Sources are identified as far as possible, with a folio or other location within a manuscript specified only when the program provides it.</li>
+      </ul>
     </section>
 
-    <section id="transcription">
-      <h2>Transcription and standardization</h2>
-      <p>Titles and names as printed remain attached to each occurrence. Standardized records make variant spellings and translated titles discoverable without silently replacing the original wording. Uncertain readings and editorial additions are identified explicitly.</p>
+    <section id="biographical-information">
+      <h2>People and composers</h2>
+      <p>Information about people, including their narrative descriptions, is drawn from <cite>Grove Music Online</cite>, <cite>MGG</cite>, and other online encyclopedias. Composer information, including places of activity, is drawn from <cite>Grove Music Online</cite>.</p>
+      <p id="composer-dates"><strong>Composer dates</strong> appear as follows:</p>
+      <ul class="documentation-points">
+        <li><strong>Birth and death years</strong> appear where known, using “b.” or “d.” if only one is known.</li>
+        <li><strong>Central years of activity</strong> appear with <i>fl.</i> if neither birth nor death year is known. Educational years are excluded unless the composer is known to have been active during that time as a musician or composer. These years are estimates.</li>
+      </ul>
     </section>
-
-    <section id="identifiers">
-      <h2>Identifiers</h2>
-      <p>Concerts and catalogued people use stable identifiers where the source provides them. Each performed item retains its occurrence-level Piece ID. Piece pages currently use a provisional grouping of normalized program wording plus composer identifier or name; canonical work identifiers will replace that grouping when they become available.</p>
-      <aside class="documentation-note"><strong>Canonical piece links</strong><span>Occurrence-level “piece IDs” imported from the working sheet are not treated as composition identifiers. Canonical piece records are created separately when the evidence supports a match.</span></aside>
-    </section>
-
-    <section id="places">
-      <h2>Places and mapping</h2>
-      <p>Venue and city names are recorded as they appear, then linked to normalized places with coordinates. Marker totals reflect the current filters and only include records with sufficiently precise coordinates.</p>
-      <p>The interactive maps are built with <a href="https://leafletjs.com/">Leaflet</a> and use tiles from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>.</p>
-    </section>
-
-    <section id="limitations">
-      <h2>Limitations</h2>
-      <p>The corpus is shaped by archival survival, access, and the current state of cataloguing. Aggregate charts show patterns in the assembled dataset and should not be read as complete measures of historical concert activity.</p>
+    <section id="technical-documentation">
+      <h2>Technical documentation</h2>
+      <p>The website brings together structured concert data and digitized programs. Its principal tools and components are:</p>
+      <ul class="documentation-points">
+        <li><strong>Data preparation.</strong> Project data is maintained in Google Sheets, with separate tables for concerts, performed items, composers, people, musical sources, editions, bibliography, and archives. Identifiers link records across these tables. A Makefile downloads the data, and Ruby scripts convert it into JSON files for the website. Each performed item retains the title and composer name as printed in the program alongside links to standardized records.</li>
+        <li><strong>Website.</strong> <a href="https://jekyllrb.com/">Jekyll</a> generates the site from HTML templates, with CSS for its appearance and JavaScript for interactive features. The website files are maintained in the <a href="{{ site.github_url }}">project’s GitHub repository</a>.</li>
+        <li><strong>Search and analysis.</strong> Searches, filters, and charts run in the browser using the published JSON files. The website uses a prepared copy of the data, so changes to the working spreadsheet appear after the project data is rebuilt and published.</li>
+        <li><strong>Maps.</strong> The interactive maps use <a href="https://leafletjs.com/">Leaflet</a>, with Leaflet.markercluster to group nearby concerts and map tiles from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>.</li>
+        <li><strong>Program images.</strong> PDFs cleared for reproduction are stored in <a href="https://developers.cloudflare.com/r2/">Cloudflare R2</a>. Python tools generate WebP page images and smaller previews for concert listings and map pop-ups. Program pages provide a link to the full PDF. Images held on external websites are linked from the concert record where available.</li>
+        <li><strong>Corrections.</strong> The correction form uses <a href="https://www.cloudflare.com/products/turnstile/">Cloudflare Turnstile</a> to limit automated submissions. A Cloudflare Worker validates submissions and passes them to a Google Form. An Apps Script trigger then emails the project with the correction, the concert details, and the submitter’s email address.</li>
+      </ul>
     </section>
   </article>
 </div>

@@ -27,6 +27,36 @@
     "date_added": "2025-1-29"
   },
   {
+    "id": "CON:1892_03_18a",
+    "title": "Historisches Konzert",
+    "year": 1892,
+    "month": 3,
+    "day": 18,
+    "date": "18 March 1892",
+    "ensemble": "Fuchs'sches Konservatorium",
+    "city": "Wiesbaden",
+    "country": "Germany",
+    "google_maps_url": "https://maps.app.goo.gl/fny6canmUxYrGaKt5",
+    "latitude": 50.072806505257304,
+    "longitude": 8.255206385528997,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:Hugo_Riemann",
+        "name": "Hugo Riemann"
+      }
+    ],
+    "performers": [],
+    "archive_ids": [
+      "BIB:Riemann_1892"
+    ],
+    "image_permissions": "yes",
+    "image_source": "BIB:Riemann_1892",
+    "externally_hosted_image": "https://www.digitale-sammlungen.de/en/view/bsb11516142?page=366",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1892_03_18a.pdf",
+    "date_added": "2026-12-2"
+  },
+  {
     "id": "CON:1892_12_04a",
     "title": "Premier Concert",
     "year": 1892,

@@ -4118,6 +4118,18 @@ select.record-dialog-button { max-width: 100%; appearance: auto; color: var(--in
   line-height: 1.58;
 }
 
+.documentation-points {
+  padding-left: 22px;
+}
+
+.documentation-points li + li {
+  margin-top: 10px;
+}
+
+.documentation-page strong {
+  color: var(--ink);
+}
+
 .data-model {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));

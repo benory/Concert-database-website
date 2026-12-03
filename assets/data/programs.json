@@ -26592,6 +26592,46 @@
     "work_key": "quel sguardo sdegnosetto::com claudio monteverdi"
   },
   {
+    "piece_id": "CON:1952_05_14a_p01",
+    "concert_id": "CON:1952_05_14a",
+    "order": 1,
+    "work_name": "Jesu by Thee I Would Be Blessed",
+    "standardized_work_name": "Jesu by Thee I Would Be Blessed",
+    "composer_name": "Melchior Franck",
+    "composer_id": "COM:Melchior_Franck",
+    "work_key": "jesu by thee i would be blessed::com melchior franck"
+  },
+  {
+    "piece_id": "CON:1952_05_14a_p02",
+    "concert_id": "CON:1952_05_14a",
+    "order": 2,
+    "work_name": "Arise, Arise, This Day Rejoice",
+    "standardized_work_name": "Arise, Arise, This Day Rejoice",
+    "composer_name": "Johann Walther",
+    "composer_id": "COM:Johann_Walter",
+    "work_key": "arise arise this day rejoice::com johann walter"
+  },
+  {
+    "piece_id": "CON:1952_05_14a_p03",
+    "concert_id": "CON:1952_05_14a",
+    "order": 3,
+    "work_name": "O Eyes of My Beloved",
+    "standardized_work_name": "O Eyes of My Beloved",
+    "composer_name": "di Lasso",
+    "composer_id": "COM:Orlando_di_Lasso",
+    "work_key": "o eyes of my beloved::com orlando di lasso"
+  },
+  {
+    "piece_id": "CON:1952_05_14a_p04",
+    "concert_id": "CON:1952_05_14a",
+    "order": 4,
+    "work_name": "April Is in My Mistress' Face",
+    "standardized_work_name": "April Is in My Mistress' Face",
+    "composer_name": "Thomas Morley",
+    "composer_id": "COM:Thomas_Morley",
+    "work_key": "april is in my mistress face::com thomas morley"
+  },
+  {
     "piece_id": "CON:1952_05_18a_p01",
     "concert_id": "CON:1952_05_18a",
     "order": 1,
@@ -27829,6 +27869,97 @@
     "composer_name": "Orlando di Lasso",
     "composer_id": "COM:Orlando_di_Lasso",
     "work_key": "kyrie sanctus u agnus dei aus der messe in te domine speravi::com orlando di lasso"
+  },
+  {
+    "piece_id": "CON:1953_05_21a_p01",
+    "concert_id": "CON:1953_05_21a",
+    "order": 1,
+    "work_name": "Judas mercator pessimus",
+    "standardized_work_name": "Judas mercator pessimus",
+    "composer_name": "Victoria",
+    "composer_id": "COM:Tomas_Luis_de_Victoria",
+    "work_key": "judas mercator pessimus::com tomas luis de victoria"
+  },
+  {
+    "piece_id": "CON:1953_05_21a_p02",
+    "concert_id": "CON:1953_05_21a",
+    "order": 2,
+    "work_name": "Agnus Dei, from \"Missa Magne Deus\"",
+    "standardized_work_name": "Agnus Dei, from \"Missa Magne Deus\"",
+    "composer_name": "Isaac",
+    "composer_id": "COM:Heinrich_Isaac",
+    "edition": "Edited by Louise Cuyler",
+    "work_key": "agnus dei from missa magne deus::com heinrich isaac"
+  },
+  {
+    "piece_id": "CON:1953_05_21a_p03",
+    "concert_id": "CON:1953_05_21a",
+    "order": 3,
+    "work_name": "Ah dolente partita",
+    "standardized_work_name": "Ah dolente partita",
+    "composer_name": "Wert",
+    "composer_id": "COM:Giaches_de_Wert",
+    "work_key": "ah dolente partita::com giaches de wert"
+  },
+  {
+    "piece_id": "CON:1953_05_22a_p01",
+    "concert_id": "CON:1953_05_22a",
+    "order": 1,
+    "work_name": "Judas mercator pessimus",
+    "standardized_work_name": "Judas mercator pessimus",
+    "composer_name": "Victoria",
+    "composer_id": "COM:Tomas_Luis_de_Victoria",
+    "work_key": "judas mercator pessimus::com tomas luis de victoria"
+  },
+  {
+    "piece_id": "CON:1953_05_22a_p02",
+    "concert_id": "CON:1953_05_22a",
+    "order": 2,
+    "work_name": "Agnus Dei (from \"Missa Magne Deus\")",
+    "standardized_work_name": "Agnus Dei (from \"Missa Magne Deus\")",
+    "composer_name": "Isaac",
+    "composer_id": "COM:Heinrich_Isaac",
+    "work_key": "agnus dei from missa magne deus::com heinrich isaac"
+  },
+  {
+    "piece_id": "CON:1953_05_22a_p03",
+    "concert_id": "CON:1953_05_22a",
+    "order": 3,
+    "work_name": "Ah dolente partita",
+    "standardized_work_name": "Ah dolente partita",
+    "composer_name": "Wert",
+    "composer_id": "COM:Giaches_de_Wert",
+    "work_key": "ah dolente partita::com giaches de wert"
+  },
+  {
+    "piece_id": "CON:1953_05_23a_p01",
+    "concert_id": "CON:1953_05_23a",
+    "order": 1,
+    "work_name": "Judas mercator pessimus",
+    "standardized_work_name": "Judas mercator pessimus",
+    "composer_name": "Victoria",
+    "composer_id": "COM:Tomas_Luis_de_Victoria",
+    "work_key": "judas mercator pessimus::com tomas luis de victoria"
+  },
+  {
+    "piece_id": "CON:1953_05_23a_p02",
+    "concert_id": "CON:1953_05_23a",
+    "order": 2,
+    "work_name": "Agnus Dei (from \"Missa Magne Deus\")",
+    "standardized_work_name": "Agnus Dei (from \"Missa Magne Deus\")",
+    "composer_name": "Isaac",
+    "composer_id": "COM:Heinrich_Isaac",
+    "work_key": "agnus dei from missa magne deus::com heinrich isaac"
+  },
+  {
+    "piece_id": "CON:1953_05_23a_p03",
+    "concert_id": "CON:1953_05_23a",
+    "order": 3,
+    "work_name": "Ah dolente partita",
+    "standardized_work_name": "Ah dolente partita",
+    "composer_name": "Wert",
+    "composer_id": "COM:Giaches_de_Wert",
+    "work_key": "ah dolente partita::com giaches de wert"
   },
   {
     "piece_id": "CON:1953_06_30a_p01",
@@ -31386,6 +31517,36 @@
     "composer_name": "Du Tertre",
     "composer_id": "COM:Estienne_Du_Tetre",
     "work_key": "pavane avec gaillarde::com estienne du tetre"
+  },
+  {
+    "piece_id": "CON:1955_03_06a_p01",
+    "concert_id": "CON:1955_03_06a",
+    "order": 1,
+    "work_name": "Ave Verum Corpus",
+    "standardized_work_name": "Ave Verum Corpus",
+    "composer_name": "Josquin de Près",
+    "composer_id": "COM:Josquin_des_Prez",
+    "work_key": "ave verum corpus::com josquin des prez"
+  },
+  {
+    "piece_id": "CON:1955_03_06a_p02",
+    "concert_id": "CON:1955_03_06a",
+    "order": 2,
+    "work_name": "Judas, Mercator Pessimus",
+    "standardized_work_name": "Judas, Mercator Pessimus",
+    "composer_name": "Tomás Luis de Victoria",
+    "composer_id": "COM:Tomas_Luis_de_Victoria",
+    "work_key": "judas mercator pessimus::com tomas luis de victoria"
+  },
+  {
+    "piece_id": "CON:1955_03_06a_p03",
+    "concert_id": "CON:1955_03_06a",
+    "order": 3,
+    "work_name": "Stabat Mater",
+    "standardized_work_name": "Stabat Mater",
+    "composer_name": "Giovanni Pierluigi da Palestrina",
+    "composer_id": "COM:Giovanni_Pierluigi_da_Palestrina",
+    "work_key": "stabat mater::com giovanni pierluigi da palestrina"
   },
   {
     "piece_id": "CON:1955_03_15a_p01",

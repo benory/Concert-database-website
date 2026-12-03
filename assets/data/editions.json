@@ -1,5 +1,17 @@
 [
   {
+    "id": "BIB:Riemann_1892",
+    "author": "A. W. Gottschalg",
+    "container_title": "Der Chorgesang: Centralblatt für Instrumentalmusik, Chor- und Sologesang",
+    "editor": "A. W. Gottschalg",
+    "volume": "7",
+    "location": "Leipzig",
+    "publisher": "Hans Licht",
+    "publication_year": "1892",
+    "pages": "354",
+    "url": "https://www.digitale-sammlungen.de/en/view/bsb11516142?page=366"
+  },
+  {
     "id": "EDN:Willaert_1915",
     "author": "Adrian Willaert",
     "container_title": "Missa Super Benedicta",

@@ -1,5 +1,34 @@
 [
   {
+    "id": "CON:1892_03_18a",
+    "preview_url": "/assets/images/program-previews/CON-1892_03_18a.webp?v=70f3e72b4022",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1892_03_18a.webp?v=70f3e72b4022",
+        "pixel_width": 1800,
+        "pixel_height": 2672
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/program-previews/pages/70f3e72b402239101c51db6f54ced57b2e86cb520d414edb4072894267f3c99f-w1800q78/page-002.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2621
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1892_03_18a-thumb.webp?v=70f3e72bw320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1892_03_18a.pdf",
+    "page_count": 2,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 2672,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 476,
+    "source_sha256": "70f3e72b402239101c51db6f54ced57b2e86cb520d414edb4072894267f3c99f"
+  },
+  {
     "id": "CON:1892_12_04a",
     "preview_url": "/assets/images/program-previews/CON-1892_12_04a.webp?v=90f757ff29c6",
     "pages": [
