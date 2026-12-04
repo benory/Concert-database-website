@@ -176,7 +176,7 @@ select:focus-visible,
   grid-template-columns: minmax(200px, 1fr) auto;
   column-gap: 24px;
   align-items: center;
-  min-height: 68px;
+  min-height: 84px;
   padding: 10px var(--page-gutter);
   border-bottom: 1px solid var(--highlight);
   background: var(--accent-soft);
@@ -211,19 +211,19 @@ select:focus-visible,
 .primary-nav {
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 48px;
 }
 
 .primary-nav a {
   display: inline-flex;
   align-items: center;
-  min-height: 44px;
-  padding: 9px 12px;
+  min-height: 48px;
+  padding: 10px 12px;
   border: 1px solid transparent;
   border-radius: 8px;
   color: var(--navy);
-  font-size: 1rem;
-  font-weight: 550;
+  font-size: 1.125rem;
+  font-weight: 600;
   text-decoration: none;
   white-space: nowrap;
 }
@@ -266,12 +266,12 @@ select:focus-visible,
 
 .site-footer {
   margin-top: auto;
-  padding: 14px var(--page-gutter);
+  padding: 20px var(--page-gutter);
   border-top: 1px solid var(--line);
   background: rgb(240 243 247 / 95%);
   backdrop-filter: blur(14px);
   color: var(--muted);
-  font-size: 0.75rem;
+  font-size: 14px;
 }
 
 .footer-inner {
@@ -357,6 +357,7 @@ select:focus-visible,
   display: flex;
   align-items: flex-end;
   min-height: clamp(346.5px, 28.875vw, 392.7px);
+  padding-top: 100px;
   padding-bottom: clamp(16.5px, 1.375vw, 18.7px);
   margin: 0;
   overflow: visible;
@@ -385,10 +386,11 @@ select:focus-visible,
 
 .hero-panel {
   position: relative;
+  top: 24px;
   z-index: 1;
-  width: min(480px, calc(100% - 36px));
+  width: min(576px, calc(100% - 36px));
   margin: 0 18px 72px;
-  padding: 14px 16px 10px;
+  padding: 17px 19px 12px;
   border: 1px solid rgb(155 201 244 / 88%);
   border-radius: 12px;
   background: rgb(231 242 252 / 92%);
@@ -419,24 +421,56 @@ select:focus-visible,
   margin-top: 12px;
 }
 
+.hero-search-field {
+  position: relative;
+}
+
+.hero-search-field .search-autocomplete {
+  min-width: 0;
+}
+
+.hero-search-submit {
+  position: absolute;
+  z-index: 6;
+  top: 6px;
+  right: 6px;
+  bottom: 6px;
+  min-height: 48px;
+  padding: 8px 17px;
+  border: 1px solid var(--accent);
+  border-radius: 7px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.hero-search-submit:hover,
+.hero-search-submit:focus-visible {
+  border-color: var(--accent-hover);
+  background: var(--accent-hover);
+}
+
 .search-autocomplete {
   position: relative;
   z-index: 5;
 }
 
-.hero-search input {
+.hero-search-field input {
   width: 100%;
-  min-height: 38px;
-  padding: 5px 10px;
+  min-height: 60px;
+  padding: 12px 110px 12px 12px;
   border: 1px solid var(--highlight);
   border-radius: 10px;
   background: rgb(255 255 255 / 95%);
   box-shadow: 0 7px 20px rgb(3 16 31 / 18%);
   color: #17202a;
-  font-size: 14px;
+  font-size: 16px;
 }
 
-.hero-search input::placeholder {
+.hero-search-field input::placeholder {
   color: #6e7883;
 }
 
@@ -462,8 +496,8 @@ select:focus-visible,
   display: flex;
   align-items: center;
   justify-content: flex-start;
-  min-height: 34px;
-  padding: 7px 8px;
+  min-height: 40px;
+  padding: 9px 10px;
   border-radius: 7px;
   color: var(--ink);
   cursor: pointer;
@@ -477,7 +511,7 @@ select:focus-visible,
 
 .search-suggestion strong {
   min-width: 0;
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 600;
   line-height: 1.35;
 }
@@ -521,13 +555,13 @@ select:focus-visible,
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  min-height: 24px;
-  padding-inline: 6px;
-  margin-right: -6px;
+  min-height: 36px;
+  padding: 5px 8px;
+  margin-right: -8px;
   border-bottom: 0;
   border-radius: 6px;
   color: var(--accent);
-  font-size: 14px;
+  font-size: 17px;
   font-weight: 600;
   text-decoration: none;
   transition: background-color 160ms ease, color 160ms ease;
@@ -547,13 +581,13 @@ select:focus-visible,
   z-index: 2;
   right: 18px;
   bottom: 14px;
-  padding: 5px 9px;
+  padding: 8px 14px;
   border: 1px solid var(--accent);
   border-radius: 999px;
   background: var(--surface);
   box-shadow: 0 4px 14px rgb(3 16 31 / 16%);
   color: var(--accent);
-  font-size: 0.75rem;
+  font-size: 14px;
   font-weight: 560;
   text-decoration: none;
   transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
@@ -1589,6 +1623,10 @@ button.program-title:focus-visible {
   background: var(--surface);
 }
 
+.concerts-toolbar:has(.concert-search-selection[hidden]) {
+  padding-bottom: 32px;
+}
+
 .concerts-toolbar .eyebrow {
   margin-bottom: 1px;
 }
@@ -1603,13 +1641,20 @@ button.program-title:focus-visible {
   overflow-wrap: anywhere;
 }
 
+.concerts-toolbar h1 .composer-dates {
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: normal;
+}
+
 .concert-search-selection {
   display: inline-flex;
   align-items: center;
-  gap: 9px;
+  gap: 12px;
   max-width: 100%;
-  margin-top: 7px;
-  padding: 4px 9px;
+  min-height: 30px;
+  margin-top: 16px;
+  padding: 4px 11px;
   border: 1px solid var(--line-strong);
   border-radius: 999px;
   background: var(--accent-soft);
@@ -1630,7 +1675,7 @@ button.program-title:focus-visible {
 }
 
 .concert-search-selection > [aria-hidden] {
-  font-size: 1rem;
+  font-size: 18px;
   line-height: 1;
 }
 
@@ -1641,27 +1686,55 @@ button.program-title:focus-visible {
   white-space: nowrap;
 }
 
-.concerts-search input {
-  width: 100%;
-  min-height: 39px;
-  padding: 7px 11px;
-  border: 1px solid var(--line-strong);
-  border-radius: 9px;
-  background: var(--surface-2);
-  color: var(--ink);
-  font-size: 14px;
-}
-
 .concerts-search,
 .concerts-search .search-autocomplete {
   width: 100%;
 }
 
-/* Suggestions float over the page without changing the search row's height. */
-.concerts-search .search-suggestions {
-  position: absolute;
-  top: calc(100% + 7px);
-  margin: 0;
+@media (min-width: 701px) {
+  .concerts-toolbar {
+    grid-template-rows: auto minmax(60px, auto) auto;
+    row-gap: 0;
+  }
+
+  .concerts-identity,
+  .concerts-search {
+    display: contents;
+  }
+
+  .concerts-toolbar .eyebrow {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .concerts-toolbar h1 {
+    grid-column: 1;
+    grid-row: 2;
+    align-self: center;
+  }
+
+  .concerts-toolbar .source-catalog-links {
+    grid-column: 1;
+    grid-row: 3;
+  }
+
+  .concerts-search .hero-search-field {
+    grid-column: 2;
+    grid-row: 2;
+    align-self: center;
+    min-width: 0;
+  }
+
+  .concerts-search .concert-search-selection {
+    grid-column: 2;
+    grid-row: 3;
+    justify-self: start;
+  }
+
+  .concerts-toolbar output {
+    grid-column: 3;
+    grid-row: 2;
+  }
 }
 
 .authority-results-context {
@@ -1669,6 +1742,22 @@ button.program-title:focus-visible {
   padding: 14px 16px 15px;
   border-bottom: 1px solid var(--highlight);
   background: var(--accent-soft);
+}
+
+.authority-results-counts {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+  margin: 0 0 10px;
+  color: var(--accent);
+  font-size: 16px;
+  line-height: 1.3;
+}
+
+.authority-results-counts strong {
+  font-size: 24px;
+  font-weight: 650;
 }
 
 .authority-results-identity {
@@ -4530,7 +4619,7 @@ select.record-dialog-button { max-width: 100%; appearance: auto; color: var(--in
   }
 }
 
-@media (max-width: 1000px) {
+@media (max-width: 1150px) {
   .site-header {
     grid-template-columns: minmax(0, 1fr) auto;
     gap: 8px;
@@ -4547,7 +4636,7 @@ select.record-dialog-button { max-width: 100%; appearance: auto; color: var(--in
     grid-column: 1 / -1;
     display: none;
     flex-wrap: wrap;
-    gap: 8px 16px;
+    gap: 8px 28px;
     padding-top: 8px;
     border-top: 1px solid var(--line-strong);
     overflow-x: visible;
@@ -4560,7 +4649,7 @@ select.record-dialog-button { max-width: 100%; appearance: auto; color: var(--in
 
   .primary-nav a {
     padding-inline: 10px;
-    font-size: 1rem;
+    font-size: 1.125rem;
   }
 }
 

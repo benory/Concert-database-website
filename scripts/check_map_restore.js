@@ -231,6 +231,8 @@ function loadConcerts() {
     loadData() { return { then() { return { catch() {} }; } }; },
     programSlug: (id) => id,
     programId: (id) => id || "",
+    composerId: (id) => id ? (id.includes(":") ? id : `COM:${id}`) : "",
+    composerSlug: (id) => String(id || "").replace(/^COM:/, ""),
     locationLabel: () => "",
     compactDate: () => "",
   };

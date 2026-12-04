@@ -20247,6 +20247,36 @@
     "work_key": "ave maria::com josquin des prez"
   },
   {
+    "piece_id": "CON:1945_11_07a_p01",
+    "concert_id": "CON:1945_11_07a",
+    "order": 1,
+    "work_name": "Ohime! Chi' io cado",
+    "standardized_work_name": "Ohime! Chi' io cado",
+    "composer_name": "Claudio Monteverdi",
+    "composer_id": "COM:Claudio_Monteverdi",
+    "work_key": "ohime chi io cado::com claudio monteverdi"
+  },
+  {
+    "piece_id": "CON:1945_11_07a_p02",
+    "concert_id": "CON:1945_11_07a",
+    "order": 2,
+    "work_name": "Willow, Willow!",
+    "standardized_work_name": "Willow, Willow!",
+    "composer_name": "Anonyme",
+    "composer_id": "COM:Anonymous",
+    "work_key": "willow willow::com anonymous"
+  },
+  {
+    "piece_id": "CON:1945_11_07a_p03",
+    "concert_id": "CON:1945_11_07a",
+    "order": 3,
+    "work_name": "Sweet, if you like and love me still",
+    "standardized_work_name": "Sweet, if you like and love me still",
+    "composer_name": "Robert Jones",
+    "composer_id": "COM:Robert_Jones_II",
+    "work_key": "sweet if you like and love me still::com robert jones ii"
+  },
+  {
     "piece_id": "CON:1946_03_08a_p01",
     "concert_id": "CON:1946_03_08a",
     "order": 1,
@@ -20637,6 +20667,36 @@
     "composer_name": "Thomas Tomkins",
     "composer_id": "COM:Thomas_Tomkins",
     "work_key": "o yes::com thomas tomkins"
+  },
+  {
+    "piece_id": "CON:1946_07_10a_p01",
+    "concert_id": "CON:1946_07_10a",
+    "order": 1,
+    "work_name": "Sanctus",
+    "standardized_work_name": "Sanctus",
+    "composer_name": "Jacobus Clemens non Papa",
+    "composer_id": "COM:Clemens_non_Papa",
+    "work_key": "sanctus::com clemens non papa"
+  },
+  {
+    "piece_id": "CON:1946_07_10a_p02",
+    "concert_id": "CON:1946_07_10a",
+    "order": 2,
+    "work_name": "Ave Maria",
+    "standardized_work_name": "Ave Maria",
+    "composer_name": "Josquin des Prés",
+    "composer_id": "COM:Josquin_des_Prez",
+    "work_key": "ave maria::com josquin des prez"
+  },
+  {
+    "piece_id": "CON:1946_07_10a_p03",
+    "concert_id": "CON:1946_07_10a",
+    "order": 3,
+    "work_name": "Pater Noster",
+    "standardized_work_name": "Pater Noster",
+    "composer_name": "Hans Leo Hasler",
+    "composer_id": "COM:Hans_Leo_Hassler",
+    "work_key": "pater noster::com hans leo hassler"
   },
   {
     "piece_id": "CON:1946_07_14a_p01",
@@ -21147,6 +21207,36 @@
     "composer_id": "COM:Johannes_Okeghem",
     "source_id": "SRC:Glarean_1547a",
     "work_key": "canon::com johannes okeghem"
+  },
+  {
+    "piece_id": "CON:1947_03_31a_p01",
+    "concert_id": "CON:1947_03_31a",
+    "order": 1,
+    "work_name": "Sanctus (Canon voor vijf partijen)",
+    "standardized_work_name": "Sanctus (Canon voor vijf partijen)",
+    "composer_name": "Jacobus Clemens non Papa",
+    "composer_id": "COM:Clemens_non_Papa",
+    "work_key": "sanctus canon voor vijf partijen::com clemens non papa"
+  },
+  {
+    "piece_id": "CON:1947_03_31a_p02",
+    "concert_id": "CON:1947_03_31a",
+    "order": 2,
+    "work_name": "Stabat mater dolorosa",
+    "standardized_work_name": "Stabat mater dolorosa",
+    "composer_name": "Giovanni Pierluigi da Palestrina",
+    "composer_id": "COM:Giovanni_Pierluigi_da_Palestrina",
+    "work_key": "stabat mater dolorosa::com giovanni pierluigi da palestrina"
+  },
+  {
+    "piece_id": "CON:1947_03_31a_p03",
+    "concert_id": "CON:1947_03_31a",
+    "order": 3,
+    "work_name": "In the departure of the Lord",
+    "standardized_work_name": "In the departure of the Lord",
+    "composer_name": "Dr. John Bull",
+    "composer_id": "COM:John_Bull",
+    "work_key": "in the departure of the lord::com john bull"
   },
   {
     "piece_id": "CON:1947_04_24a_p01",
@@ -21680,6 +21770,166 @@
     "composer_id": "COM:Thomas_Tomkins",
     "source_id": "SRC:Tomkins_1622a",
     "work_key": "fusca in thy starry eyes::com thomas tomkins"
+  },
+  {
+    "piece_id": "CON:1947_07_31a_p01",
+    "concert_id": "CON:1947_07_31a",
+    "order": 1,
+    "work_name": "The King's Fanfare",
+    "standardized_work_name": "The King's Fanfare",
+    "composer_name": "Josquin des Prez",
+    "composer_id": "COM:Josquin_des_Prez",
+    "work_key": "the king s fanfare::com josquin des prez"
+  },
+  {
+    "piece_id": "CON:1947_07_31a_p02",
+    "concert_id": "CON:1947_07_31a",
+    "order": 2,
+    "work_name": "Suite",
+    "standardized_work_name": "Suite",
+    "composer_name": "Monteverdi",
+    "composer_id": "COM:Claudio_Monteverdi",
+    "work_key": "suite::com claudio monteverdi"
+  },
+  {
+    "piece_id": "CON:1947_07_31a_p03",
+    "concert_id": "CON:1947_07_31a",
+    "order": 3,
+    "work_name": "Sinfonia",
+    "standardized_work_name": "Sinfonia",
+    "composer_name": "Banchieri",
+    "composer_id": "COM:Adriano_Banchieri",
+    "work_key": "sinfonia::com adriano banchieri"
+  },
+  {
+    "piece_id": "CON:1947_07_31a_p04",
+    "concert_id": "CON:1947_07_31a",
+    "order": 4,
+    "work_name": "Fantaisie à trois",
+    "standardized_work_name": "Fantaisie à trois",
+    "composer_name": "King Henry VIII",
+    "composer_id": "COM:Henry_VIII",
+    "work_key": "fantaisie a trois::com henry viii"
+  },
+  {
+    "piece_id": "CON:1947_07_31a_p05",
+    "concert_id": "CON:1947_07_31a",
+    "order": 5,
+    "work_name": "O Morte",
+    "standardized_work_name": "O Morte",
+    "composer_name": "De Rore",
+    "composer_id": "COM:Cipriano_de_Rore",
+    "work_key": "o morte::com cipriano de rore"
+  },
+  {
+    "piece_id": "CON:1947_07_31a_p06",
+    "concert_id": "CON:1947_07_31a",
+    "order": 6,
+    "work_name": "Now Spring in All Its Glory",
+    "standardized_work_name": "Now Spring in All Its Glory",
+    "composer_name": "Arcadelt",
+    "composer_id": "COM:Jacques_Arcadelt",
+    "work_key": "now spring in all its glory::com jacques arcadelt"
+  },
+  {
+    "piece_id": "CON:1947_07_31a_p07",
+    "concert_id": "CON:1947_07_31a",
+    "order": 7,
+    "work_name": "Fiere Silvestre",
+    "standardized_work_name": "Fiere Silvestre",
+    "composer_name": "Marenzio",
+    "composer_id": "COM:Luca_Marenzio",
+    "work_key": "fiere silvestre::com luca marenzio"
+  },
+  {
+    "piece_id": "CON:1947_07_31a_p08",
+    "concert_id": "CON:1947_07_31a",
+    "order": 8,
+    "work_name": "Sio ti vedess’ una sol",
+    "standardized_work_name": "Sio ti vedess’ una sol",
+    "composer_name": "De Lasso",
+    "composer_id": "COM:Orlando_di_Lasso",
+    "work_key": "sio ti vedess una sol::com orlando di lasso"
+  },
+  {
+    "piece_id": "CON:1947_07_31a_p09",
+    "concert_id": "CON:1947_07_31a",
+    "order": 9,
+    "work_name": "Fair Phyllis",
+    "standardized_work_name": "Fair Phyllis",
+    "composer_name": "Farmer",
+    "composer_id": "COM:John_Farmer",
+    "work_key": "fair phyllis::com john farmer"
+  },
+  {
+    "piece_id": "CON:1947_07_31a_p10",
+    "concert_id": "CON:1947_07_31a",
+    "order": 10,
+    "work_name": "April is in My Mistress' Face",
+    "standardized_work_name": "April is in My Mistress' Face",
+    "composer_name": "Morley",
+    "composer_id": "COM:Thomas_Morley",
+    "work_key": "april is in my mistress face::com thomas morley"
+  },
+  {
+    "piece_id": "CON:1947_07_31a_p11",
+    "concert_id": "CON:1947_07_31a",
+    "order": 11,
+    "work_name": "Bon jour, bon mois",
+    "standardized_work_name": "Bon jour, bon mois",
+    "composer_name": "Dufay",
+    "composer_id": "COM:Guillaume_Du_Fay",
+    "work_key": "bon jour bon mois::com guillaume du fay"
+  },
+  {
+    "piece_id": "CON:1947_07_31a_p12",
+    "concert_id": "CON:1947_07_31a",
+    "order": 12,
+    "work_name": "De toutes flours",
+    "standardized_work_name": "De toutes flours",
+    "composer_name": "Machaut",
+    "composer_id": "COM:Guillaume_de_Machaut",
+    "work_key": "de toutes flours::com guillaume de machaut"
+  },
+  {
+    "piece_id": "CON:1947_07_31a_p13",
+    "concert_id": "CON:1947_07_31a",
+    "order": 13,
+    "work_name": "Frottola",
+    "standardized_work_name": "Frottola",
+    "composer_name": "Marco Caro",
+    "composer_id": "COM:Marchetto_Cara",
+    "work_key": "frottola::com marchetto cara"
+  },
+  {
+    "piece_id": "CON:1947_09_18a_p01",
+    "concert_id": "CON:1947_09_18a",
+    "order": 1,
+    "work_name": "Sanctus",
+    "standardized_work_name": "Sanctus",
+    "composer_name": "Jacobus Clemens non Papa",
+    "composer_id": "COM:Clemens_non_Papa",
+    "work_key": "sanctus::com clemens non papa"
+  },
+  {
+    "piece_id": "CON:1947_09_18a_p02",
+    "concert_id": "CON:1947_09_18a",
+    "order": 2,
+    "work_name": "Ave Maria",
+    "standardized_work_name": "Ave Maria",
+    "composer_name": "Josquin des Prés",
+    "composer_id": "COM:Josquin_des_Prez",
+    "work_key": "ave maria::com josquin des prez"
+  },
+  {
+    "piece_id": "CON:1947_09_18a_p03",
+    "concert_id": "CON:1947_09_18a",
+    "order": 3,
+    "work_name": "Pater noster",
+    "standardized_work_name": "Pater noster",
+    "composer_name": "Hans Leo Hasler",
+    "composer_id": "COM:Hans_Leo_Hassler",
+    "work_key": "pater noster::com hans leo hassler"
   },
   {
     "piece_id": "CON:1947_09_19a_p01",

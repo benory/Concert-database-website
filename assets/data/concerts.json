@@ -1,32 +1,5 @@
 [
   {
-    "id": "CON:192a",
-    "title": "Aufführung Alter Musik",
-    "day": 16,
-    "location": "Aula des Kollegienhauses",
-    "city": "Erlangen",
-    "country": "Germany",
-    "google_maps_url": "https://maps.app.goo.gl/z7NTQGjYjMuGF69a9",
-    "latitude": 49.59738105043374,
-    "longitude": 11.007828685825654,
-    "introduction": [],
-    "direction": [
-      {
-        "id": "PER:Gustav_Becking",
-        "name": "Gustav Becking"
-      }
-    ],
-    "performers": [],
-    "archive_ids": [
-      "ARC:DE_UA_Erlangen"
-    ],
-    "signature": "C4/2b, Nr. 2 (Collegium musicum, 1924–1958)",
-    "image_permissions": "yes",
-    "image_source": "ARC:DE_UA_Erlangen",
-    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-192a.pdf",
-    "date_added": "2025-1-29"
-  },
-  {
     "id": "CON:1892_03_18a",
     "title": "Historisches Konzert",
     "year": 1892,
@@ -2933,6 +2906,34 @@
     "image_source": "ARC:DE_UA_Leipzig",
     "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1929_11_12a.pdf",
     "date_added": "2025-1-31"
+  },
+  {
+    "id": "CON:192a",
+    "title": "Aufführung Alter Musik",
+    "day": 16,
+    "date": "1920s",
+    "location": "Aula des Kollegienhauses",
+    "city": "Erlangen",
+    "country": "Germany",
+    "google_maps_url": "https://maps.app.goo.gl/z7NTQGjYjMuGF69a9",
+    "latitude": 49.59738105043374,
+    "longitude": 11.007828685825654,
+    "introduction": [],
+    "direction": [
+      {
+        "id": "PER:Gustav_Becking",
+        "name": "Gustav Becking"
+      }
+    ],
+    "performers": [],
+    "archive_ids": [
+      "ARC:DE_UA_Erlangen"
+    ],
+    "signature": "C4/2b, Nr. 2 (Collegium musicum, 1924–1958)",
+    "image_permissions": "yes",
+    "image_source": "ARC:DE_UA_Erlangen",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-192a.pdf",
+    "date_added": "2025-1-29"
   },
   {
     "id": "CON:1930a",

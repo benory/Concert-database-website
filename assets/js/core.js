@@ -154,10 +154,19 @@
     return JSON.stringify([normalize(title), ids.length ? ids : normalize(program.composer_name || "Composer unknown")]);
   }
 
+  function composerId(value) {
+    const identifier = String(value || "");
+    return identifier && !identifier.includes(":") ? `COM:${identifier}` : identifier;
+  }
+
+  function composerSlug(value) {
+    return composerId(value).replace(/^COM:/, "");
+  }
+
   function composerUrl(person) {
     const id = typeof person === "string" ? person : person && person.id;
     const name = typeof person === "object" && person ? person.name : "";
-    return url("/concerts/", id ? { composer: id } : { composer_name: name });
+    return url("/concerts/", id ? { composer: composerSlug(id) } : { composer_name: name });
   }
 
   // Public URLs omit the CON prefix; spreadsheet IDs retain it. Accept the
@@ -556,6 +565,9 @@
         ? person.id.startsWith("COM:")
         : person.composerPerformances > 0 || /composer/i.test(target.dataset.personRole || "");
       const placesActive = isComposer ? person.places_active : "";
+      const description = placesActive
+        ? [identity, `Composer active in ${placesActive}`].filter(Boolean).join(" · ")
+        : identity || roles.join(" · ");
       const destination = isComposer ? composerUrl(person) : personConcertsUrl(person);
       const destinationLabel = isComposer
         ? "View all performances"
@@ -569,8 +581,7 @@
       }).join("");
       preview.innerHTML = `
         <strong id="person-preview-title">${escapeHtml(person.name)}</strong>
-        ${identity ? `<span>${escapeHtml(identity)}</span>` : (roles.length ? `<span>${escapeHtml(roles.join(" · "))}</span>` : "")}
-        ${placesActive ? `<span>Places active: ${escapeHtml(placesActive)}</span>` : ""}
+        ${description ? `<span>${escapeHtml(description)}</span>` : ""}
         <a class="person-preview-link" href="${escapeHtml(destination)}">${escapeHtml(destinationLabel)} <span aria-hidden="true">→</span></a>
         ${authorityLinks ? `<div class="person-preview-authorities" aria-label="Unique identifiers">${authorityLinks}</div>` : ""}
         ${person.narrative_description ? `
@@ -698,6 +709,8 @@
     programUrl,
     pieceUrl,
     pieceGroupKey,
+    composerId,
+    composerSlug,
     composerUrl,
     personConcertsUrl,
     sourceLabel,

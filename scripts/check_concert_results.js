@@ -56,6 +56,15 @@ async function main() {
   assert.equal(new Set(results.authorityConcerts(database, selectedComposer).map((concert) => concert.id)).size, expectedComposer.length, "List each concert once, not once per piece");
   assert.equal(results.authorityConcerts(database, { composer: "COM:Does_not_exist" }).length, 0);
 
+  const composerTotals = results.composerCounts(expectedComposer, selectedComposer, database);
+  assert.equal(composerTotals.concerts, expectedComposer.length);
+  assert.equal(composerTotals.pieces, database.programs.filter((program) => program.composer_ids.includes(josquin)).length);
+  const repeatedPiece = { composer_ids: [josquin, "COM:Other"] };
+  const summaryFixture = [{ programs: [repeatedPiece, { ...repeatedPiece }, { composer_ids: ["COM:Other"] }] }];
+  assert.equal(results.composerCounts(summaryFixture, selectedComposer, database).pieces, 2, "Count both performances, count a joint attribution once, and exclude other composers");
+  assert.equal(results.composerCounts(summaryFixture, selectedComposer, database).concerts, 1);
+  assert.equal(results.composerCounts([], selectedComposer, database).pieces, 0);
+
   // Exact authority ID membership includes the second attribution, not just the
   // first ID or a raw semicolon-separated composer_id value.
   const multipleAttribution = database.programs.find((program) => program.composer_ids.length > 1);
@@ -194,8 +203,19 @@ async function main() {
     const routingDB = routingContext.window.ConcertDB;
     const destination = new URL(routingDB.composerUrl({ id: josquin, name: "Josquin des Prez" }), "https://example.org");
     assert.equal(destination.pathname, `${basePath}/concerts/`);
-    assert.equal(destination.searchParams.get("composer"), josquin);
+    assert.equal(destination.searchParams.get("composer"), "Josquin_des_Prez");
     assert.equal(destination.searchParams.size, 1);
+    for (const composer of database.composersById.values()) {
+      const slug = composer.id.replace(/^COM:/, "");
+      const shortUrl = new URL(routingDB.composerUrl(composer), "https://example.org");
+      assert.equal(shortUrl.searchParams.get("composer"), slug);
+      assert.equal(routingDB.composerUrl(slug), routingDB.composerUrl(composer));
+      for (const value of [slug, composer.id]) {
+        assert.equal(routingDB.composerId(new URLSearchParams({ composer: value }).get("composer")), composer.id);
+      }
+    }
+    assert.equal(routingDB.composerId(""), "");
+    assert.ok(!destination.search.includes("%3A"));
     const nameDestination = new URL(routingDB.composerUrl({ name: "Josquin des Prés" }), "https://example.org");
     assert.equal(nameDestination.searchParams.get("composer_name"), "Josquin des Prés");
     assert.ok(!nameDestination.searchParams.has("q"), "A selected composer name is not just a loose text query");
@@ -210,7 +230,7 @@ async function main() {
     vm.runInNewContext(fs.readFileSync(path.join(scriptsRoot, "composer-redirect.js"), "utf8"), routingContext);
     const redirectedUrl = new URL(redirected);
     assert.equal(redirectedUrl.pathname, `${basePath}/concerts/`);
-    assert.equal(redirectedUrl.searchParams.get("composer"), josquin);
+    assert.equal(redirectedUrl.searchParams.get("composer"), "Josquin_des_Prez");
     for (const key of ["q", "from", "to", "program"]) {
       assert.equal(redirectedUrl.searchParams.get(key), oldParameters.get(key));
     }

@@ -24,6 +24,7 @@
   const mapView = document.getElementById("concert-map-view");
   const authorityContext = document.getElementById("authority-context");
   const authorityContextIdentity = document.getElementById("authority-context-identity");
+  const composerPerformanceCounts = document.getElementById("composer-performance-counts");
   const authorityContextLinks = document.getElementById("authority-context-links");
   const authorityContextDetails = document.getElementById("authority-context-details");
   const sourceCatalogLinks = document.getElementById("source-catalog-links");
@@ -65,7 +66,7 @@
       to: Number.isFinite(to) && to ? MapUI.clamp(to, MapUI.TIMELINE_MIN, MapUI.TIMELINE_MAX) : MapUI.TIMELINE_MAX,
       selected: DB.programId(params.get("program")),
       person: params.get("person") || "",
-      composer: params.get("composer") || "",
+      composer: DB.composerId(params.get("composer")),
       composerName: params.get("composer_name") || "",
       source: params.get("source") || "",
       city: params.get("city") || "",
@@ -101,7 +102,7 @@
     if (filters.to < MapUI.TIMELINE_MAX) params.set("to", filters.to);
     if (filters.selected) params.set("program", DB.programSlug(filters.selected));
     if (filters.person) params.set("person", filters.person);
-    if (filters.composer) params.set("composer", filters.composer);
+    if (filters.composer) params.set("composer", DB.composerSlug(filters.composer));
     if (filters.composerName) params.set("composer_name", filters.composerName);
     if (filters.source) params.set("source", filters.source);
     if (filters.city) params.set("city", filters.city);
@@ -353,7 +354,21 @@
     list.replaceChildren(fragment);
     results?.setAttribute("aria-busy", "false");
     if (empty) empty.hidden = concerts.length !== 0;
-    if (count) count.textContent = `${concerts.length.toLocaleString()} ${concerts.length === 1 ? "concert" : "concerts"}`;
+    const composerSelected = !filters.piece && Boolean(filters.composer || filters.composerName);
+    if (count) {
+      count.hidden = composerSelected;
+      count.textContent = `${concerts.length.toLocaleString()} ${concerts.length === 1 ? "concert" : "concerts"}`;
+    }
+    if (composerPerformanceCounts) {
+      composerPerformanceCounts.hidden = !composerSelected;
+      if (composerSelected) {
+        const totals = Results.composerCounts(concerts, filters, database);
+        composerPerformanceCounts.querySelector("[data-composer-concert-count]").textContent = totals.concerts.toLocaleString();
+        composerPerformanceCounts.querySelector("[data-composer-concert-label]").textContent = totals.concerts === 1 ? "concert" : "concerts";
+        composerPerformanceCounts.querySelector("[data-composer-piece-count]").textContent = totals.pieces.toLocaleString();
+        composerPerformanceCounts.querySelector("[data-composer-piece-label]").textContent = totals.pieces === 1 ? "piece performed" : "pieces performed";
+      }
+    }
   }
 
   function renderMaps(filters) {
@@ -427,8 +442,7 @@
 
     if (authorityContextIdentity) {
       authorityContextIdentity.textContent = identity;
-      DB.appendDating(authorityContextIdentity, dating, "");
-      authorityContextIdentity.hidden = !identity && !dating;
+      authorityContextIdentity.hidden = !identity;
     }
     if (authorityContextDetails) {
       authorityContextDetails.textContent = details;
@@ -436,10 +450,18 @@
     }
     if (authorityContext) {
       const hasLinks = authorityContextLinks && !authorityContextLinks.hidden;
-      authorityContext.hidden = !identity && !dating && !details && !hasLinks;
+      authorityContext.hidden = !composerSelected && !identity && !dating && !details && !hasLinks;
     }
     if (eyebrow) eyebrow.textContent = section;
     renderSelectionLabel(heading, filters, name);
+    if (heading && dating) {
+      const dates = document.createElement("span");
+      dates.className = "composer-dates";
+      dates.append("(");
+      DB.appendDating(dates, dating, "");
+      dates.append(")");
+      heading.append(" ", dates);
+    }
     document.title = `${name} · Early Music Concerts`;
   }
 

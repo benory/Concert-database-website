@@ -19,6 +19,13 @@
     return composerNames(program, database).some((value) => DB.normalize(value) === name);
   }
 
+  function composerCounts(concerts, filters, database) {
+    return {
+      concerts: concerts.length,
+      pieces: concerts.reduce((total, concert) => total + concert.programs.filter((program) => composerMatches(program, filters, database)).length, 0),
+    };
+  }
+
   function personEntries(concert, database) {
     return ["introduction", "direction", "performers"].flatMap((group) => (
       (concert[group] || []).map((person) => ({
@@ -121,5 +128,5 @@
     return { programs, people };
   }
 
-  window.ConcertResults = { composerMatches, authorityConcerts, chronologyConcerts, pieceSelection, selectionLabel, searchQuery, hits };
+  window.ConcertResults = { composerMatches, composerCounts, authorityConcerts, chronologyConcerts, pieceSelection, selectionLabel, searchQuery, hits };
 }());

@@ -368,7 +368,16 @@ sources = normalize_sources(read_records(sources_path))
 editions = normalize_editions(read_records(editions_path)) + normalize_editions(read_records(bibliography_path))
 archives = normalize_archives(read_records(archives_path))
 
-concerts.sort_by! { |concert| [concert["year"] || 0, concert["month"] || 0, concert["day"] || 0, concert["id"]] }
+concerts.sort_by! do |concert|
+  decade = concert["date"].to_s.match(/\A(\d{3}0)s\z/i) unless concert["year"]
+  if decade
+    # A sort-only month places a decade after all its dated concerts without
+    # assigning the record a year or changing its displayed date.
+    [decade[1].to_i + 9, 13, 0, concert["id"]]
+  else
+    [concert["year"] || 0, concert["month"] || 0, concert["day"] || 0, concert["id"]]
+  end
+end
 programs.sort_by! { |program| [program["concert_id"], program["order"] || 0, program["piece_id"]] }
 composers.sort_by! { |composer| [fold(composer["name"]), composer["id"]] }
 people.sort_by! { |person| [fold(person["name"]), person["id"]] }
