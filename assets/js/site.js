@@ -17,17 +17,17 @@
   });
 
   navigation.addEventListener("click", function (event) {
-    if (event.target.closest("a")) closeNavigation();
+    if (event.target.closest("a, [data-open-contribution]")) closeNavigation();
   });
 
   document.addEventListener("keydown", function (event) {
-    if (event.key === "Escape") {
+    if (event.key === "Escape" && navigation.classList.contains("is-open")) {
       closeNavigation();
       toggle.focus();
     }
   });
 
-  window.matchMedia("(min-width: 1001px)").addEventListener("change", function (event) {
+  window.matchMedia("(min-width: 978.35px)").addEventListener("change", function (event) {
     if (event.matches) closeNavigation();
   });
 }());

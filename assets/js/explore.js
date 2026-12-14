@@ -103,7 +103,7 @@
 
   function setupMapExpansion() {
     if (!mapFeature || !mapFrame) return;
-    const desktop = window.matchMedia("(min-width: 901px)");
+    const desktop = window.matchMedia("(min-width: 765.85px)");
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
     function renderExpansion() {
@@ -129,14 +129,14 @@
       expansionProgress = progress;
       const featureWidth = mapFeature.clientWidth || window.innerWidth;
       const contentWidth = Math.min(featureWidth, parseFloat(window.getComputedStyle(mapFeature).getPropertyValue("--content-max")) || featureWidth);
-      const previousStartGutter = Math.min(150, Math.max(72, contentWidth * 0.1));
+      const previousStartGutter = Math.min(127.5, Math.max(61.2, contentWidth * 0.1));
       const startGutter = featureWidth - (0.8 * (contentWidth - previousStartGutter));
-      const startHeight = MapUI.clamp(window.innerHeight * 0.34, 300, 350);
-      const endHeight = MapUI.clamp(window.innerHeight * 0.56, 470, 560);
+      const startHeight = MapUI.clamp(window.innerHeight * 0.34, 255, 297.5);
+      const endHeight = MapUI.clamp(window.innerHeight * 0.56, 399.5, 476);
 
       mapFeature.style.setProperty("--map-frame-gutter", `${startGutter * (1 - progress)}px`);
       mapFeature.style.setProperty("--map-frame-height", `${startHeight + ((endHeight - startHeight) * progress)}px`);
-      mapFeature.style.setProperty("--map-frame-radius", `${14 * (1 - progress)}px`);
+      mapFeature.style.setProperty("--map-frame-radius", `${11.9 * (1 - progress)}px`);
       map?.setClarity(expansionProgress);
       if (!("ResizeObserver" in window)) map?.invalidate();
     }
@@ -178,14 +178,13 @@
     setupMapToggle();
     const autocomplete = Autocomplete?.setup(search, database, {
       onChoose(suggestion) {
-        if (!["city", "country", "source", "source-text"].includes(suggestion.kind)) return false;
+        if (!["city", "country", "source"].includes(suggestion.kind)) return false;
         const filters = currentFilters();
         filters.query = suggestion.name;
         const params = new URLSearchParams({ q: filters.query });
         if (suggestion.kind === "source") params.set("source", suggestion.id);
         if (suggestion.kind === "city") params.set("city", suggestion.name);
         if (suggestion.kind === "country") params.set("country", suggestion.name);
-        if (suggestion.kind === "source-text") params.set("source_text", suggestion.name);
         if (filters.from > MapUI.TIMELINE_MIN) params.set("from", filters.from);
         if (filters.to < MapUI.TIMELINE_MAX) params.set("to", filters.to);
         window.location.assign(`${DB.path("/concerts/")}?${params}`);

@@ -32,6 +32,13 @@ function rowIdentifiers(programs) {
 async function main() {
   const DB = context.window.ConcertDB;
   const results = context.window.ConcertResults;
+  assert.equal(DB.narrativeHtml("Edited <i>Musica</i> & other works."), "Edited <i>Musica</i> &amp; other works.");
+  assert.equal(DB.narrativeHtml("Plain biography."), "Plain biography.");
+  assert.equal(DB.narrativeHtml(null), "");
+  assert.equal(DB.narrativeHtml("<I>Title</I>"), "<i>Title</i>");
+  assert.equal(DB.narrativeHtml('<i onclick="alert(1)">Title</i><img src=x onerror=alert(1)>'),
+    '&lt;i onclick=&quot;alert(1)&quot;&gt;Title</i>&lt;img src=x onerror=alert(1)&gt;', "Only plain italic tags can become markup");
+  assert.equal(DB.narrativeHtml("<script>alert(1)</script>"), "&lt;script&gt;alert(1)&lt;/script&gt;");
   vm.runInNewContext(fs.readFileSync(path.join(scriptsRoot, "analysis-data.js"), "utf8"), context);
   const analysis = context.window.ConcertAnalysisData;
   assert.ok(results, "ConcertResults helper must be exported");
@@ -53,6 +60,19 @@ async function main() {
   assert.deepEqual(identifiers(results.authorityConcerts(database, { source })), identifiers(expectedSource));
   assert.deepEqual(identifiers(results.authorityConcerts(database, {})), identifiers(database.concerts));
   assert.deepEqual(identifiers(results.chronologyConcerts(database, {})), identifiers(database.concerts));
+
+  const imagedConcerts = database.concerts.filter((concert) => concert.scan_url || concert.externally_hosted_image);
+  assert.ok(imagedConcerts.length > 0 && imagedConcerts.length < database.concerts.length);
+  assert.deepEqual(identifiers(results.chronologyConcerts(database, { imagesOnly: true })), identifiers(imagedConcerts));
+  assert.deepEqual(identifiers(results.chronologyConcerts(database, { ...selectedComposer, imagesOnly: true })),
+    identifiers(expectedComposer.filter((concert) => imagedConcerts.includes(concert))));
+  const imageFixtures = { concerts: [
+    { id: "hosted", scan_url: "https://example.org/program.pdf" },
+    { id: "external", externally_hosted_image: "https://example.org/archive" },
+    { id: "unavailable", image_url: "https://example.org/unpermitted.pdf" },
+    { id: "no-image" },
+  ] };
+  assert.deepEqual(identifiers(results.authorityConcerts(imageFixtures, { imagesOnly: true })), ["external", "hosted"]);
   assert.equal(new Set(results.authorityConcerts(database, selectedComposer).map((concert) => concert.id)).size, expectedComposer.length, "List each concert once, not once per piece");
   assert.equal(results.authorityConcerts(database, { composer: "COM:Does_not_exist" }).length, 0);
 
@@ -272,6 +292,18 @@ async function main() {
     composersById: new Map([["COM:A", { name: "Composer A" }]]) }).programs.length, 2);
   assert.equal(results.hits(pieceFixture.concerts[1], fixtureSelection, { ...pieceFixture,
     composersById: new Map([["COM:A", { name: "Composer A" }]]) }).programs.length, 0);
+
+  const rankedWorks = results.composerWorks(pieceFixture.concerts, { composer: "COM:A" }, pieceFixture);
+  assert.equal(rankedWorks.length, 2, "The work chart excludes titles by other composers");
+  assert.equal(rankedWorks.find((work) => work.key === fixtureSelection.piece).count, 1,
+    "Duplicate entries in a concert count once in the work chart");
+  assert.equal(results.composerWorks([], selectedComposer, database).length, 0);
+  const topWorks = results.composerWorks(expectedComposer, selectedComposer, database);
+  assert.equal(topWorks.length, 5);
+  for (const [index, work] of topWorks.entries()) {
+    assert.ok(!index || topWorks[index - 1].count >= work.count);
+    assert.equal(work.count, expectedComposer.filter((concert) => concert.programs.some((program) => DB.pieceGroupKey(program) === work.key)).length);
+  }
 
   console.log(`Unified concert results: ${database.concerts.length} records; composer/person/source/piece hits, authority aliases, grouping and free text passed`);
 }

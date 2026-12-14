@@ -277,6 +277,11 @@
     "viaf_url": "http://viaf.org/viaf/86532091"
   },
   {
+    "id": "COM:Annibale_Zoilo",
+    "name": "Annibale Zoilo",
+    "aliases": []
+  },
+  {
     "id": "COM:Anonymous",
     "name": "Anonymous",
     "aliases": [
@@ -406,6 +411,11 @@
     "viaf_url": "http://viaf.org/viaf/3285407"
   },
   {
+    "id": "COM:Antoine_de_Longueval",
+    "name": "Antoine de Longueval",
+    "aliases": []
+  },
+  {
     "id": "COM:Antonio_Cifra",
     "name": "Antonio Cifra",
     "aliases": [
@@ -445,6 +455,11 @@
     "gnd_url": "https://explore.gnd.network/gnd/118518224",
     "viaf_id": "17406964",
     "viaf_url": "http://viaf.org/viaf/17406964"
+  },
+  {
+    "id": "COM:Antonio_de_Ribera",
+    "name": "Antonio de Ribera",
+    "aliases": []
   },
   {
     "id": "COM:Antonio_Scandello",
@@ -788,6 +803,11 @@
     "viaf_url": "http://viaf.org/viaf/66732790"
   },
   {
+    "id": "COM:Benedictus_Appenzeller",
+    "name": "Benedictus Appenzeller",
+    "aliases": []
+  },
+  {
     "id": "COM:Benedictus_Ducis",
     "name": "Benedictus Ducis",
     "aliases": [
@@ -873,6 +893,11 @@
     "viaf_url": "http://viaf.org/viaf/29530486"
   },
   {
+    "id": "COM:Cadenet",
+    "name": "Cadenet",
+    "aliases": []
+  },
+  {
     "id": "COM:Carlo_Gesualdo",
     "name": "Carlo Gesualdo",
     "aliases": [
@@ -927,6 +952,16 @@
     "aliases": []
   },
   {
+    "id": "COM:Chastelain_de_Couci",
+    "name": "Chastelain de Couci",
+    "aliases": []
+  },
+  {
+    "id": "COM:Christoforus_de_Monte",
+    "name": "Christoforus de Monte",
+    "aliases": []
+  },
+  {
     "id": "COM:Christoph_Demantius",
     "name": "Christoph Demantius",
     "aliases": [
@@ -961,6 +996,11 @@
     "gnd_url": "https://explore.gnd.network/gnd/128638877",
     "viaf_id": "52744084",
     "viaf_url": "http://viaf.org/viaf/52744084"
+  },
+  {
+    "id": "COM:Christopher_Tye",
+    "name": "Christopher Tye",
+    "aliases": []
   },
   {
     "id": "COM:Cipriano_de_Rore",
@@ -1163,6 +1203,11 @@
     "viaf_url": "http://viaf.org/viaf/51875566"
   },
   {
+    "id": "COM:Colin_Muset",
+    "name": "Colin Muset",
+    "aliases": []
+  },
+  {
     "id": "COM:Conrad_Paumann",
     "name": "Conrad Paumann",
     "aliases": [
@@ -1209,6 +1254,11 @@
     "viaf_url": "http://viaf.org/viaf/30346835"
   },
   {
+    "id": "COM:Cosma",
+    "name": "Cosma",
+    "aliases": []
+  },
+  {
     "id": "COM:Cosmas_Adler",
     "name": "Cosmas Adler",
     "aliases": []
@@ -1234,6 +1284,11 @@
     "viaf_url": "http://viaf.org/viaf/2658765"
   },
   {
+    "id": "COM:Couillard",
+    "name": "Couillard",
+    "aliases": []
+  },
+  {
     "id": "COM:Cristobal_de_Morales",
     "name": "Cristóbal de Morales",
     "aliases": [
@@ -1253,6 +1308,11 @@
     "gnd_url": "https://explore.gnd.network/gnd/100833187",
     "viaf_id": "100166082",
     "viaf_url": "http://viaf.org/viaf/100166082"
+  },
+  {
+    "id": "COM:Dame_de_Fayel",
+    "name": "Dame de Fayel",
+    "aliases": []
   },
   {
     "id": "COM:Defronciaco",
@@ -1316,6 +1376,11 @@
     "gnd_url": "https://explore.gnd.network/gnd/136187110",
     "viaf_id": "76503682",
     "viaf_url": "http://viaf.org/viaf/76503682"
+  },
+  {
+    "id": "COM:Emilio_de_Cavalieri",
+    "name": "Emilio de Cavalieri",
+    "aliases": []
   },
   {
     "id": "COM:Ephrem_Syrus",
@@ -1506,6 +1571,11 @@
     "gnd_url": "https://explore.gnd.network/gnd/122848926",
     "viaf_id": "17407277",
     "viaf_url": "http://viaf.org/viaf/17407277"
+  },
+  {
+    "id": "COM:F_Andrieu",
+    "name": "F Andrieu",
+    "aliases": []
   },
   {
     "id": "COM:Fabritio_Caroso",
@@ -1853,6 +1923,21 @@
     "viaf_url": "http://viaf.org/viaf/69115491"
   },
   {
+    "id": "COM:Gallus_Dressler",
+    "name": "Gallus Dressler",
+    "aliases": []
+  },
+  {
+    "id": "COM:Garcimunos",
+    "name": "Garcimuñós",
+    "aliases": []
+  },
+  {
+    "id": "COM:Gaucelm_Faidit",
+    "name": "Gaucelm Faidit",
+    "aliases": []
+  },
+  {
     "id": "COM:Gautier_de_Coincy",
     "name": "Gautier de Coincy",
     "aliases": [],
@@ -1933,6 +2018,11 @@
     "gnd_url": "https://explore.gnd.network/gnd/139082182",
     "viaf_id": "64271903",
     "viaf_url": "http://viaf.org/viaf/64271903"
+  },
+  {
+    "id": "COM:George_Kirbye",
+    "name": "George Kirbye",
+    "aliases": []
   },
   {
     "id": "COM:Gherardello_da_Firenze",
@@ -2020,6 +2110,11 @@
     "gnd_url": "https://explore.gnd.network/gnd/172798396",
     "viaf_id": "44493863",
     "viaf_url": "http://viaf.org/viaf/44493863"
+  },
+  {
+    "id": "COM:Giammateo_Asola",
+    "name": "Giammateo Asola",
+    "aliases": []
   },
   {
     "id": "COM:Giles_Farnaby",
@@ -2168,6 +2263,11 @@
     "viaf_url": "http://viaf.org/viaf/100229944"
   },
   {
+    "id": "COM:Giovanni_Croce",
+    "name": "Giovanni Croce",
+    "aliases": []
+  },
+  {
     "id": "COM:Giovanni_da_Cascia",
     "name": "Giovanni da Cascia",
     "aliases": [
@@ -2257,6 +2357,11 @@
     "viaf_url": "http://viaf.org/viaf/88638687"
   },
   {
+    "id": "COM:Giovanni_Maria_Nanino",
+    "name": "Giovanni Maria Nanino",
+    "aliases": []
+  },
+  {
     "id": "COM:Giovanni_Pierluigi_da_Palestrina",
     "name": "Giovanni Pierluigi da Palestrina",
     "aliases": [
@@ -2340,6 +2445,11 @@
     "gnd_url": "https://explore.gnd.network/gnd/118818686",
     "viaf_id": "92280854",
     "viaf_url": "http://viaf.org/viaf/92280854"
+  },
+  {
+    "id": "COM:Giovanni_Spataro",
+    "name": "Giovanni Spataro",
+    "aliases": []
   },
   {
     "id": "COM:Giraut_de_Bornelh",
@@ -2464,6 +2574,11 @@
     "gnd_url": "https://explore.gnd.network/gnd/119173972",
     "viaf_id": "40182551",
     "viaf_url": "http://viaf.org/viaf/40182551"
+  },
+  {
+    "id": "COM:Guilielmus_Monachus",
+    "name": "Guilielmus Monachus",
+    "aliases": []
   },
   {
     "id": "COM:Guillaume_Costeley",
@@ -3398,6 +3513,11 @@
     "viaf_url": "http://viaf.org/viaf/90639154"
   },
   {
+    "id": "COM:Jakub_Reys",
+    "name": "Jakub Reys",
+    "aliases": []
+  },
+  {
     "id": "COM:Jan_Belle",
     "name": "Jan Belle",
     "aliases": [],
@@ -3512,6 +3632,11 @@
     "viaf_url": "http://viaf.org/viaf/51875550"
   },
   {
+    "id": "COM:Jauffre_Rudel",
+    "name": "Jauffre Rudel",
+    "aliases": []
+  },
+  {
     "id": "COM:Jean-Baptiste_Besard",
     "name": "Jean-Baptiste Besard",
     "aliases": [
@@ -3597,6 +3722,11 @@
     "gnd_url": "https://explore.gnd.network/gnd/134628713",
     "viaf_id": "69120905",
     "viaf_url": "http://viaf.org/viaf/69120905"
+  },
+  {
+    "id": "COM:Jean_Lheritier",
+    "name": "Jean Lhéritier",
+    "aliases": []
   },
   {
     "id": "COM:Jean_Mouton",
@@ -3691,6 +3821,11 @@
     "gnd_url": "https://explore.gnd.network/gnd/104245581",
     "viaf_id": "24727994",
     "viaf_url": "http://viaf.org/viaf/24727994"
+  },
+  {
+    "id": "COM:Joan_Brudieu",
+    "name": "Joan Brudieu",
+    "aliases": []
   },
   {
     "id": "COM:Joannes_Tollius",
@@ -4078,6 +4213,11 @@
     "viaf_url": "http://viaf.org/viaf/74242736"
   },
   {
+    "id": "COM:Johannes_Legrant",
+    "name": "Johannes Legrant",
+    "aliases": []
+  },
+  {
     "id": "COM:Johannes_Mangon",
     "name": "Johannes Mangon",
     "aliases": [],
@@ -4267,6 +4407,11 @@
     "viaf_url": "http://viaf.org/viaf/102479442"
   },
   {
+    "id": "COM:John_Angus",
+    "name": "John Angus",
+    "aliases": []
+  },
+  {
     "id": "COM:John_Bartlet",
     "name": "John Bartlet",
     "aliases": [
@@ -4355,6 +4500,11 @@
     "gnd_url": "https://explore.gnd.network/gnd/118836161",
     "viaf_id": "99982724",
     "viaf_url": "http://viaf.org/viaf/99982724"
+  },
+  {
+    "id": "COM:John_Damascene",
+    "name": "John Damascene",
+    "aliases": []
   },
   {
     "id": "COM:John_Danyel",
@@ -4480,6 +4630,11 @@
     "rism_url": "https://rism.online/people/30022445",
     "viaf_id": "9420181",
     "viaf_url": "http://viaf.org/viaf/9420181"
+  },
+  {
+    "id": "COM:John_Redford",
+    "name": "John Redford",
+    "aliases": []
   },
   {
     "id": "COM:John_Taverner",
@@ -4612,6 +4767,8 @@
     "rism_id": "people/20000367",
     "rism_url": "https://rism.online/people/20000367",
     "diamm_url": "https://www.diamm.ac.uk/people/204/",
+    "gnd_id": "118524895",
+    "gnd_url": "https://explore.gnd.network/gnd/118524895",
     "viaf_id": "100226284",
     "viaf_url": "http://viaf.org/viaf/100226284"
   },
@@ -4670,6 +4827,16 @@
     "gnd_url": "https://explore.gnd.network/gnd/118955683",
     "viaf_id": "160940015",
     "viaf_url": "http://viaf.org/viaf/160940015"
+  },
+  {
+    "id": "COM:Juan_Ponce",
+    "name": "Juan Ponce",
+    "aliases": []
+  },
+  {
+    "id": "COM:Juan_Vasquez",
+    "name": "Juan Vásquez",
+    "aliases": []
   },
   {
     "id": "COM:Konrad_Hagius",
@@ -4908,6 +5075,16 @@
     "viaf_url": "http://viaf.org/viaf/115736493"
   },
   {
+    "id": "COM:Louis_IX",
+    "name": "Louis IX",
+    "aliases": []
+  },
+  {
+    "id": "COM:Loys_Bourgeois",
+    "name": "Loys Bourgeois",
+    "aliases": []
+  },
+  {
     "id": "COM:Loyset_Compere",
     "name": "Loyset Compere",
     "aliases": [],
@@ -4959,6 +5136,11 @@
     "gnd_url": "https://explore.gnd.network/gnd/11955111X",
     "viaf_id": "66477263",
     "viaf_url": "http://viaf.org/viaf/66477263"
+  },
+  {
+    "id": "COM:Ludovicus_Episcopius",
+    "name": "Ludovicus Episcopus",
+    "aliases": []
   },
   {
     "id": "COM:Ludwig_Senfl",
@@ -5129,6 +5311,11 @@
     "gnd_url": "https://explore.gnd.network/gnd/118702262",
     "viaf_id": "17406986",
     "viaf_url": "http://viaf.org/viaf/17406986"
+  },
+  {
+    "id": "COM:Marcin_Leopolita",
+    "name": "Marcin Leopolita",
+    "aliases": []
   },
   {
     "id": "COM:Marco_Antonio_Cavazzoni",
@@ -5431,6 +5618,11 @@
     "viaf_url": "http://viaf.org/viaf/69117107"
   },
   {
+    "id": "COM:Matthias_Werrecore",
+    "name": "Matthias Werrecore",
+    "aliases": []
+  },
+  {
     "id": "COM:Meister_Rumelant",
     "name": "Meister Rumelant",
     "aliases": [],
@@ -5587,6 +5779,21 @@
     "gnd_url": "https://explore.gnd.network/gnd/138388539",
     "viaf_id": "22328346",
     "viaf_url": "http://viaf.org/viaf/22328346"
+  },
+  {
+    "id": "COM:Mikolaj_Gomolka",
+    "name": "Mikołaj Gomółka",
+    "aliases": []
+  },
+  {
+    "id": "COM:Mikolaj_z_Krakowa",
+    "name": "Mikołaj z Krakowa",
+    "aliases": []
+  },
+  {
+    "id": "COM:Mikolaj_Zielenski",
+    "name": "Mikołaj Zieleński",
+    "aliases": []
   },
   {
     "id": "COM:Moniot_dArras",
@@ -5919,6 +6126,11 @@
     "gnd_url": "https://explore.gnd.network/gnd/117320005",
     "viaf_id": "10620240",
     "viaf_url": "http://viaf.org/viaf/10620240"
+  },
+  {
+    "id": "COM:Ottavio_Durante",
+    "name": "Ottavio Durante",
+    "aliases": []
   },
   {
     "id": "COM:Paolo_da_Firenze",
@@ -6386,6 +6598,11 @@
     "viaf_url": "http://viaf.org/viaf/265244429"
   },
   {
+    "id": "COM:Pierre_de_Manchicourt",
+    "name": "Pierre de Manchicourt",
+    "aliases": []
+  },
+  {
     "id": "COM:Pierre_Passereau",
     "name": "Pierre Passereau",
     "aliases": [],
@@ -6443,6 +6660,11 @@
     "viaf_url": "http://viaf.org/viaf/39384871"
   },
   {
+    "id": "COM:Raffaello_Rontani",
+    "name": "Raffaelo Rontani",
+    "aliases": []
+  },
+  {
     "id": "COM:Rainieri",
     "name": "Rainieri",
     "aliases": [
@@ -6460,6 +6682,11 @@
     "aliases": [],
     "viaf_id": "1035154380900530290003",
     "viaf_url": "http://viaf.org/viaf/1035154380900530290003"
+  },
+  {
+    "id": "COM:Richard_Allison",
+    "name": "Richard Allison",
+    "aliases": []
   },
   {
     "id": "COM:Richard_Davy",
@@ -6658,6 +6885,16 @@
     "viaf_url": "http://viaf.org/viaf/3686042"
   },
   {
+    "id": "COM:Robert_Parsons",
+    "name": "Robert Parsons",
+    "aliases": []
+  },
+  {
+    "id": "COM:Robert_White",
+    "name": "Robert White",
+    "aliases": []
+  },
+  {
     "id": "COM:Roy_Henry",
     "name": "Roy Henry",
     "aliases": [],
@@ -6743,6 +6980,11 @@
     "viaf_url": "http://viaf.org/viaf/71587340"
   },
   {
+    "id": "COM:Sebastian_Aguilera_de_Heredia",
+    "name": "Sebastián Aguilera de Heredia",
+    "aliases": []
+  },
+  {
     "id": "COM:Sebastian_Forster",
     "name": "Sebastian Forster",
     "aliases": [
@@ -6776,6 +7018,11 @@
     "viaf_url": "http://viaf.org/viaf/37788814"
   },
   {
+    "id": "COM:Sebastian_z_Felsztyna",
+    "name": "Sebastian z Felsztyna",
+    "aliases": []
+  },
+  {
     "id": "COM:Sedulius",
     "name": "Sedulius",
     "aliases": [
@@ -6794,6 +7041,11 @@
     "gnd_url": "https://explore.gnd.network/gnd/118795988",
     "viaf_id": "18636329",
     "viaf_url": "http://viaf.org/viaf/18636329"
+  },
+  {
+    "id": "COM:Sigismondo_dIndia",
+    "name": "Sigismondo d'India",
+    "aliases": []
   },
   {
     "id": "COM:Simon_Gintzler",
@@ -6972,6 +7224,11 @@
     "viaf_url": "http://viaf.org/viaf/250855804"
   },
   {
+    "id": "COM:Thomas_Ford",
+    "name": "Thomas Ford",
+    "aliases": []
+  },
+  {
     "id": "COM:Thomas_Greaves",
     "name": "Thomas Greaves",
     "aliases": [],
@@ -7023,6 +7280,11 @@
     "gnd_url": "https://explore.gnd.network/gnd/119063891",
     "viaf_id": "77117535",
     "viaf_url": "http://viaf.org/viaf/77117535"
+  },
+  {
+    "id": "COM:Thomas_Phelyppis",
+    "name": "Thomas Phelyppis",
+    "aliases": []
   },
   {
     "id": "COM:Thomas_Ravenscroft",
@@ -7086,6 +7348,11 @@
     "gnd_url": "https://explore.gnd.network/gnd/118799010",
     "viaf_id": "27253302",
     "viaf_url": "http://viaf.org/viaf/27253302"
+  },
+  {
+    "id": "COM:Thomas_Tallis",
+    "name": "Thomas Tallis",
+    "aliases": []
   },
   {
     "id": "COM:Thomas_Tomkins",
@@ -7191,6 +7458,11 @@
     "viaf_url": "http://viaf.org/viaf/196514"
   },
   {
+    "id": "COM:Tomas_de_Santa_Maria",
+    "name": "Tomás de Santa María",
+    "aliases": []
+  },
+  {
     "id": "COM:Tomas_Luis_de_Victoria",
     "name": "Tomás Luis de Victoria",
     "aliases": [
@@ -7214,6 +7486,11 @@
     "gnd_url": "https://explore.gnd.network/gnd/118975579",
     "viaf_id": "32192606",
     "viaf_url": "http://viaf.org/viaf/32192606"
+  },
+  {
+    "id": "COM:Tomasz_Szadek",
+    "name": "Tomasz Szadek",
+    "aliases": []
   },
   {
     "id": "COM:Tylman_Susato",
@@ -7248,6 +7525,11 @@
     "gnd_url": "https://explore.gnd.network/gnd/103872841",
     "viaf_id": "61975499",
     "viaf_url": "http://viaf.org/viaf/61975499"
+  },
+  {
+    "id": "COM:Valentin_Bakfark",
+    "name": "Valentin Bakfark",
+    "aliases": []
   },
   {
     "id": "COM:Valentin_Haussmann",
@@ -7321,6 +7603,11 @@
     "gnd_url": "https://explore.gnd.network/gnd/119066955",
     "viaf_id": "267331762",
     "viaf_url": "http://viaf.org/viaf/267331762"
+  },
+  {
+    "id": "COM:Waclaw_z_Szamotul",
+    "name": "Wacław z Szamotuł",
+    "aliases": []
   },
   {
     "id": "COM:Walter_Frye",
@@ -7400,6 +7687,11 @@
     "viaf_url": "http://viaf.org/viaf/112781480"
   },
   {
+    "id": "COM:William_Cobbold",
+    "name": "William Cobbold",
+    "aliases": []
+  },
+  {
     "id": "COM:William_Cornysh_Junior",
     "name": "William Cornysh (Junior)",
     "aliases": [
@@ -7452,6 +7744,11 @@
     "gnd_url": "https://explore.gnd.network/gnd/142946125",
     "viaf_id": "19945852",
     "viaf_url": "http://viaf.org/viaf/19945852"
+  },
+  {
+    "id": "COM:Wojciech_Dlugoraj",
+    "name": "Wojciech Długoraj",
+    "aliases": []
   },
   {
     "id": "COM:Wolff_Heintz",

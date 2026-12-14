@@ -40,7 +40,8 @@
       group: params.get("group") === "decade" ? "decade" : "year",
       place: params.get("place") || "",
       country: params.get("country") || "",
-      ranking: Object.hasOwn(Analysis.types, params.get("ranking")) ? params.get("ranking") : "composers",
+      ranking: params.get("ranking") !== "performers" && Object.hasOwn(Analysis.types, params.get("ranking")) ? params.get("ranking") : "composers",
+      secondary: params.get("secondary") === "places" && params.get("ranking") !== "performers" ? "places" : "performers",
       ...Analysis.range(database, params.get("start"), params.get("end")),
     };
   }
@@ -52,6 +53,7 @@
       place: placeSelect?.value || "",
       country: countrySelect?.value || "",
       ranking: document.querySelector("[data-analysis-ranking][aria-pressed=true]")?.dataset.analysisRanking || "composers",
+      secondary: document.querySelector("[data-analysis-secondary][aria-pressed=true]")?.dataset.analysisSecondary || "performers",
       ...Analysis.range(database, startInput.value, endInput.value),
     };
   }
@@ -63,6 +65,7 @@
     if (state.place) params.set("place", state.place);
     if (state.country) params.set("country", state.country);
     if (state.ranking !== "composers") params.set("ranking", state.ranking);
+    if (state.secondary === "places") params.set("secondary", "places");
     const { min, max } = Analysis.bounds(database);
     if (state.start !== min) params.set("start", state.start);
     if (state.end !== max) params.set("end", state.end);
@@ -99,15 +102,15 @@
       return;
     }
 
-    const width = Math.max(240, yearChart.clientWidth || 820);
-    const height = 230;
-    const margin = { top: 16, right: 12, bottom: 40, left: 44 };
+    const width = Math.max(204, yearChart.clientWidth || 697);
+    const height = 195.5;
+    const margin = { top: 13.6, right: 10.2, bottom: 34, left: 37.4 };
     const plotWidth = width - margin.left - margin.right;
     const plotHeight = height - margin.top - margin.bottom;
     const maximum = Math.max(1, ...points.map(([, value]) => value));
     const slot = plotWidth / points.length;
-    const barWidth = Math.max(2, Math.min(22, slot * 0.7));
-    const labelEvery = Math.max(1, Math.ceil(points.length / Math.max(2, Math.min(10, Math.floor(plotWidth / 65)))));
+    const barWidth = Math.max(1.7, Math.min(18.7, slot * 0.7));
+    const labelEvery = Math.max(1, Math.ceil(points.length / Math.max(2, Math.min(10, Math.floor(plotWidth / 55.25)))));
     const lastPoint = points.length - 1;
     const bars = points.map(([key, value], index) => {
       const barHeight = (value / maximum) * plotHeight;
@@ -118,15 +121,15 @@
       const lastYear = early ? Analysis.EARLY_YEAR : state.group === "decade" ? (key === 1916 ? 1919 : key + 9) : key;
       const outside = key > state.end || lastYear < state.start;
       const labelX = (x + barWidth / 2).toFixed(2);
-      const showTick = index === 0 || index === lastPoint || index % labelEvery === 0 && (lastPoint - index) * slot >= 65;
+      const showTick = index === 0 || index === lastPoint || index % labelEvery === 0 && (lastPoint - index) * slot >= 55.25;
       const tick = DB.escapeHtml(label);
       const marks = `<rect class="chart-bar-mark${outside ? " is-outside-range" : ""}" x="${x.toFixed(2)}" y="${y.toFixed(2)}" width="${barWidth.toFixed(2)}" height="${barHeight.toFixed(2)}"><title>${DB.escapeHtml(label)}: ${value}</title></rect>`;
-      return `<g>${marks}${showTick ? `<text class="chart-axis-label" x="${labelX}" y="${height - 18}" text-anchor="middle">${tick}</text>` : ""}</g>`;
+      return `<g>${marks}${showTick ? `<text class="chart-axis-label" x="${labelX}" y="${height - 15.3}" text-anchor="middle">${tick}</text>` : ""}</g>`;
     }).join("");
     const guideValues = [0, Math.ceil(maximum / 2), maximum];
     const guides = guideValues.map((value) => {
       const y = margin.top + plotHeight - (value / maximum) * plotHeight;
-      return `<g><line class="chart-grid-line" x1="${margin.left}" x2="${width - margin.right}" y1="${y}" y2="${y}"></line><text class="chart-axis-label" x="${margin.left - 8}" y="${y + 4}" text-anchor="end">${value}</text></g>`;
+      return `<g><line class="chart-grid-line" x1="${margin.left}" x2="${width - margin.right}" y1="${y}" y2="${y}"></line><text class="chart-axis-label" x="${margin.left - 6.8}" y="${y + 3.4}" text-anchor="end">${value}</text></g>`;
     }).join("");
     const metricLabel = state.metric === "performances" ? "performed items" : "concert programs";
     yearChart.setAttribute("aria-label", `${metricLabel} over time, starting with one combined ≤1915 bin. Selected chronology: ${chronologyLabel(state)}. Years outside the selection are dimmed. Highest count: ${maximum}.`);
@@ -175,34 +178,41 @@
     } else if (state.ranking === "sources") {
       const url = row.id ? DB.sourceConcertsUrl(row.source || { id: row.id, sigla: row.name })
         : DB.url("/concerts/", { source_text: row.sourceText });
+      const printTitle = row.source?.sigla?.match(/^(.+?)\s+\([^()]*\d{4}[^()]*\)$/)?.[1];
+      if (printTitle) label = `<i>${escape(printTitle)}</i>${escape(row.name.slice(printTitle.length))}`;
       label = link(url, label);
     } else if (state.ranking === "editions") {
       if (row.edition) label = `<span title="${escape(window.ConcertBibliography.note(row.edition))}">${label}</span>`;
     } else if (state.ranking === "performers") {
-      const person = database.people.get(row.id || DB.normalize(row.name));
-      label = DB.personLink({ ...person, ...row.person, id: row.id, name: row.name }, [...row.roles].join("; "));
+      const person = { ...database.people.get(row.id || DB.normalize(row.name)), ...row.person, id: row.id, name: row.name };
+      label = DB.personLink(person, [...row.roles].join("; "));
       label = label.replace(/href="[^"]*"/, `href="${escape(resultUrl(DB.personConcertsUrl(row), state))}"`);
+      const dating = DB.lifeDating(person.birth_year, person.death_year);
+      if (dating) {
+        label += ` <span class="composer-dates">(${dating.prefix ? `${escape(dating.prefix)} ` : ""}${escape(dating.years)})</span>`;
+      }
       detail = [...row.roles].join(" · ");
     }
     return `${label}${detail ? `<small class="rank-detail">${escape(detail)}</small>` : ""}`;
   }
 
-  function renderRanking(concerts, state) {
-    if (!rankingChart) return;
+  function renderRanking(concerts, state, panel = "ranking") {
+    const chart = panel === "ranking" ? rankingChart : document.getElementById("analysis-performers-chart");
+    if (!chart) return;
     const type = Analysis.types[state.ranking];
     const allRanked = Analysis.ranking(database, concerts, state.ranking);
     const expanded = expandedRankings.has(state.ranking);
     const ranked = expanded ? allRanked : allRanked.slice(0, INITIAL_RANKING_LIMIT);
     const maximum = ranked[0]?.count || 1;
-    DB.setText("#analysis-ranking-title", type.title);
-    DB.setText("#analysis-ranking-unit", type.unit === "concerts" ? "Concerts" : "Performed items");
-    DB.setText("#analysis-ranking-note", type.note);
-    rankingChart.setAttribute("role", ranked.length ? "list" : "status");
-    rankingChart.setAttribute("aria-label", `${ranked.length} of ${allRanked.length} ${type.label} ranked by ${type.unit}.`);
-    rankingChart.innerHTML = ranked.length ? ranked.map((row, index) => `<div class="ranked-bar" role="listitem"><span class="rank-number">${index + 1}</span><span class="rank-label">${rankLabel(row, state)}</span><span class="rank-track" aria-hidden="true"><span style="width:${(row.count / maximum * 100).toFixed(2)}%"></span></span><strong title="${row.count} ${type.unit}">${row.count.toLocaleString()}</strong></div>`).join("") : `<p class="chart-empty">No ${type.label} recorded for this selection.</p>`;
+    DB.setText(`#analysis-${panel}-title`, type.title);
+    DB.setText(`#analysis-${panel}-unit`, type.unit === "concerts" ? "Concerts" : "Performed items");
+    DB.setText(`#analysis-${panel}-note`, type.note);
+    chart.setAttribute("role", ranked.length ? "list" : "status");
+    chart.setAttribute("aria-label", `${ranked.length} of ${allRanked.length} ${type.label} ranked by ${type.unit}.`);
+    chart.innerHTML = ranked.length ? ranked.map((row, index) => `<div class="ranked-bar" role="listitem"><span class="rank-number">${index + 1}</span><span class="rank-label">${rankLabel(row, state)}</span><span class="rank-track" aria-hidden="true"><span style="width:${(row.count / maximum * 100).toFixed(2)}%"></span></span><strong title="${row.count} ${type.unit}">${row.count.toLocaleString()}</strong></div>`).join("") : `<p class="chart-empty">No ${type.label} recorded for this selection.</p>`;
     updateExpansionControl(
-      rankingMore,
-      rankingVisibleCount,
+      panel === "ranking" ? rankingMore : document.getElementById("analysis-performers-more"),
+      panel === "ranking" ? rankingVisibleCount : document.getElementById("analysis-performers-visible-count"),
       ranked.length,
       allRanked.length,
       type.label,
@@ -227,11 +237,11 @@
     return [...totals.values()].sort((a, b) => b.programs - a.programs || b.performances - a.performances || a.place.localeCompare(b.place));
   }
 
-  function renderPlaceTable(concerts) {
+  function renderPlaceTable(concerts, state) {
     if (!placeTable) return;
     const allTotals = placeTotals(concerts);
     const totals = showAllPlaces ? allTotals : allTotals.slice(0, INITIAL_PLACE_LIMIT);
-    placeTable.innerHTML = totals.length ? totals.map((row) => `<tr><th scope="row">${DB.escapeHtml(row.place)}</th><td>${row.programs.toLocaleString()}</td><td>${row.performances.toLocaleString()}</td></tr>`).join("") : '<tr><td colspan="3" class="table-empty">No places match this selection.</td></tr>';
+    placeTable.innerHTML = totals.length ? totals.map((row) => `<tr><th scope="row"><a href="${DB.escapeHtml(resultUrl(DB.url("/concerts/", { place: row.place }), state))}">${DB.escapeHtml(row.place)}</a></th><td>${row.programs.toLocaleString()}</td><td>${row.performances.toLocaleString()}</td></tr>`).join("") : '<tr><td colspan="3" class="table-empty">No places match this selection.</td></tr>';
     updateExpansionControl(
       placeMore,
       placeVisibleCount,
@@ -263,7 +273,14 @@
     // Keep the overview stationary while the slider filters all downstream totals.
     renderYearChart(Analysis.selectedConcerts(database, state, true), state);
     renderRanking(concerts, state);
-    renderPlaceTable(concerts);
+    renderPlaceTable(concerts, state);
+    renderRanking(concerts, { ...state, ranking: "performers" }, "performers");
+    const performersSelected = state.secondary === "performers";
+    const placesPanel = document.getElementById("analysis-places-panel");
+    const performersPanel = document.getElementById("analysis-performers-panel");
+    if (placesPanel) placesPanel.hidden = performersSelected;
+    if (performersPanel) performersPanel.hidden = !performersSelected;
+    document.getElementById("analysis-secondary-card")?.setAttribute("aria-labelledby", performersSelected ? "analysis-performers-title" : "analysis-place-title");
     page.setAttribute("aria-busy", "false");
   }
 
@@ -295,6 +312,15 @@
       button.setAttribute("aria-pressed", String(button.dataset.analysisRanking === state.ranking));
       button.addEventListener("click", () => {
         document.querySelectorAll("[data-analysis-ranking]").forEach((candidate) => {
+          candidate.setAttribute("aria-pressed", String(candidate === button));
+        });
+        render();
+      });
+    });
+    document.querySelectorAll("[data-analysis-secondary]").forEach((button) => {
+      button.setAttribute("aria-pressed", String(button.dataset.analysisSecondary === state.secondary));
+      button.addEventListener("click", () => {
+        document.querySelectorAll("[data-analysis-secondary]").forEach((candidate) => {
           candidate.setAttribute("aria-pressed", String(candidate === button));
         });
         render();
@@ -340,6 +366,11 @@
       const type = currentState().ranking;
       if (expandedRankings.has(type)) expandedRankings.delete(type);
       else expandedRankings.add(type);
+      render();
+    });
+    document.getElementById("analysis-performers-more")?.addEventListener("click", () => {
+      if (expandedRankings.has("performers")) expandedRankings.delete("performers");
+      else expandedRankings.add("performers");
       render();
     });
     placeMore?.addEventListener("click", () => {

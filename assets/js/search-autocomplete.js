@@ -76,7 +76,8 @@
 
   function buildPersonSuggestions(people) {
     return [...people.values()]
-      .filter((person) => person.id?.startsWith("PER:") && person.narrative_description && person.concertIds?.size)
+      .filter((person) => person.id?.startsWith("PER:") && person.concertIds?.size
+        && (String(person.narrative_description || "").trim() || person.concertIds.size > 1))
       .map((person) => ({
         kind: "person",
         id: person.id,
@@ -121,22 +122,8 @@
 
   function buildSourceSuggestions(programs, sourcesById) {
     const grouped = new Map();
-    const unlinked = new Map();
     programs.forEach((program) => {
       const identifiers = program.source_ids || [];
-      if (!identifiers.length) {
-        const rawSource = String(program.source_id || "").trim();
-        const key = DB.normalize(rawSource);
-        if (key && !unlinked.has(key)) {
-          unlinked.set(key, {
-            kind: "source-text",
-            name: rawSource,
-            aliases: new Set([rawSource]),
-            concertIds: new Set(),
-          });
-        }
-        if (key) unlinked.get(key).concertIds.add(program.concert_id);
-      }
       identifiers.forEach((identifier) => {
         const source = sourcesById.get(identifier);
         if (!source) return;
@@ -156,7 +143,7 @@
       });
     });
 
-    return [...grouped.values(), ...unlinked.values()].map((source) => ({
+    return [...grouped.values()].map((source) => ({
       ...source,
       normalizedName: DB.normalize(source.name),
       normalizedAliases: [...source.aliases].map((alias) => DB.normalize(alias)),
@@ -171,7 +158,6 @@
     const params = new URLSearchParams({ q: suggestion.name });
     if (suggestion.kind === "city") params.set("city", suggestion.name);
     if (suggestion.kind === "country") params.set("country", suggestion.name);
-    if (suggestion.kind === "source-text") params.set("source_text", suggestion.name);
     return `${DB.path("/concerts/")}?${params}`;
   }
 
@@ -271,7 +257,15 @@
 
         const name = document.createElement("strong");
         const nameText = document.createElement("span");
-        nameText.textContent = suggestion.name;
+        const printTitle = suggestion.kind === "source"
+          ? suggestion.authority?.sigla?.match(/^(.+?)\s+\([^()]*\d{4}[^()]*\)$/)?.[1] : null;
+        if (printTitle) {
+          const title = document.createElement("i");
+          title.textContent = printTitle;
+          nameText.append(title, document.createTextNode(suggestion.name.slice(printTitle.length)));
+        } else {
+          nameText.textContent = suggestion.name;
+        }
         name.append(nameText);
         const qualifier = document.createElement("span");
         qualifier.className = "search-suggestion-qualifier";

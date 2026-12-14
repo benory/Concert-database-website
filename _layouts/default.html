@@ -21,6 +21,7 @@
       {{ content }}
     </main>
     {% include footer.html %}
+    {% include contribution-dialog.html %}
     <div id="person-preview" class="person-preview" role="dialog" aria-labelledby="person-preview-title" hidden></div>
     {% if page.uses_map %}
       <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
@@ -28,6 +29,7 @@
     {% endif %}
     <script src="{{ '/assets/js/core.js' | relative_url }}" defer></script>
     <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
+    <script src="{{ '/assets/js/contributions.js' | relative_url }}" defer></script>
     {% case page.section %}
       {% when 'home' %}
         <script src="{{ '/assets/js/maps.js' | relative_url }}" defer></script>

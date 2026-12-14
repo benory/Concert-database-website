@@ -66,10 +66,10 @@
 
   function concertMarker(point) {
     return window.L.circleMarker(point, {
-      radius: 5,
+      radius: 4.25,
       fillColor: "#076bbd",
       color: "#064f8d",
-      weight: 1,
+      weight: 0.85,
       opacity: 1,
       fillOpacity: 0.82,
     });
@@ -79,7 +79,7 @@
     return window.L.divIcon({
       html: `<span class="concert-cluster-core">${cluster.getChildCount()}</span>`,
       className: "concert-cluster",
-      iconSize: window.L.point(40, 40),
+      iconSize: window.L.point(34, 34),
     });
   }
 
@@ -90,7 +90,7 @@
       showCoverageOnHover: false,
       spiderfyOnMaxZoom: false,
       zoomToBoundsOnClick: false,
-      maxClusterRadius: 40,
+      maxClusterRadius: 34,
       iconCreateFunction: concertClusterIcon,
     });
     let armedChildren = null;
@@ -151,7 +151,7 @@
   function bindConcertPopup(marker, concert) {
     marker.bindPopup(() => popupFor(concert), {
       className: "concert-popup-shell",
-      maxWidth: 340,
+      maxWidth: 289,
     });
   }
 
@@ -247,7 +247,7 @@
       return configuration.viewBoundsByRegion?.[configuration.region] || definition.viewBounds;
     }
 
-    map.fitBounds(viewBounds(), { padding: [8, 8] });
+    map.fitBounds(viewBounds(), { padding: [6.8, 6.8] });
 
     const visualNode = node.closest(".regional-map-card") || node;
     let baseZoom = map.getZoom();
@@ -289,11 +289,11 @@
 
     function fit(coordinates, useContext) {
       if (useContext || coordinates.length === 0) {
-        map.fitBounds(viewBounds(), { padding: [8, 8], animate: false });
+        map.fitBounds(viewBounds(), { padding: [6.8, 6.8], animate: false });
       } else if (coordinates.length === 1) {
         map.setView(coordinates[0], 7, { animate: false });
       } else {
-        map.fitBounds(coordinates, { padding: [22, 22], maxZoom: 7, animate: false });
+        map.fitBounds(coordinates, { padding: [18.7, 18.7], maxZoom: 7, animate: false });
       }
     }
 
@@ -338,7 +338,7 @@
       signature = "";
       markerLayer.clearLayers();
       markers.clear();
-      map.fitBounds(viewBounds(), { padding: [8, 8], animate: false });
+      map.fitBounds(viewBounds(), { padding: [6.8, 6.8], animate: false });
       baseZoom = map.getZoom();
       updateClarity();
       return true;
@@ -355,7 +355,7 @@
         map.setView([concert.latitude, concert.longitude], Math.max(map.getZoom(), 14), { animate: false });
         map.openPopup(popupFor(concert), [concert.latitude, concert.longitude], {
           className: "concert-popup-shell",
-          maxWidth: 340,
+          maxWidth: 289,
         });
         return true;
       },
@@ -542,12 +542,12 @@
 
     function fit(coordinates) {
       if (coordinates.length === 0) {
-        map.fitBounds(defaultBounds, { padding: [12, 12], animate: false });
+        map.fitBounds(defaultBounds, { padding: [10.2, 10.2], animate: false });
       } else if (coordinates.length === 1) {
         map.setView(coordinates[0], configuration.singleZoom || 7, { animate: false });
       } else {
         map.fitBounds(coordinates, {
-          padding: configuration.padding || [28, 28],
+          padding: configuration.padding || [23.8, 23.8],
           maxZoom: configuration.maxZoom || 7,
           animate: false,
         });

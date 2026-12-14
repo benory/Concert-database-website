@@ -35,7 +35,6 @@ const compactLabels = new Set([
   ".analysis-ranking-switcher button",
   ".rank-detail",
   ".documentation-nav strong",
-  ".poster-image-box figcaption",
   ".map-status",
   ".date-control-head",
   ".timeline-control .date-control-head",
@@ -47,31 +46,34 @@ const compactLabels = new Set([
   ".analysis-reset-button",
   ".person-preview-toggle"
 ]);
+const scale = 0.85;
+const rootSize = 16 * scale;
 let readableStyles = 0;
 let compactStyles = 0;
 let exactSearchSize = false;
 for (const rule of css.matchAll(/([^{}]+)\{([^{}]*)\}/g)) {
   const selector = rule[1].trim().replace(/\s+/g, " ");
   for (const size of rule[2].matchAll(/font-size:\s*([\d.]+)(rem|px)?\s*;/g)) {
-    const pixels = Number(size[1]) * (size[2] === "rem" ? 16 : 1);
+    const pixels = Number(size[1]) * (size[2] === "rem" ? rootSize : 1);
     if (pixels === 0) {
       assert.match(selector, /leaflet-control-zoom.*scan-zoom-button/, "Only CSS-drawn zoom icons may suppress their underlying text");
       continue;
     }
-    assert.ok(pixels >= 12, `${selector} is below the 12px minimum: ${pixels}px`);
-    if (pixels < 14) {
-      assert.ok(compactLabels.has(selector), `${selector} is ordinary text and must be at least 14px`);
+    assert.ok(pixels + 0.001 >= 12 * scale, `${selector} is below the scaled 10.2px minimum: ${pixels}px`);
+    if (pixels + 0.001 < 14 * scale) {
+      assert.ok(compactLabels.has(selector), `${selector} is ordinary text and must be at least 11.9px`);
       compactStyles++;
     } else readableStyles++;
     if (selector === ".hero-search-field input") {
-      assert.equal(pixels, 16, "Search-field text must be exactly 16px");
+      assert.equal(pixels, 13.6, "Search-field text must be exactly 13.6px");
       exactSearchSize = true;
     }
   }
 }
 assert.ok(exactSearchSize);
-assert.ok(/body\s*\{[^}]*font-size:\s*15px;/.test(css), "Default body text must be 15px");
-assert.match(css, /h2\s*\{[^}]*font-size:\s*22px;/, "Default section headings must be 22px");
-assert.ok(readableStyles > compactStyles, "Most text styles must be at least 14px");
-assert.match(css, /small,\s*sup,\s*sub\s*\{\s*font-size:\s*max\(12px,\s*0\.833333em\)/, "Nested small text must not shrink below 12px");
-console.log(`Typography passed: ${readableStyles} text styles at least 14px, ${compactStyles} secondary styles at least 12px, default body 15px, section headings 22px, search field exactly 16px`);
+assert.match(css, /html\s*\{[^}]*font-size:\s*13\.6px;/, "Root font size must be scaled to 13.6px");
+assert.ok(/body\s*\{[^}]*font-size:\s*12\.75px;/.test(css), "Default body text must be 12.75px");
+assert.match(css, /h2\s*\{[^}]*font-size:\s*18\.7px;/, "Default section headings must be 18.7px");
+assert.ok(readableStyles > compactStyles, "Most text styles must be at least 11.9px");
+assert.match(css, /small,\s*sup,\s*sub\s*\{\s*font-size:\s*max\(10\.2px,\s*0\.833333em\)/, "Nested small text must not shrink below 10.2px");
+console.log(`Typography passed: ${readableStyles} text styles at least 11.9px, ${compactStyles} secondary styles at least 10.2px, default body 12.75px, section headings 18.7px, search field exactly 13.6px`);

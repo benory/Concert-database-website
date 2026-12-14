@@ -7,11 +7,13 @@ description: Documentation for the Early Music Concerts dataset, its sources, fi
 
 <div class="documentation-layout">
   <nav class="documentation-nav" aria-label="Documentation sections">
-    <strong>Documentation</strong>
-    <a href="#program-processing">Selecting programs</a>
-    <a href="#standardization">Names, places and sources</a>
-    <a href="#biographical-information">People and composers</a>
-    <a href="#technical-documentation">Technical documentation</a>
+    <strong>Contents</strong>
+    <div class="documentation-nav-links">
+      <a href="#program-processing">Selecting programs</a>
+      <a href="#standardization">Names, places and sources</a>
+      <a href="#biographical-information">People and composers</a>
+      <a href="#technical-documentation">Technical documentation</a>
+    </div>
   </nav>
 
   <article class="prose-page documentation-page">
@@ -20,42 +22,43 @@ description: Documentation for the Early Music Concerts dataset, its sources, fi
     </header>
 
     <section id="program-processing">
-      <h2>Selecting concert programs</h2>
+      <h2>Criteria for inclusion</h2>
       <ul class="documentation-points">
-        <li id="programs-included"><strong>Programs included.</strong> The project includes programs with at least three early music works, or one larger-scale work, such as Monteverdi’s <cite>Orfeo</cite> or an entire mass.</li>
-        <li id="chronology"><strong>Chronology.</strong> The chronological cut-off is 1600, with some flexibility to include the English Renaissance, which runs somewhat later. Inclusion depends primarily on composers’ central years of activity. Composers must have started their active careers by 1610.</li>
-        <li id="repeat-performances"><strong>Repeat concerts.</strong> Repeat concerts in the same place are not tracked. Repeats are considered only when they take place in a different location, and even then are generally omitted because they would skew the data.</li>
+        <li id="programs-included"><strong>Number of medieval and Renaissance works.</strong> In the late nineteenth and early twentieth centuries, it was not uncommon for programs to include one piece by Giovanni Pierluigi da Palestrina or Orlando di Lasso, but otherwise maintain a focus on later repertoire. Cataloguing all of these performances would be an immense task. For that reason, this project includes only programs with at least three early music works, or one larger-scale work, such as Monteverdi’s <cite>Orfeo</cite> or an entire mass.</li>
+        <li id="chronology"><strong>Repertoire chronology.</strong> Historians have never agreed on the chronological bounds for either the medieval period or the Renaissance, but it is generally acknowledged that a change in musical style took place in the decades before and after 1600. This project takes 1600 as a soft chronological cut-off, with flexibility to include the English Renaissance, which runs somewhat later than it does in Continental Europe. Inclusion depends primarily on when a composer was active, rather than on their birth and death dates. To allow for this flexibility around 1600, composers must have started their active careers by 1610, which usually means that they had finished their education by that date.</li>
+        <li id="repeat-performances"><strong>Repeat concerts.</strong> Repeated performances of the same program in the same place are generally not tracked as separate concerts. A repeat performance is considered for a separate record only when it takes place in a different location.</li>
       </ul>
-      <p id="work-identification"><strong>Identifying individual works.</strong> The project does not track individual compositions across programs. This would be a considerable amount of work and could introduce bias. A program listing Josquin’s <cite>Ave Maria</cite>, for example, could indicate a work for four or six voices. The four-voice work is generally assumed, but it is hard to say for sure.</p>
+      <p id="work-identification"><strong>Identifying individual works.</strong> The project does not systematically identify individual compositions across programs. Identifying the exact composition can be difficult, especially when a composer wrote several works with the same title. A program listing Josquin’s <cite>Ave Maria</cite>, for example, could indicate his <i>Ave Maria... virgo serena</i> or his <i>Ave Maria... benedicta tu</i>. Although the former is no doubt more probable, assigning the title to that composition would introduce bias into the database. The website therefore groups matching titles and composer attributions for searching and analysis without treating them as confirmed identifications of the same work.</p>
     </section>
 
     <section id="standardization">
       <h2>Names, places and sources</h2>
       <ul class="documentation-points">
-        <li id="locations"><strong>Locations.</strong> As much as possible, locations use their modern names as they appear in Google Maps.</li>
-        <li><strong>Instruments and composers.</strong> Instrument names are standardized in English, along with composer names, which can vary widely.</li>
-        <li><strong>Musical sources.</strong> Source names and shelfmarks are also standardized. Programs often refer to sources by archival shelfmarks that are no longer in use. Sources are identified as far as possible, with a folio or other location within a manuscript specified only when the program provides it.</li>
+        <li id="locations"><strong>Locations.</strong> The project uses the modern name for locations and institutions, often but not always taken as they appear in Google Maps.</li>
+        <li><strong>Instruments and composers.</strong> Instrument names are standardized in English. Composer names are standardized to bring together the different forms printed in programs.</li>
+        <li><strong>Musical sources.</strong> Source names and shelfmarks are also standardized. Programs often refer to sources by shelfmarks that are no longer in use, which can make them difficult to identify. Sources listed in programs are identified wherever possible. Folio references and item numbers are included only when supplied by the program.</li>
       </ul>
     </section>
 
     <section id="biographical-information">
       <h2>People and composers</h2>
-      <p>Information about people, including their narrative descriptions, is drawn from <cite>Grove Music Online</cite>, <cite>MGG</cite>, and other online encyclopedias. Composer information, including places of activity, is drawn from <cite>Grove Music Online</cite>.</p>
+      <p>Information about people, including their narrative descriptions, is drawn from <cite>Grove Music Online</cite>, <cite>Die Musik in Geschichte und Gegenwart Online</cite>, and other authoritative scholarly sources. Information about composers, including places of activity, is generally drawn from <cite>Grove Music Online</cite>.</p>
       <p id="composer-dates"><strong>Composer dates</strong> appear as follows:</p>
       <ul class="documentation-points">
-        <li><strong>Birth and death years</strong> appear where known, using “b.” or “d.” if only one is known.</li>
-        <li><strong>Central years of activity</strong> appear with <i>fl.</i> if neither birth nor death year is known. Educational years are excluded unless the composer is known to have been active during that time as a musician or composer. These years are estimates.</li>
+        <li><strong>Birth and death years</strong> are used when either or both is known. The project uses “b.” or “d.” if only one of these dates is known.</li>
+        <li><strong>Central years of activity</strong> appear with <i>fl.</i> if neither birth nor death year is known. Educational years are excluded unless the composer is known to have been active during that time as a musician or composer; a composer’s years following retirement may be excluded, too. These years are estimates.</li>
+        <li><strong>Approximate years</strong> retain <i>ca.</i> where a birth year, death year, or year of activity is approximate.</li>
       </ul>
     </section>
     <section id="technical-documentation">
       <h2>Technical documentation</h2>
       <p>The website brings together structured concert data and digitized programs. Its principal tools and components are:</p>
       <ul class="documentation-points">
-        <li><strong>Data preparation.</strong> Project data is maintained in Google Sheets, with separate tables for concerts, performed items, composers, people, musical sources, editions, bibliography, and archives. Identifiers link records across these tables. A Makefile downloads the data, and Ruby scripts convert it into JSON files for the website. Each performed item retains the title and composer name as printed in the program alongside links to standardized records.</li>
-        <li><strong>Website.</strong> <a href="https://jekyllrb.com/">Jekyll</a> generates the site from HTML templates, with CSS for its appearance and JavaScript for interactive features. The website files are maintained in the <a href="{{ site.github_url }}">project’s GitHub repository</a>.</li>
-        <li><strong>Search and analysis.</strong> Searches, filters, and charts run in the browser using the published JSON files. The website uses a prepared copy of the data, so changes to the working spreadsheet appear after the project data is rebuilt and published.</li>
+        <li><strong>Data preparation.</strong> Project data is maintained in a series of linked spreadsheets in Google Sheets. Separate tabs track concerts, performed items, composers, people, musical sources, editions, bibliography, and archives. The project uses IDs and Named Ranges to link records across these tables. A Makefile downloads the data, and Ruby scripts convert it into JSON files for the website. Each performed item retains the title and composer name as printed in the program alongside links to standardized records.</li>
+        <li><strong>Website.</strong> <a href="https://jekyllrb.com/">Jekyll</a> generates a static site from HTML templates. CSS determines the website’s appearance; JavaScript enables the interactive features. The website files are maintained in the <a href="{{ site.github_url }}">project’s GitHub repository</a>.</li>
+        <li><strong>Search and analysis.</strong> Searches, filters, and charts run in the browser using the published JSON files.</li>
         <li><strong>Maps.</strong> The interactive maps use <a href="https://leafletjs.com/">Leaflet</a>, with Leaflet.markercluster to group nearby concerts and map tiles from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>.</li>
-        <li><strong>Program images.</strong> PDFs cleared for reproduction are stored in <a href="https://developers.cloudflare.com/r2/">Cloudflare R2</a>. Python tools generate WebP page images and smaller previews for concert listings and map pop-ups. Program pages provide a link to the full PDF. Images held on external websites are linked from the concert record where available.</li>
+        <li><strong>Program images.</strong> PDFs cleared for reproduction are stored in <a href="https://developers.cloudflare.com/r2/">Cloudflare R2</a> cloud storage. Python tools generate WebP page images and smaller previews for concert listings and map pop-ups. Program pages provide a link to the full PDF. Images held on external websites are linked from the concert record where available.</li>
         <li><strong>Corrections.</strong> The correction form uses <a href="https://www.cloudflare.com/products/turnstile/">Cloudflare Turnstile</a> to limit automated submissions. A Cloudflare Worker validates submissions and passes them to a Google Form. An Apps Script trigger then emails the project with the correction, the concert details, and the submitter’s email address.</li>
       </ul>
     </section>

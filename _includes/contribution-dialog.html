@@ -1,0 +1,24 @@
+<dialog id="contribution-dialog" class="record-action-dialog contribution-dialog" aria-labelledby="contribution-heading"
+  data-worker-url="{{ site.contribution_report.worker_url | escape }}" data-sitekey="{{ site.correction_report.turnstile_sitekey | escape }}">
+  <div class="record-dialog-header">
+    <h2 id="contribution-heading">Contribute a program</h2>
+    <button class="record-dialog-close" type="button" data-contribution-close aria-label="Close contribution form">&times;</button>
+  </div>
+  <form class="contribution-form">
+    <div class="contribution-fields">
+      <label>Your name<input name="name" autocomplete="name" maxlength="200" required autofocus></label>
+      <label>Your email<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+    </div>
+    <div class="contribution-fields">
+      <label>Program name<input name="program_name" maxlength="500" required></label>
+      <label>Concert date<input name="program_date" maxlength="200" placeholder="e.g., 5 December 1925 or 1920s" required></label>
+    </div>
+    <label>Where did you find the program?<textarea name="archival_source" rows="2" maxlength="4000" placeholder="Archive or collection, shelfmark, folder, and any other reference" required></textarea></label>
+    <label>Program URL <span class="contribution-optional">(optional)</span><input name="source_url" type="url" maxlength="2000" placeholder="https://"></label>
+    <label>Images or PDF<input name="files" type="file" accept="image/jpeg,image/png,image/webp,application/pdf,.jpg,.jpeg,.png,.webp,.pdf" multiple required aria-describedby="contribution-file-help"></label>
+    <p id="contribution-file-help" class="contribution-help">JPG, PNG, WebP, or PDF. Up to 5 files, 15 MB in total.</p>
+    <div data-contribution-turnstile></div>
+    <div class="record-dialog-actions"><button type="submit" class="record-dialog-button contribution-submit" disabled>Submit Program</button></div>
+  </form>
+  <p class="record-dialog-status contribution-status" role="status" aria-live="polite"></p>
+</dialog>

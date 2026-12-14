@@ -26,6 +26,24 @@
     };
   }
 
+  function composerWorks(concerts, filters, database, limit = 5) {
+    const works = new Map();
+    concerts.forEach((concert) => concert.programs.forEach((program) => {
+      if (!composerMatches(program, filters, database)) return;
+      const key = DB.pieceGroupKey(program);
+      if (!key) return;
+      if (!works.has(key)) works.set(key, {
+        key,
+        title: program.work_name || program.standardized_work_name,
+        concertIds: new Set(),
+      });
+      works.get(key).concertIds.add(concert.id);
+    }));
+    return [...works.values()].map(({ key, title, concertIds }) => ({ key, title, count: concertIds.size }))
+      .sort((a, b) => b.count - a.count || a.title.localeCompare(b.title) || a.key.localeCompare(b.key))
+      .slice(0, limit);
+  }
+
   function personEntries(concert, database) {
     return ["introduction", "direction", "performers"].flatMap((group) => (
       (concert[group] || []).map((person) => ({
@@ -45,6 +63,7 @@
   function authorityConcerts(database, filters) {
     return database.concerts.filter((concert) => (
       (!filters.person || personEntries(concert, database).some((person) => person.id === filters.person))
+      && (!filters.imagesOnly || Boolean(concert.scan_url || concert.externally_hosted_image))
       && (!filters.composer && !filters.composerName || concert.programs.some((program) => composerMatches(program, filters, database)))
       && (!filters.source && !filters.sourceText || concert.programs.some((program) => sourceMatches(program, filters)))
       && (!filters.piece || concert.programs.some((program) => DB.pieceGroupKey(program) === filters.piece))
@@ -128,5 +147,5 @@
     return { programs, people };
   }
 
-  window.ConcertResults = { composerMatches, composerCounts, authorityConcerts, chronologyConcerts, pieceSelection, selectionLabel, searchQuery, hits };
+  window.ConcertResults = { composerMatches, composerCounts, composerWorks, authorityConcerts, chronologyConcerts, pieceSelection, selectionLabel, searchQuery, hits };
 }());

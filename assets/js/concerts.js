@@ -7,6 +7,7 @@
   const Results = window.ConcertResults;
   const search = document.getElementById("program-search");
   const searchForm = document.getElementById("program-search-form");
+  const imagesOnly = document.getElementById("concert-images-only");
   const count = document.getElementById("program-count");
   const list = document.getElementById("program-list");
   const results = document.getElementById("program-results");
@@ -27,6 +28,12 @@
   const composerPerformanceCounts = document.getElementById("composer-performance-counts");
   const authorityContextLinks = document.getElementById("authority-context-links");
   const authorityContextDetails = document.getElementById("authority-context-details");
+  const composerProfile = document.getElementById("composer-profile");
+  const concertsToolbar = document.querySelector(".concerts-toolbar");
+  const composerWorks = document.getElementById("composer-works");
+  const composerWorksChart = document.getElementById("composer-works-chart");
+  const composerWorksToggle = document.getElementById("composer-works-toggle");
+  const composerWorksScale = document.getElementById("composer-works-scale");
   const sourceCatalogLinks = document.getElementById("source-catalog-links");
   const clearSearch = document.getElementById("concert-clear-search");
   const programPreview = document.getElementById("concert-program-preview");
@@ -42,6 +49,8 @@
   let database;
   let maps;
   let matchingConcerts = [];
+  let composerWorksExpanded = false;
+  let composerWorksSelection = "";
   let selectedId = "";
   let previewedId = "";
   let previewMapView = null;
@@ -62,6 +71,7 @@
     const to = Number(params.get("to"));
     return {
       query: params.get("q") || "",
+      imagesOnly: params.get("images") === "1",
       from: Number.isFinite(from) && from ? MapUI.clamp(from, MapUI.TIMELINE_MIN, MapUI.TIMELINE_MAX) : MapUI.TIMELINE_MIN,
       to: Number.isFinite(to) && to ? MapUI.clamp(to, MapUI.TIMELINE_MIN, MapUI.TIMELINE_MAX) : MapUI.TIMELINE_MAX,
       selected: DB.programId(params.get("program")),
@@ -80,6 +90,7 @@
   function currentFilters() {
     return {
       query: search.value.trim(),
+      imagesOnly: imagesOnly?.checked === true,
       from: Number(startInput.value),
       to: Number(endInput.value),
       selected: selectedId,
@@ -98,6 +109,7 @@
   function persist(filters, replace) {
     const params = new URLSearchParams();
     if (filters.query) params.set("q", filters.query);
+    if (filters.imagesOnly) params.set("images", "1");
     if (filters.from > MapUI.TIMELINE_MIN) params.set("from", filters.from);
     if (filters.to < MapUI.TIMELINE_MAX) params.set("to", filters.to);
     if (filters.selected) params.set("program", DB.programSlug(filters.selected));
@@ -305,7 +317,7 @@
     programPreview.hidden = false;
     document.body.classList.add("has-program-preview");
     window.requestAnimationFrame(() => {
-      const isCompact = window.matchMedia("(max-width: 1000px)").matches;
+      const isCompact = window.matchMedia("(max-width: 850px)").matches;
       programPreview.focus({ preventScroll: !isCompact });
       if (isCompact) programPreview.scrollIntoView({ behavior: "smooth", block: "start" });
     });
@@ -343,7 +355,7 @@
     hideProgramPreview({ restoreFocus: false, restoreMapView: false });
     window.cancelAnimationFrame(previewMapRestoreFrame);
     maps.focusConcert(concert);
-    if (window.matchMedia("(max-width: 1000px)").matches) {
+    if (window.matchMedia("(max-width: 850px)").matches) {
       mapView?.scrollIntoView({ behavior: "smooth", block: "start" });
     }
   }
@@ -354,10 +366,17 @@
     list.replaceChildren(fragment);
     results?.setAttribute("aria-busy", "false");
     if (empty) empty.hidden = concerts.length !== 0;
+    const totalLabel = `${concerts.length.toLocaleString()} ${concerts.length === 1 ? "concert" : "concerts"}`;
+    if (heading && !filters.piece && !filters.composer && !filters.composerName && !filters.person && !filters.source) {
+      const filtered = Boolean(Results.selectionLabel(filters, database) || filters.imagesOnly
+        || filters.from !== MapUI.TIMELINE_MIN || filters.to !== MapUI.TIMELINE_MAX);
+      heading.textContent = `${filtered ? "" : "All "}${totalLabel}`;
+      document.title = `${heading.textContent} · Early Music Concerts`;
+    }
     const composerSelected = !filters.piece && Boolean(filters.composer || filters.composerName);
     if (count) {
       count.hidden = composerSelected;
-      count.textContent = `${concerts.length.toLocaleString()} ${concerts.length === 1 ? "concert" : "concerts"}`;
+      count.textContent = totalLabel;
     }
     if (composerPerformanceCounts) {
       composerPerformanceCounts.hidden = !composerSelected;
@@ -377,6 +396,7 @@
       availabilityConcerts: chronologyConcerts(filters),
       selectedId: filters.selected,
       useContext: !filters.query
+        && !filters.imagesOnly
         && !filters.person
         && !filters.composer
         && !filters.composerName
@@ -404,12 +424,73 @@
     container.replaceChildren(document.createTextNode(`${piece.composer}, `), title);
   }
 
+  function renderComposerWorks(concerts, filters) {
+    if (!composerWorks || !composerWorksChart) return;
+    const selected = !filters.piece && Boolean(filters.composer || filters.composerName);
+    const selection = selected ? JSON.stringify([filters.composer, filters.composerName]) : "";
+    if (selection !== composerWorksSelection) {
+      composerWorksExpanded = false;
+      composerWorksSelection = selection;
+    }
+    const rankedWorks = selected ? Results.composerWorks(concerts, filters, database, 10) : [];
+    if (rankedWorks.length <= 5) composerWorksExpanded = false;
+    const works = rankedWorks.slice(0, composerWorksExpanded ? 10 : 5);
+    if (composerWorksToggle) {
+      const more = rankedWorks.length - 5;
+      composerWorksToggle.hidden = more <= 0;
+      composerWorksToggle.setAttribute("aria-expanded", String(composerWorksExpanded));
+      composerWorksToggle.textContent = composerWorksExpanded ? "Show fewer" : `Show ${more} more ${more === 1 ? "work" : "works"}`;
+    }
+    composerWorks.hidden = !works.length;
+    if (!works.length) {
+      composerWorksChart.replaceChildren();
+      return;
+    }
+    const largest = works[0].count;
+    const step = Math.max(1, Math.ceil(largest / 3));
+    const maximum = step * 3;
+    const rows = works.map((work) => {
+      const parameters = { piece: work.key };
+      if (filters.from !== MapUI.TIMELINE_MIN) parameters.from = filters.from;
+      if (filters.to !== MapUI.TIMELINE_MAX) parameters.to = filters.to;
+      if (filters.imagesOnly) parameters.images = "1";
+      const query = Results.searchQuery(filters, database);
+      if (query) parameters.q = query;
+      for (const [filter, parameter] of [["person", "person"], ["source", "source"], ["city", "city"],
+        ["country", "country"], ["sourceText", "source_text"], ["place", "place"]]) {
+        if (filters[filter]) parameters[parameter] = filters[filter];
+      }
+      const intensity = work.count / largest;
+      const channel = (light, dark) => Math.round(light + (dark - light) * intensity);
+      const color = `rgb(${channel(132, 36)}, ${channel(171, 91)}, ${channel(151, 69)})`;
+      return `<div role="listitem"><a class="composer-work-row" href="${DB.escapeHtml(DB.url("/concerts/", parameters))}">
+        <i class="composer-work-title" title="${DB.escapeHtml(work.title)}">${DB.escapeHtml(work.title)}</i>
+        <span class="composer-work-track" aria-hidden="true"><span style="width:${(work.count / maximum * 100).toFixed(2)}%;background:${color}"></span></span>
+        <span class="composer-work-count">${work.count.toLocaleString()}<span class="sr-only"> ${work.count === 1 ? "concert" : "concerts"}</span></span>
+      </a></div>`;
+    }).join("");
+    composerWorksChart.innerHTML = `<div class="composer-work-bars" role="list">${rows}</div>`;
+    if (composerWorksScale) composerWorksScale.innerHTML = `<div class="composer-work-axis" aria-hidden="true">${[0, step, step * 2, maximum].map((tick) => `<span>${tick}</span>`).join("")}</div>
+      <p class="composer-work-axis-title">Number of concerts</p>`;
+  }
+
   function updateAuthorityContext(filters) {
     const composerSelected = !filters.piece && Boolean(filters.composer || filters.composerName);
     const composer = composerSelected ? database.composersById.get(filters.composer) : null;
     const person = !filters.piece && !composerSelected && database.peopleByReference.get(filters.person);
     const source = !filters.piece && !composerSelected && !person && database.sourcesById.get(filters.source);
     const hasAuthorityLayout = composerSelected || Boolean(person);
+    concertsToolbar?.classList.toggle("is-composer-view", composerSelected);
+    if (composerProfile && authorityContext) {
+      if (composerSelected) {
+        if (authorityContextDetails) composerProfile.append(authorityContextDetails);
+        if (authorityContextLinks) composerProfile.append(authorityContextLinks);
+      } else {
+        if (authorityContextLinks && composerPerformanceCounts) authorityContext.insertBefore(authorityContextLinks, composerPerformanceCounts);
+        if (authorityContextDetails && composerPerformanceCounts) authorityContext.insertBefore(authorityContextDetails, composerPerformanceCounts);
+      }
+      composerProfile.hidden = !composerSelected;
+    }
     if (timelinePanel) timelinePanel.hidden = !hasAuthorityLayout && !source;
     browser?.classList.toggle("is-authority-view", hasAuthorityLayout);
     renderSourceLinks(source);
@@ -434,7 +515,7 @@
         ? `${person.birth_year}–${person.death_year}`
         : (person.birth_year ? `b. ${person.birth_year}` : (person.death_year ? `d. ${person.death_year}` : ""));
       identity = [lifeDates, person.position].filter(Boolean).join(" · ");
-      details = person.narrative_description || "Biographical description not yet available.";
+      details = String(person.narrative_description || "").trim();
     } else if (source) {
       section = "Musical source";
       name = DB.sourceLabel(source);
@@ -445,14 +526,25 @@
       authorityContextIdentity.hidden = !identity;
     }
     if (authorityContextDetails) {
-      authorityContextDetails.textContent = details;
+      if (composerSelected && composer?.places_active) {
+        const label = document.createElement("strong");
+        label.textContent = "Places active:";
+        authorityContextDetails.replaceChildren(label, document.createTextNode(` ${composer.places_active}`));
+      } else if (person) {
+        authorityContextDetails.innerHTML = DB.narrativeHtml(details);
+      } else {
+        authorityContextDetails.textContent = details;
+      }
       authorityContextDetails.hidden = !details;
     }
     if (authorityContext) {
       const hasLinks = authorityContextLinks && !authorityContextLinks.hidden;
-      authorityContext.hidden = !composerSelected && !identity && !dating && !details && !hasLinks;
+      authorityContext.hidden = person ? !details : !composerSelected && !identity && !dating && !details && !hasLinks;
     }
-    if (eyebrow) eyebrow.textContent = section;
+    if (eyebrow) {
+      eyebrow.textContent = section;
+      eyebrow.hidden = section === "Concert programs";
+    }
     renderSelectionLabel(heading, filters, name);
     if (heading && dating) {
       const dates = document.createElement("span");
@@ -474,15 +566,19 @@
     const filters = currentFilters();
     updateAuthorityContext(filters);
     if (clearSearch) {
-      const label = Results.selectionLabel(filters, database);
+      const label = Results.selectionLabel({ ...filters, query: "" }, database);
       const hasDates = filters.from !== MapUI.TIMELINE_MIN || filters.to !== MapUI.TIMELINE_MAX;
       clearSearch.hidden = !label && !hasDates;
       renderSelectionLabel(clearSearch.querySelector("[data-active-search-label]"), filters, label || `${filters.from}–${filters.to}`);
-      clearSearch.title = "Clear search and show all concerts";
+      const removeLabel = `Remove ${label || `${filters.from}–${filters.to}`} and show all concerts`;
+      clearSearch.title = removeLabel;
+      clearSearch.setAttribute("aria-label", removeLabel);
+      search.placeholder = clearSearch.hidden ? "Search composers, sources, people, places…" : "Search…";
     }
     const chronology = chronologyConcerts(filters);
     MapUI.setTimelineConcerts(timeline, chronology);
     matchingConcerts = chronology.filter((concert) => MapUI.dateMatches(concert, filters.from, filters.to));
+    renderComposerWorks(matchingConcerts, filters);
     persist(filters, settings.replace !== false);
     renderList(matchingConcerts, filters);
     if (settings.resetScroll) {
@@ -504,6 +600,7 @@
     hideProgramPreview({ restoreFocus: false, rerender: false, restoreMapView: false });
     const stored = queryState();
     search.value = Results.searchQuery(stored, database);
+    if (imagesOnly) imagesOnly.checked = stored.imagesOnly;
     startInput.value = stored.from;
     endInput.value = Math.max(stored.from, stored.to);
     selectedId = stored.selected;
@@ -531,6 +628,10 @@
     });
     MapUI.initializeTimeline(timeline, database.concerts);
     applyUrlState();
+    composerWorksToggle?.addEventListener("click", () => {
+      composerWorksExpanded = !composerWorksExpanded;
+      renderComposerWorks(matchingConcerts, currentFilters());
+    });
 
     const autocomplete = Autocomplete?.setup(search, database, {
       onChoose(suggestion) {
@@ -541,7 +642,7 @@
         sourceId = suggestion.kind === "source" ? suggestion.id : "";
         cityFilter = suggestion.kind === "city" ? suggestion.name : "";
         countryFilter = suggestion.kind === "country" ? suggestion.name : "";
-        sourceTextFilter = suggestion.kind === "source-text" ? suggestion.name : "";
+        sourceTextFilter = "";
         pieceFilter = "";
         placeFilter = "";
         update({ replace: true, resetScroll: true, clearSelected: true });
@@ -565,9 +666,14 @@
       if (Number(endInput.value) < Number(startInput.value)) startInput.value = endInput.value;
       update({ replace: true, resetScroll: true, clearSelected: true });
     });
+    imagesOnly?.addEventListener("change", () => {
+      autocomplete?.close();
+      update({ replace: false, resetScroll: true, clearSelected: true });
+    });
     function clearFilters() {
       autocomplete?.close();
       search.value = "";
+      if (imagesOnly) imagesOnly.checked = false;
       startInput.value = MapUI.TIMELINE_MIN;
       endInput.value = MapUI.TIMELINE_MAX;
       selectedId = "";

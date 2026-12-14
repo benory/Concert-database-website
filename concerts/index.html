@@ -8,8 +8,9 @@ description: Search and browse every concert in the Early Music Concerts databas
 
 <section class="concerts-toolbar" aria-labelledby="concerts-heading">
   <div class="concerts-identity">
-    <p id="concerts-eyebrow" class="eyebrow">Concert programs</p>
+    <p id="concerts-eyebrow" class="eyebrow" hidden></p>
     <h1 id="concerts-heading">All concerts</h1>
+    <div id="composer-profile" class="composer-profile" hidden></div>
     <div id="source-catalog-links" class="authority-links source-catalog-links" hidden>
       <a data-source-url="diamm_url" target="_blank" rel="noopener" hidden>DIAMM <span aria-hidden="true">↗</span></a>
       <a data-source-url="rism_url" target="_blank" rel="noopener" hidden>RISM <span aria-hidden="true">↗</span></a>
@@ -19,30 +20,43 @@ description: Search and browse every concert in the Early Music Concerts databas
     <label class="sr-only" for="program-search">Search concert programs</label>
     <div class="hero-search-field">
       <div class="search-autocomplete">
+        <button id="concert-clear-search" class="concert-search-selection" type="button" aria-label="Clear search and show all concerts" hidden>
+          <span data-active-search-label></span><span aria-hidden="true">×</span>
+        </button>
         <input id="program-search" name="q" type="search" placeholder="Search composers, sources, people, places…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-haspopup="listbox" aria-expanded="false" aria-controls="search-suggestions" aria-describedby="search-suggestions-help">
-        <span id="search-suggestions-help" class="sr-only">Composer, biographical person, city, country, and musical source suggestions appear after you type two characters.</span>
+        <span id="search-suggestions-help" class="sr-only">Composer, person, city, country, and musical source suggestions appear after you type two characters.</span>
         <ul id="search-suggestions" class="search-suggestions" role="listbox" aria-label="Composer, person, place, and musical source suggestions" hidden></ul>
         <span id="search-suggestions-status" class="sr-only" role="status" aria-live="polite"></span>
       </div>
       <button class="hero-search-submit" type="submit">Search</button>
     </div>
-    <button id="concert-clear-search" class="concert-search-selection" type="button" aria-label="Clear search and show all concerts" hidden>
-      <span data-active-search-label></span><span aria-hidden="true">×</span>
-    </button>
   </form>
-  <output id="program-count" for="program-search date-start date-end" aria-live="polite">Loading concerts…</output>
+  <label class="concert-images-filter">
+    <input id="concert-images-only" type="checkbox" form="program-search-form">
+    <span>Only programs with digitized images</span>
+  </label>
+  <output id="program-count" class="sr-only" for="program-search date-start date-end" aria-live="polite">Loading concerts…</output>
 </section>
 
 <section class="concert-browser" aria-label="Concert browser">
   <div class="concert-browser-primary" role="region" aria-label="Concert results" tabindex="0">
     <section id="authority-context" class="authority-results-context" aria-labelledby="concerts-heading" hidden>
+      <p id="authority-context-identity" class="authority-results-identity" hidden></p>
+      <div id="authority-context-links" class="authority-links authority-context-links" aria-label="Unique identifiers" hidden></div>
+      <p id="authority-context-details" class="authority-results-details" hidden></p>
       <p id="composer-performance-counts" class="authority-results-counts" role="status" aria-live="polite" hidden>
         <span><strong data-composer-concert-count></strong> <span data-composer-concert-label>concerts</span></span>
         <span title="Counts program entries, including repeated performances of the same piece."><strong data-composer-piece-count></strong> <span data-composer-piece-label>pieces performed</span></span>
       </p>
-      <p id="authority-context-identity" class="authority-results-identity" hidden></p>
-      <div id="authority-context-links" class="authority-links authority-context-links" aria-label="Unique identifiers" hidden></div>
-      <p id="authority-context-details" class="authority-results-details" hidden></p>
+      <figure id="composer-works" class="composer-works" aria-labelledby="composer-works-title" hidden>
+        <h3 id="composer-works-title">Most performed works</h3>
+        <p class="composer-works-note">Grouped provisionally by transcribed title.</p>
+        <div id="composer-works-chart"></div>
+        <div class="composer-work-footer">
+          <button id="composer-works-toggle" class="composer-works-toggle" type="button" aria-controls="composer-works-chart" aria-expanded="false" hidden>Show 5 more works</button>
+          <div id="composer-works-scale" class="composer-work-scale"></div>
+        </div>
+      </figure>
     </section>
 
     <div class="program-results concert-browser-results" id="program-results" aria-busy="true" tabindex="-1">

@@ -35,6 +35,11 @@
     "rism_url": "https://rism.online/sources/990070504"
   },
   {
+    "id": "SRC:Brussels_15075",
+    "sigla": "B-Br MS 15075",
+    "diamm_url": "https://www.diamm.ac.uk/sources/1634/"
+  },
+  {
     "id": "SRC:Brussels_228",
     "sigla": "B-Br MS 228",
     "alias": "Chansonnier of Margaret of Austria",

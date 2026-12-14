@@ -617,7 +617,7 @@
     function updatePageLabel() {
       pageLabelFrame = null;
       const stageTop = stage.getBoundingClientRect().top;
-      const readingLine = stageTop + Math.min(120, stage.clientHeight / 3);
+      const readingLine = stageTop + Math.min(102, stage.clientHeight / 3);
       const atEnd = stage.scrollHeight > stage.clientHeight + 2
         && stage.scrollTop + stage.clientHeight >= stage.scrollHeight - 2;
       const current = atEnd ? pageImages[pageImages.length - 1]

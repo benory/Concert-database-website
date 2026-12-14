@@ -16,5 +16,6 @@
     <a href="{{ '/concerts/' | relative_url }}"{% if page.section == 'concerts' or page.section == 'program' or page.section == 'piece' or page.section == 'composer' %} aria-current="page"{% endif %}>Concerts</a>
     <a href="{{ '/analysis/' | relative_url }}"{% if page.section == 'analysis' %} aria-current="page"{% endif %}>Analysis</a>
     <a href="{{ '/documentation/' | relative_url }}"{% if page.section == 'documentation' %} aria-current="page"{% endif %}>Documentation</a>
+    <button class="nav-contribute" type="button" data-open-contribution aria-haspopup="dialog" aria-controls="contribution-dialog">Contribute</button>
   </nav>
 </header>

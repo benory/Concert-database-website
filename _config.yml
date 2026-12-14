@@ -18,3 +18,6 @@ exclude:
 correction_report:
   worker_url: https://early-music-concerts-corrections.benjaminory.workers.dev/
   turnstile_sitekey: 0x4AAAAAAF_VxnxBNNEoe2rG
+
+contribution_report:
+  worker_url: https://early-music-concerts-contributions.benjaminory.workers.dev/

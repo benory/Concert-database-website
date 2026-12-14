@@ -27,10 +27,15 @@ class Element {
 
 const ids = ["page", "year-chart", "ranking-chart", "place-table", "summary", "group", "place-filter", "ranking-more", "place-more",
   "ranking-visible-count", "place-visible-count", "start", "end", "date-output", "date-track", "date-reset", "first-year", "last-year",
-  "ranking-title", "ranking-unit", "ranking-note", "activity-title", "country-filter"];
+  "ranking-title", "ranking-unit", "ranking-note", "activity-title", "country-filter",
+  "secondary-card", "places-panel", "performers-panel", "performers-title", "performers-unit", "performers-note",
+  "performers-chart", "performers-more", "performers-visible-count"];
 const nodes = new Map(ids.map((id) => [`analysis-${id}`, new Element()]));
 const metrics = ["programs", "performances"].map((analysisMetric) => new Element({ analysisMetric }));
-const categories = ["composers", "pieces", "sources", "editions", "performers"].map((analysisRanking) => new Element({ analysisRanking }));
+const categories = ["composers", "pieces", "sources", "editions"].map((analysisRanking) => new Element({ analysisRanking }));
+const secondary = ["performers", "places"].map((analysisSecondary) => new Element({ analysisSecondary }));
+const performersToggle = secondary.find((button) => button.dataset.analysisSecondary === "performers");
+const placesToggle = secondary.find((button) => button.dataset.analysisSecondary === "places");
 let persisted = "";
 const context = {
   URL, URLSearchParams,
@@ -38,9 +43,10 @@ const context = {
   document: {
     currentScript: { src: "https://example.org/assets/js/core.js" },
     getElementById: (id) => nodes.get(id),
-    querySelectorAll: (selector) => selector.includes("data-analysis-ranking") ? categories : metrics,
+    querySelectorAll: (selector) => selector.includes("data-analysis-ranking") ? categories
+      : selector.includes("data-analysis-secondary") ? secondary : metrics,
     querySelector: (selector) => selector.startsWith("#") ? nodes.get(selector.slice(1))
-      : (selector.includes("data-analysis-ranking") ? categories : metrics).find((element) => element.attributes["aria-pressed"] === "true"),
+      : (selector.includes("data-analysis-ranking") ? categories : selector.includes("data-analysis-secondary") ? secondary : metrics).find((element) => element.attributes["aria-pressed"] === "true"),
   },
   history: { replaceState: (_a, _b, url) => { persisted = url; } },
   Option: function Option(text, value) { this.text = text; this.value = value; },
@@ -141,6 +147,9 @@ async function main() {
   await new Promise(setImmediate);
   const get = (id) => nodes.get(`analysis-${id}`);
   assert.equal(get("page").attributes["aria-busy"], "false");
+  assert.equal(get("performers-panel").hidden, false, "Performers is shown by default");
+  assert.equal(get("places-panel").hidden, true);
+  assert.equal(performersToggle.attributes["aria-pressed"], "true");
   assert.ok(!persisted.includes("breakdown="), "Old comparison URLs return to ordinary totals");
   assert.ok(get("country-filter").options.every((option) => option.value !== "Country not recorded" && option.value !== "__compare__"), "Only named countries appear in the dropdown");
   for (const option of get("country-filter").options) {
@@ -151,7 +160,7 @@ async function main() {
   get("year-chart").clientWidth = 272;
   metrics[1].trigger("click");
   assert.equal(get("activity-title").textContent, "Performed items by Year");
-  assert.match(get("year-chart").innerHTML, /viewBox="0 0 272 230"/, "Narrow charts must not shrink their 12px axis labels");
+  assert.match(get("year-chart").innerHTML, /viewBox="0 0 272 195.5"/, "Narrow charts must preserve axis labels at the requested design scale");
   delete get("year-chart").clientWidth;
   get("group").value = "decade";
   get("group").trigger("change");
@@ -180,8 +189,17 @@ async function main() {
   assert.match(get("year-chart").innerHTML, /is-outside-range/);
   assert.match(get("ranking-chart").innerHTML, /from=1924/);
   assert.match(get("ranking-chart").innerHTML, /to=1925/);
+  const placeLink = new URL(get("place-table").innerHTML.match(/href="([^"]+)"/)[1].replaceAll("&amp;", "&"), "https://example.org");
+  assert.equal(placeLink.pathname, "/concerts/");
+  assert.ok(placeLink.searchParams.get("place"));
+  assert.equal(placeLink.searchParams.get("from"), "1924");
+  assert.equal(placeLink.searchParams.get("to"), "1925");
+  const linkedConcerts = context.window.ConcertResults.authorityConcerts(database, { place: placeLink.searchParams.get("place") });
+  assert.ok(linkedConcerts.length);
+  assert.ok(linkedConcerts.every((concert) => A.placeKey(concert) === placeLink.searchParams.get("place")));
+
   categories[1].trigger("click");
-  assert.match(get("ranking-note").textContent, /not confirmed work identity/);
+  assert.equal(get("ranking-note").textContent, "Grouped provisionally by composer and transcribed title.");
   assert.match(get("ranking-chart").innerHTML, /<i>/);
   const pieceDestination = new URL(get("ranking-chart").innerHTML.match(/href="([^"]+)"/)[1].replaceAll("&amp;", "&"), "https://example.org");
   assert.equal(pieceDestination.pathname, "/concerts/");
@@ -199,10 +217,24 @@ async function main() {
     category.trigger("click");
     assert.equal(get("ranking-unit").textContent, "Concerts");
   }
+  const leftChart = get("ranking-chart").innerHTML;
+  performersToggle.trigger("click");
+  assert.equal(get("ranking-chart").innerHTML, leftChart, "Right toggles leave the left ranking unchanged");
+  assert.equal(get("places-panel").hidden, true);
+  assert.equal(get("performers-panel").hidden, false);
+  assert.match(get("performers-title").textContent, /performers/);
+  assert.match(get("performers-chart").innerHTML, /from=1924/);
+  assert.match(get("performers-chart").innerHTML, /to=1925/);
+  assert.match(persisted, /ranking=editions/);
+  assert.ok(!persisted.includes("secondary="), "Performers is the default view");
+  categories[1].trigger("click");
+  assert.equal(performersToggle.attributes["aria-pressed"], "true", "Left toggles leave Performers selected on the right");
+  assert.equal(get("performers-panel").hidden, false);
   get("place-filter").value = "Unknown place";
   get("place-filter").trigger("change");
   assert.match(get("summary").innerHTML, /<span>Unknown place<\/span>/);
-  assert.match(get("ranking-chart").innerHTML, /No performers recorded/);
+  assert.match(get("ranking-chart").innerHTML, /No pieces recorded/);
+  assert.match(get("performers-chart").innerHTML, /No performers recorded/);
   assert.match(get("place-table").innerHTML, /No places match/);
   get("place-filter").value = "";
   get("start").value = "1915";
@@ -221,6 +253,36 @@ async function main() {
   get("ranking-more").trigger("click");
   assert.equal((get("ranking-chart").innerHTML.match(/role="listitem"/g) || []).length, 20);
 
+  categories[2].trigger("click");
+  const sourceRows = A.ranking(database, database.concerts, "sources").slice(0, 20);
+  const printRows = sourceRows.filter((row) => row.source?.sigla?.match(/^(.+?)\s+\([^()]*\d{4}[^()]*\)$/));
+  assert.ok(printRows.length, "The source ranking includes printed sources");
+  for (const row of printRows) {
+    const title = row.source.sigla.match(/^(.+?)\s+\([^()]*\d{4}[^()]*\)$/)[1];
+    assert.ok(get("ranking-chart").innerHTML.includes(`<i>${DB.escapeHtml(title)}</i>${DB.escapeHtml(row.name.slice(title.length))}`),
+      "Print titles are italicized while their publication details remain upright");
+  }
+  for (const row of sourceRows.filter((row) => !printRows.includes(row))) {
+    assert.ok(get("ranking-chart").innerHTML.includes(`>${DB.escapeHtml(row.name)}</a>`), "Manuscript labels remain upright");
+  }
+  categories[0].trigger("click");
+
+  const allPerformers = A.ranking(database, database.concerts, "performers");
+  assert.equal((get("performers-chart").innerHTML.match(/role="listitem"/g) || []).length, 20);
+  get("performers-more").trigger("click");
+  assert.equal((get("performers-chart").innerHTML.match(/role="listitem"/g) || []).length, allPerformers.length);
+  assert.equal((get("ranking-chart").innerHTML.match(/role="listitem"/g) || []).length, 20, "Performer expansion does not expand composers");
+  placesToggle.trigger("click");
+  assert.equal(get("places-panel").hidden, false);
+  assert.equal(get("performers-panel").hidden, true);
+  assert.match(persisted, /secondary=places/);
+  get("place-more").trigger("click");
+  assert.equal(get("place-more").attributes["aria-expanded"], "true");
+  performersToggle.trigger("click");
+  assert.equal((get("performers-chart").innerHTML.match(/role="listitem"/g) || []).length, allPerformers.length, "Performer expansion survives switching to Places and back");
+  get("performers-more").trigger("click");
+  assert.equal((get("performers-chart").innerHTML.match(/role="listitem"/g) || []).length, 20);
+
   get("place-filter").value = "Innsbruck, Austria";
   get("country-filter").value = "Germany";
   get("country-filter").trigger("change");
@@ -230,6 +292,9 @@ async function main() {
   assert.ok(!persisted.includes("breakdown="));
   assert.match(get("summary").innerHTML, new RegExp(`${germanConcerts.length} concert programs`));
   assert.match(get("ranking-chart").innerHTML, /country=Germany/);
+  assert.match(get("performers-chart").innerHTML, /country=Germany/);
+  const countryPlaceLink = new URL(get("place-table").innerHTML.match(/href="([^"]+)"/)[1].replaceAll("&amp;", "&"), "https://example.org");
+  assert.equal(countryPlaceLink.searchParams.get("country"), "Germany");
   assert.ok(!get("place-table").innerHTML.includes("Austria"));
   get("start").value = "1924";
   get("end").value = "1925";
@@ -245,7 +310,22 @@ async function main() {
   get("end").value = String(database.maxYear - 1);
   get("start").trigger("input");
   assert.equal(get("start").value, get("end").value, "Slider handles cannot cross");
-  console.log(`Analysis passed: ${database.concerts.length} concerts; five rankings, country filters, missing countries, chronology, toggles, resets, empty results and expansion.`);
+  context.window.location.search = "?ranking=performers&start=1924&end=1925";
+  load("analysis.js");
+  await new Promise(setImmediate);
+  assert.match(get("ranking-title").textContent, /composers/, "Old performer links leave the left side on composers");
+  assert.equal(get("performers-panel").hidden, false, "Old performer links open Performers on the right");
+  assert.ok(!persisted.includes("secondary="), "Performers is the default view");
+  assert.ok(!persisted.includes("ranking=performers"));
+  assert.match(persisted, /start=1924/);
+  assert.match(persisted, /end=1925/);
+  context.window.location.search = "?secondary=places";
+  load("analysis.js");
+  await new Promise(setImmediate);
+  assert.equal(get("places-panel").hidden, false, "Places remains selectable through a direct URL");
+  assert.equal(get("performers-panel").hidden, true);
+  assert.match(persisted, /secondary=places/);
+  console.log(`Analysis passed: ${database.concerts.length} concerts; independent repertory and people/place toggles, legacy performer links, five rankings, country filters, missing countries, chronology, toggles, resets, empty results and expansion.`);
 }
 
 main().catch((error) => { console.error(error); process.exitCode = 1; });

@@ -45,6 +45,11 @@
     }[character]));
   }
 
+  function narrativeHtml(value) {
+    // Retain only plain italic tags; all other markup remains escaped text.
+    return escapeHtml(value).replace(/&lt;(\/?)i\s*&gt;/gi, (_, closing) => `<${closing}i>`);
+  }
+
   function displayIdentifier(identifier) {
     return String(identifier || "")
       .replace(/^(?:PER|COM|ARC|SRC|EDN|BIB):/, "")
@@ -478,8 +483,8 @@
 
   function placePreview(preview, target, data) {
     const rect = target.getBoundingClientRect();
-    const gap = 12;
-    const inset = 12;
+    const gap = 10.2;
+    const inset = 10.2;
     preview.style.visibility = "hidden";
     preview.hidden = false;
     const previewRect = preview.getBoundingClientRect();
@@ -586,7 +591,7 @@
         ${authorityLinks ? `<div class="person-preview-authorities" aria-label="Unique identifiers">${authorityLinks}</div>` : ""}
         ${person.narrative_description ? `
           <div class="person-preview-biography">
-            <p id="person-preview-narrative" class="person-preview-narrative">${escapeHtml(person.narrative_description)}</p>
+            <p id="person-preview-narrative" class="person-preview-narrative">${narrativeHtml(person.narrative_description)}</p>
             <button class="person-preview-toggle" type="button" data-person-narrative-toggle aria-expanded="false" aria-controls="person-preview-narrative" hidden>Read more</button>
           </div>` : ""}`;
       placePreview(preview, target, person);
@@ -696,6 +701,7 @@
     loadData,
     normalize,
     escapeHtml,
+    narrativeHtml,
     displayIdentifier,
     locationLabel,
     renderLocation,
