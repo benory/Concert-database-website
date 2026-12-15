@@ -48,7 +48,7 @@
     return ["introduction", "direction", "performers"].flatMap((group) => (
       (concert[group] || []).map((person) => ({
         ...person,
-        role: person.role || ({ introduction: "Introduction", direction: "Direction", performers: "Performer" }[group]),
+        role: person.role || ({ introduction: "Introduction", direction: "Director", performers: "Performer" }[group]),
         group,
         aliases: database.peopleByReference.get(person.id)?.aliases || [],
       }))
@@ -60,12 +60,20 @@
       && (!filters.sourceText || DB.normalize(program.source_id) === DB.normalize(filters.sourceText));
   }
 
+  function editionMatches(program, filters) {
+    const statement = String(program.edition || "").trim();
+    const identifiers = statement.match(/\b(?:EDN|BIB):[\p{L}\p{N}_.-]+/gu) || [];
+    if (filters.edition && !identifiers.includes(filters.edition)) return false;
+    return !filters.editionText || Boolean(statement && !identifiers.length && DB.normalize(statement) === DB.normalize(filters.editionText));
+  }
+
   function authorityConcerts(database, filters) {
     return database.concerts.filter((concert) => (
       (!filters.person || personEntries(concert, database).some((person) => person.id === filters.person))
       && (!filters.imagesOnly || Boolean(concert.scan_url || concert.externally_hosted_image))
       && (!filters.composer && !filters.composerName || concert.programs.some((program) => composerMatches(program, filters, database)))
       && (!filters.source && !filters.sourceText || concert.programs.some((program) => sourceMatches(program, filters)))
+      && (!filters.edition && !filters.editionText || concert.programs.some((program) => editionMatches(program, filters)))
       && (!filters.piece || concert.programs.some((program) => DB.pieceGroupKey(program) === filters.piece))
       && (!filters.city || DB.normalize(concert.city) === DB.normalize(filters.city))
       && (!filters.country || DB.normalize(String(concert.country || "").trim() || "Country not recorded") === DB.normalize(filters.country))
@@ -92,7 +100,11 @@
     if (filters.composerName) return filters.composerName;
     if (filters.person) return database.peopleByReference.get(filters.person)?.name || DB.displayIdentifier(filters.person);
     if (filters.source) return DB.sourceLabel(database.sourcesById.get(filters.source)) || DB.displayIdentifier(filters.source);
-    return filters.city || filters.country || filters.sourceText || filters.place || filters.query || "";
+    if (filters.edition) {
+      const edition = database.editionsById.get(filters.edition);
+      return [edition?.article_title, edition?.container_title].filter(Boolean).join(" — ").replace(/<\/?i>/gi, "") || DB.displayIdentifier(filters.edition);
+    }
+    return filters.editionText || filters.city || filters.country || filters.sourceText || filters.place || filters.query || "";
   }
 
   function queryTerms(filters, database) {
@@ -135,8 +147,9 @@
       if (filters.piece) return DB.pieceGroupKey(program) === filters.piece;
       if (filters.composer || filters.composerName) return composerMatches(program, filters, database);
       if (filters.source || filters.sourceText) return sourceMatches(program, filters);
+      if (filters.edition || filters.editionText) return editionMatches(program, filters);
       if (filters.person || !terms.length) return false;
-      const text = DB.normalize([program.work_name, program.standardized_work_name, program.source_id,
+      const text = DB.normalize([program.work_name, program.standardized_work_name, program.source_id, program.editionSearchText,
         ...composerNames(program, database), ...(program.source_ids || []).map((id) => DB.sourceLabel(database.sourcesById.get(id)))].filter(Boolean).join(" "));
       return textMatches(text);
     });
@@ -147,5 +160,5 @@
     return { programs, people };
   }
 
-  window.ConcertResults = { composerMatches, composerCounts, composerWorks, authorityConcerts, chronologyConcerts, pieceSelection, selectionLabel, searchQuery, hits };
+  window.ConcertResults = { editionMatches, composerMatches, composerCounts, composerWorks, authorityConcerts, chronologyConcerts, pieceSelection, selectionLabel, searchQuery, hits };
 }());

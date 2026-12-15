@@ -64,7 +64,7 @@
     return [...counts.entries()].sort((a, b) => a[0] - b[0]);
   }
 
-  function ranking(database, concerts, type) {
+  function ranking(database, concerts, type, countBy = "concerts") {
     const rows = new Map();
     function add(key, fields, concert, role) {
       if (!key) return;
@@ -122,7 +122,7 @@
         }
       });
     });
-    return [...rows.values()].map((row) => ({ ...row, count: type === "composers" ? row.items : row.concertIds.size }))
+    return [...rows.values()].map((row) => ({ ...row, count: type === "composers" || type === "editions" && countBy === "pieces" ? row.items : row.concertIds.size }))
       .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name) || a.key.localeCompare(b.key));
   }
 

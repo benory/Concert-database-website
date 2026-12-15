@@ -2,6 +2,7 @@
   "use strict";
 
   const DB = window.ConcertDB;
+  const { appendWithCitations, displayProgramReferences, displayComposerCredits, displayPeople } = window.ConcertProgramDetails;
   const detail = document.getElementById("program-detail");
   if (!DB || !detail) return;
 
@@ -13,250 +14,6 @@
       node.textContent = value || "—";
       if (node.tagName === "TIME" && value) node.setAttribute("datetime", value);
     });
-  }
-
-  function splitReferences(value, authorityPattern) {
-    const text = String(value || "").trim();
-    if (!text) return [];
-    return authorityPattern.test(text)
-      ? text.split(/\s*;\s*/).map((part) => part.trim()).filter(Boolean)
-      : [text];
-  }
-
-  function terminate(value) {
-    const text = String(value || "").trim();
-    if (!text) return "";
-    return /[.!?]$/.test(text) ? text : `${text}.`;
-  }
-
-  function editionLabel(value) {
-    const text = String(value || "").trim();
-    if (!text) return "";
-    if (/^\d+$/.test(text)) {
-      const number = Number(text);
-      const lastTwo = number % 100;
-      const suffix = lastTwo >= 11 && lastTwo <= 13
-        ? "th"
-        : ({ 1: "st", 2: "nd", 3: "rd" }[number % 10] || "th");
-      return `${number}${suffix} ed.`;
-    }
-    if (/^\d+(?:st|nd|rd|th)$/i.test(text)) return `${text} ed.`;
-    return text;
-  }
-
-  function joinAuthorityNote(label, note) {
-    if (!note) return label;
-    return `${label}${/^[,.;:!?\])]/.test(note) ? "" : " "}${note}`;
-  }
-
-  function editionBibliography(edition) {
-    const sentences = [];
-    if (edition.author) sentences.push(terminate(edition.author));
-    if (edition.article_title) sentences.push(`“${edition.article_title.replace(/[.]$/, "")}.”`);
-
-    if (edition.article_title) {
-      const publication = [];
-      if (edition.container_title) {
-        publication.push(edition.editor
-          ? `In ${edition.container_title}`
-          : [edition.container_title, edition.volume].filter(Boolean).join(" "));
-      }
-      if (edition.editor) publication.push(`edited by ${edition.editor}`);
-      if (edition.volume && edition.editor) publication.push(`vol. ${edition.volume}`);
-      if (edition.series) publication.push(edition.series);
-
-      let articlePublication = publication.join(", ");
-      let imprint = "";
-      if (edition.location && edition.publisher) imprint = `${edition.location}: ${edition.publisher}`;
-      else imprint = edition.location || edition.publisher || "";
-      if (edition.publication_year) imprint = [imprint, edition.publication_year].filter(Boolean).join(", ");
-      if (imprint) articlePublication = articlePublication ? `${articlePublication} (${imprint})` : imprint;
-      if (edition.pages) articlePublication = [articlePublication, edition.pages].filter(Boolean).join(", ");
-      if (articlePublication) sentences.push(terminate(articlePublication));
-      return sentences.join(" ");
-    }
-
-    if (edition.container_title) sentences.push(terminate(edition.container_title));
-    if (edition.editor) sentences.push(terminate(`Edited by ${edition.editor}`));
-    const editionDetails = [edition.series, edition.volume ? `vol. ${edition.volume}` : "", editionLabel(edition.edition)].filter(Boolean);
-    if (editionDetails.length) sentences.push(terminate(editionDetails.join(", ")));
-
-    let imprint = "";
-    if (edition.location && edition.publisher) imprint = `${edition.location}: ${edition.publisher}`;
-    else imprint = edition.location || edition.publisher || "";
-    if (edition.publication_year) imprint = [imprint, edition.publication_year].filter(Boolean).join(", ");
-    if (imprint) sentences.push(terminate(imprint));
-    if (edition.pages) sentences.push(terminate(edition.pages));
-    return sentences.join(" ");
-  }
-
-  function sourceDescription(statement, database) {
-    const match = statement.match(/\bSRC:[\p{L}\p{N}_.-]+/u);
-    if (!match) return statement;
-    const source = database.sourcesById.get(match[0]);
-    if (!source) return DB.displayIdentifier(statement) || statement;
-    const note = statement.replace(match[0], "").trim();
-    const label = DB.sourceLabel(source) || DB.displayIdentifier(match[0]) || match[0];
-    return joinAuthorityNote(label, note);
-  }
-
-  function editionDescription(statement, database, specificPages) {
-    const match = statement.match(/\b(?:EDN|BIB):[\p{L}\p{N}_.-]+/u);
-    if (!match) return statement;
-    const edition = database.editionsById.get(match[0]);
-    const note = statement.replace(match[0], "").trim();
-    const label = edition ? (match[0].startsWith("BIB:")
-      ? window.ConcertBibliography.note(edition, specificPages)
-      : editionBibliography(edition)) : (DB.displayIdentifier(match[0]) || match[0]);
-    return joinAuthorityNote(label, note);
-  }
-
-  function descriptionsWithLocations(references, locations, describe, authorityPattern, separator = " — ", consumesLocation = () => false) {
-    const referenceParts = splitReferences(references, authorityPattern);
-    const locationParts = referenceParts.length > 1
-      ? String(locations || "").split(/\s*;\s*/).map((part) => part.trim()).filter(Boolean)
-      : [String(locations || "").trim()].filter(Boolean);
-    const descriptions = referenceParts.map((reference, index) => {
-      const location = locationParts.length === referenceParts.length ? locationParts[index] : "";
-      const consumed = location && consumesLocation(reference);
-      return `${describe(reference, consumed ? location : undefined)}${location && !consumed ? `${separator}${location}` : ""}`;
-    });
-    if (descriptions.length && locations && locationParts.length !== referenceParts.length) {
-      descriptions[descriptions.length - 1] += `${separator}${locations}`;
-    }
-    return descriptions;
-  }
-
-  function appendWithCitations(container, text, titles = []) {
-    const candidates = [...new Set(titles.filter(Boolean))].sort((a, b) => b.length - a.length);
-    let remainder = text;
-    while (remainder) {
-      const matches = candidates
-        .map((title) => ({ title, index: remainder.indexOf(title) }))
-        .filter(({ index }) => index >= 0)
-        .sort((a, b) => a.index - b.index || b.title.length - a.title.length);
-      const match = matches[0];
-      if (!match) {
-        container.append(document.createTextNode(remainder));
-        return;
-      }
-      if (match.index) container.append(document.createTextNode(remainder.slice(0, match.index)));
-      const citation = document.createElement("cite");
-      citation.textContent = match.title;
-      container.append(citation);
-      remainder = remainder.slice(match.index + match.title.length);
-    }
-  }
-
-  function editionTitles(references, database) {
-    return String(references || "")
-      .match(/\b(?:EDN|BIB):[\p{L}\p{N}_.-]+/gu)
-      ?.map((identifier) => database.editionsById.get(identifier)?.container_title)
-      .filter(Boolean) || [];
-  }
-
-  function sourceLinks(references, database) {
-    return splitReferences(references, /\bSRC:/u).map((statement) => {
-      const identifier = statement.match(/\bSRC:[\p{L}\p{N}_.-]+/u)?.[0];
-      const source = identifier && database.sourcesById.get(identifier);
-      return source ? DB.sourceConcertsUrl(source) : "";
-    });
-  }
-
-  function appendReference(container, label, descriptions, options = {}) {
-    const { scanUrl = "", citeTitles = [], links = [], linkLabels = [] } = options;
-    if (!descriptions.length && !scanUrl) return;
-    const line = document.createElement("span");
-    line.className = "program-item-reference";
-    const heading = document.createElement("strong");
-    heading.textContent = label;
-    line.append(heading);
-    descriptions.forEach((description, index) => {
-      line.append(document.createTextNode(index ? "; " : " "));
-      if (links[index]) {
-        const link = document.createElement("a");
-        link.className = "program-item-source-link";
-        link.href = links[index];
-        const linkedText = linkLabels[index] || description;
-        appendWithCitations(link, linkedText, citeTitles);
-        line.append(link);
-        if (linkLabels[index]) appendWithCitations(line, description.slice(linkedText.length), citeTitles);
-      } else {
-        appendWithCitations(line, description, citeTitles);
-      }
-    });
-    if (scanUrl) {
-      const scan = document.createElement("a");
-      scan.className = "program-item-scan-link";
-      scan.href = scanUrl;
-      scan.target = "_blank";
-      scan.rel = "noopener";
-      scan.textContent = descriptions.length ? " View edition scan ↗" : "View edition scan ↗";
-      line.append(scan);
-    }
-    container.append(line);
-  }
-
-  function displayProgramReferences(container, program, database) {
-    if (!container) return;
-    appendReference(
-      container,
-      "Source:",
-      descriptionsWithLocations(program.source_id, program.folios, (identifier) => sourceDescription(identifier, database), /\bSRC:/u, ", "),
-      {
-        links: sourceLinks(program.source_id, database),
-        linkLabels: splitReferences(program.source_id, /\bSRC:/u).map((reference) => sourceDescription(reference, database)),
-      },
-    );
-    appendReference(
-      container,
-      "Edition:",
-      descriptionsWithLocations(program.edition, program.edition_pages, (identifier, pages) => editionDescription(identifier, database, pages), /\b(?:EDN|BIB):/u,
-        " — ", (identifier) => /\bBIB:/.test(identifier)),
-      {
-        scanUrl: program.work_edition_scan,
-        citeTitles: editionTitles(program.edition, database),
-      },
-    );
-    container.hidden = container.children.length === 0;
-  }
-
-  function displayComposerCredits(container, program, database) {
-    if (!container) return;
-    const credits = program.composer_credits || [];
-    if (!credits.length) {
-      container.textContent = "Composer unknown";
-      return;
-    }
-
-    const fragment = document.createDocumentFragment();
-    credits.forEach((credit) => {
-      if (credit.separatorBefore) fragment.append(document.createTextNode(credit.separatorBefore));
-      if (!credit.id) {
-        fragment.append(document.createTextNode(credit.name));
-        return;
-      }
-      const authority = database.composersById.get(credit.id);
-      const canonicalName = authority?.name || credit.canonicalName || DB.displayIdentifier(credit.id);
-      const link = document.createElement("a");
-      link.href = DB.composerUrl({ id: credit.id, name: canonicalName });
-      link.textContent = authority?.name || credit.name || canonicalName;
-      link.dataset.personPreview = "";
-      link.dataset.personId = credit.id;
-      link.dataset.personName = canonicalName;
-      link.dataset.personRole = "Composer";
-      fragment.append(link);
-
-      const dating = DB.composerDating(authority);
-      if (dating) {
-        const dates = document.createElement("span");
-        dates.className = "composer-dates";
-        DB.appendDating(dates, dating, "(");
-        dates.append(")");
-        fragment.append(" ", dates);
-      }
-    });
-    container.replaceChildren(fragment);
   }
 
   function displayProgramItems(concert, database) {
@@ -293,27 +50,6 @@
     body.replaceChildren(fragment);
   }
 
-  function displayPeople(concert, database) {
-    const container = document.getElementById("program-people");
-    if (!container) return;
-    const groups = [
-      ["Introduction", concert.introduction || []],
-      ["Direction", concert.direction || []],
-      ["Performers", concert.performers || []],
-    ].filter(([, people]) => people.length);
-
-    if (!groups.length) {
-      container.innerHTML = "<div><dt>People</dt><dd>Not yet recorded</dd></div>";
-      return;
-    }
-
-    container.innerHTML = groups.map(([heading, people]) => `<div><dt>${DB.escapeHtml(heading)}</dt><dd>${people.map((person) => {
-      const role = person.role || heading.replace(/s$/, "");
-      const resolved = database.peopleByReference.get(person.id) || database.peopleByReference.get(DB.normalize(person.name)) || person;
-      return `${DB.personLink(resolved, role)}${person.role ? ` <span class="person-role">${DB.escapeHtml(person.role)}</span>` : ""}`;
-    }).join('<span class="people-separator" aria-hidden="true">; </span>')}</dd></div>`).join("");
-  }
-
   function displayArchiveSources(concert) {
     const container = document.getElementById("program-source");
     if (!container) return;
@@ -333,7 +69,7 @@
         label = reference.authority?.name || DB.displayIdentifier(reference.id);
       } else if (reference.id.startsWith("BIB:")) {
         label = reference.authority ? window.ConcertBibliography.note(reference.authority, reference.signature) : DB.displayIdentifier(reference.id);
-        citeTitles = [reference.authority?.container_title].filter(Boolean);
+        citeTitles = window.ConcertBibliography.titles(reference.authority);
       }
 
       if (label) {
@@ -847,6 +583,11 @@
     displayArchiveSources(concert);
     displayImageSource(concert, database);
     displaySourceUrl(concert);
+    const programNotes = String(concert.program_notes || "").trim();
+    const notesSection = document.getElementById("program-notes-section");
+    const notesText = document.getElementById("program-notes");
+    if (notesText) notesText.innerHTML = DB.narrativeHtml(programNotes);
+    if (notesSection) notesSection.hidden = !programNotes;
     DB.setText("#program-id", concert.id);
     const headingDate = document.getElementById("program-heading-date");
     if (headingDate && DB.isoDate(concert)) headingDate.dateTime = DB.isoDate(concert);

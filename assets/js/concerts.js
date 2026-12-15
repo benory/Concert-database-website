@@ -62,6 +62,8 @@
   let cityFilter = "";
   let countryFilter = "";
   let sourceTextFilter = "";
+  let editionId = "";
+  let editionTextFilter = "";
   let pieceFilter = "";
   let placeFilter = "";
 
@@ -82,6 +84,8 @@
       city: params.get("city") || "",
       country: params.get("country") || "",
       sourceText: params.get("source_text") || "",
+      edition: params.get("edition") || "",
+      editionText: params.get("edition_text") || "",
       piece: params.get("piece") || "",
       place: params.get("place") || "",
     };
@@ -101,6 +105,8 @@
       city: cityFilter,
       country: countryFilter,
       sourceText: sourceTextFilter,
+      edition: editionId,
+      editionText: editionTextFilter,
       piece: pieceFilter,
       place: placeFilter,
     };
@@ -120,6 +126,8 @@
     if (filters.city) params.set("city", filters.city);
     if (filters.country) params.set("country", filters.country);
     if (filters.sourceText) params.set("source_text", filters.sourceText);
+    if (filters.edition) params.set("edition", filters.edition);
+    if (filters.editionText) params.set("edition_text", filters.editionText);
     if (filters.piece) params.set("piece", filters.piece);
     if (filters.place) params.set("place", filters.place);
     const method = replace ? "replaceState" : "pushState";
@@ -251,10 +259,33 @@
 
   function renderPreviewProgramOrder(concert) {
     if (!programPreviewOrder) return;
+    programPreviewOrder.replaceChildren();
+    const details = window.ConcertProgramDetails;
     const heading = document.createElement("h3");
-    heading.textContent = "Program order";
-    programPreviewOrder.append(heading);
+    heading.textContent = concert.title || "Untitled concert";
+    const metadata = document.createElement("p");
+    metadata.className = "preview-program-meta";
+    metadata.textContent = [(concert.date || DB.compactDate(concert)), DB.locationLabel(concert)].filter(Boolean).join(" · ");
+    programPreviewOrder.append(heading, metadata);
 
+    if (concert.ensemble) {
+      const ensemble = document.createElement("p");
+      ensemble.className = "preview-program-ensemble";
+      ensemble.textContent = concert.ensemble;
+      programPreviewOrder.append(ensemble);
+    }
+    if (["introduction", "direction", "performers"].some((group) => concert[group]?.length)) {
+      const peopleHeading = document.createElement("h4");
+      peopleHeading.textContent = "People";
+      const people = document.createElement("dl");
+      people.className = "people-list preview-program-people";
+      details.displayPeople(concert, database, people);
+      programPreviewOrder.append(peopleHeading, people);
+    }
+
+    const worksHeading = document.createElement("h4");
+    worksHeading.textContent = "Medieval and Renaissance works";
+    programPreviewOrder.append(worksHeading);
     if (!concert.programs.length) {
       const emptyProgram = document.createElement("p");
       emptyProgram.textContent = "The program order has not yet been entered.";
@@ -262,16 +293,23 @@
       programPreviewOrder.hidden = false;
       return;
     }
-
     const items = document.createElement("ol");
+    items.className = "preview-program-items";
     concert.programs.forEach((program) => {
       const item = document.createElement("li");
-      const work = document.createElement("strong");
-      const composer = document.createElement("span");
-      work.textContent = program.work_name || program.standardized_work_name || "Untitled work";
-      composer.textContent = program.composer_name || program.canonical_composer || DB.displayIdentifier(program.composer_id) || "Composer unknown";
+      const work = document.createElement("a");
+      const title = document.createElement("em");
+      title.textContent = program.work_name || program.standardized_work_name || "Untitled work";
+      work.href = DB.pieceUrl(program);
+      work.append(title);
+      const composer = document.createElement("div");
+      composer.className = "preview-program-composers";
+      details.displayComposerCredits(composer, program, database);
+      const references = document.createElement("div");
+      references.className = "program-item-references";
+      details.displayProgramReferences(references, program, database);
       if (Number(program.order)) item.value = Number(program.order);
-      item.append(work, composer);
+      item.append(work, composer, references);
       items.append(item);
     });
     programPreviewOrder.append(items);
@@ -404,6 +442,8 @@
         && !filters.city
         && !filters.country
         && !filters.sourceText
+        && !filters.edition
+        && !filters.editionText
         && !filters.piece
         && !filters.place
         && filters.from === MapUI.TIMELINE_MIN
@@ -457,7 +497,7 @@
       const query = Results.searchQuery(filters, database);
       if (query) parameters.q = query;
       for (const [filter, parameter] of [["person", "person"], ["source", "source"], ["city", "city"],
-        ["country", "country"], ["sourceText", "source_text"], ["place", "place"]]) {
+        ["country", "country"], ["sourceText", "source_text"], ["edition", "edition"], ["editionText", "edition_text"], ["place", "place"]]) {
         if (filters[filter]) parameters[parameter] = filters[filter];
       }
       const intensity = work.count / largest;
@@ -573,7 +613,7 @@
       const removeLabel = `Remove ${label || `${filters.from}–${filters.to}`} and show all concerts`;
       clearSearch.title = removeLabel;
       clearSearch.setAttribute("aria-label", removeLabel);
-      search.placeholder = clearSearch.hidden ? "Search composers, sources, people, places…" : "Search…";
+      search.placeholder = clearSearch.hidden ? "Search composers, sources, editions, people, places…" : "Search…";
     }
     const chronology = chronologyConcerts(filters);
     MapUI.setTimelineConcerts(timeline, chronology);
@@ -611,6 +651,8 @@
     cityFilter = stored.city;
     countryFilter = stored.country;
     sourceTextFilter = stored.sourceText;
+    editionId = stored.edition;
+    editionTextFilter = stored.editionText;
     pieceFilter = stored.piece;
     placeFilter = stored.place;
     update({ replace: true });
@@ -643,6 +685,8 @@
         cityFilter = suggestion.kind === "city" ? suggestion.name : "";
         countryFilter = suggestion.kind === "country" ? suggestion.name : "";
         sourceTextFilter = "";
+        editionId = suggestion.kind === "edition" ? suggestion.id : "";
+        editionTextFilter = "";
         pieceFilter = "";
         placeFilter = "";
         update({ replace: true, resetScroll: true, clearSelected: true });
@@ -684,6 +728,8 @@
       cityFilter = "";
       countryFilter = "";
       sourceTextFilter = "";
+      editionId = "";
+      editionTextFilter = "";
       pieceFilter = "";
       placeFilter = "";
       hideProgramPreview({ restoreFocus: false, rerender: false, restoreMapView: false });

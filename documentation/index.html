@@ -11,8 +11,10 @@ description: Documentation for the Early Music Concerts dataset, its sources, fi
     <div class="documentation-nav-links">
       <a href="#program-processing">Selecting programs</a>
       <a href="#standardization">Names, places and sources</a>
+      <a href="#title-standardization">Titles</a>
       <a href="#biographical-information">People and composers</a>
       <a href="#technical-documentation">Technical documentation</a>
+      <a href="#download-data">Download the data</a>
     </div>
   </nav>
 
@@ -40,6 +42,17 @@ description: Documentation for the Early Music Concerts dataset, its sources, fi
       </ul>
     </section>
 
+    <section id="title-standardization">
+      <h2>Titles</h2>
+      <p>Titles follow the wording in the program, with some light editing for consistency and searching:</p>
+      <ul class="documentation-points">
+        <li><strong>Quotation marks and spacing.</strong> Quotation marks around titles are generally removed, and spacing around punctuation is regularized. This includes removing the space before a colon that is customary in French typography.</li>
+        <li><strong>Genre names.</strong> Descriptions such as “ballade,” “chanson,” “motet,” or “organum” are omitted where possible when they precede a named work. In the <a href="{{ '/program/' | relative_url }}?id=1933_02_28a">Brussels program of 28 February 1933</a>, for example, “Ballade « Très douce dame que j’aour »” is entered as <cite>Très douce dame que j’aour</cite>. Genre terms are retained when they form an essential part of the title or are the only way the program identifies the piece.</li>
+        <li><strong>Works with multiple texts.</strong> Text openings for the different voices of a motet are generally separated by slashes, rather than reproducing the program’s line breaks or dashes. The <a href="{{ '/program/' | relative_url }}?id=1934_04_28a">Brussels program of 28 April 1934</a>, for example, gives “Entre Copin — Je me cuidoie — Bèle Isabelos,” entered as <cite>Entre Copin / Je me cuidoie / Bèle Isabelos</cite>.</li>
+      </ul>
+      <p>The language and historical spellings of titles generally follow the program. These changes make the entries easier to read and search while retaining differences in the wording used by different programs.</p>
+    </section>
+
     <section id="biographical-information">
       <h2>People and composers</h2>
       <p>Information about people, including their narrative descriptions, is drawn from <cite>Grove Music Online</cite>, <cite>Die Musik in Geschichte und Gegenwart Online</cite>, and other authoritative scholarly sources. Information about composers, including places of activity, is generally drawn from <cite>Grove Music Online</cite>.</p>
@@ -54,13 +67,28 @@ description: Documentation for the Early Music Concerts dataset, its sources, fi
       <h2>Technical documentation</h2>
       <p>The website brings together structured concert data and digitized programs. Its principal tools and components are:</p>
       <ul class="documentation-points">
-        <li><strong>Data preparation.</strong> Project data is maintained in a series of linked spreadsheets in Google Sheets. Separate tabs track concerts, performed items, composers, people, musical sources, editions, bibliography, and archives. The project uses IDs and Named Ranges to link records across these tables. A Makefile downloads the data, and Ruby scripts convert it into JSON files for the website. Each performed item retains the title and composer name as printed in the program alongside links to standardized records.</li>
+        <li><strong>Data preparation.</strong> Project data is maintained in a series of linked spreadsheets in Google Sheets. Separate tabs track concerts, performed items, composers, people, musical sources, editions, bibliography, and archives. The project uses IDs and Named Ranges to link records across these tables. A Makefile downloads the data, and Ruby scripts convert it into JSON files for the website. Each performed item records the title, lightly edited as described above, and the composer name printed in the program, alongside links to standardized records.</li>
         <li><strong>Website.</strong> <a href="https://jekyllrb.com/">Jekyll</a> generates a static site from HTML templates. CSS determines the website’s appearance; JavaScript enables the interactive features. The website files are maintained in the <a href="{{ site.github_url }}">project’s GitHub repository</a>.</li>
         <li><strong>Search and analysis.</strong> Searches, filters, and charts run in the browser using the published JSON files.</li>
         <li><strong>Maps.</strong> The interactive maps use <a href="https://leafletjs.com/">Leaflet</a>, with Leaflet.markercluster to group nearby concerts and map tiles from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>.</li>
         <li><strong>Program images.</strong> PDFs cleared for reproduction are stored in <a href="https://developers.cloudflare.com/r2/">Cloudflare R2</a> cloud storage. Python tools generate WebP page images and smaller previews for concert listings and map pop-ups. Program pages provide a link to the full PDF. Images held on external websites are linked from the concert record where available.</li>
         <li><strong>Corrections.</strong> The correction form uses <a href="https://www.cloudflare.com/products/turnstile/">Cloudflare Turnstile</a> to limit automated submissions. A Cloudflare Worker validates submissions and passes them to a Google Form. An Apps Script trigger then emails the project with the correction, the concert details, and the submitter’s email address.</li>
       </ul>
+    </section>
+
+    <section id="download-data">
+      <h2>Download the data</h2>
+      <p>The structured data used by the project is available in JSON format. IDs link the following tables, which can be downloaded individually or as a single ZIP:</p>
+      <ul class="documentation-points data-downloads">
+        <li><a href="{{ '/assets/data/concerts.json' | relative_url }}" download="early-music-concerts-concerts.json">Concerts</a> — dates, locations, people, and archival references.</li>
+        <li><a href="{{ '/assets/data/programs.json' | relative_url }}" download="early-music-concerts-performed-items.json">Performed items</a> — works listed in each program, with composer, source, and edition references.</li>
+        <li><a href="{{ '/assets/data/composers.json' | relative_url }}" download="early-music-concerts-composers.json">Composers</a> — standardized names, dates, places of activity, and authority identifiers.</li>
+        <li><a href="{{ '/assets/data/people.json' | relative_url }}" download="early-music-concerts-people.json">People</a> — names, biographical information, and authority identifiers.</li>
+        <li><a href="{{ '/assets/data/sources.json' | relative_url }}" download="early-music-concerts-sources.json">Musical sources</a> — standardized source names, aliases, and catalogue links.</li>
+        <li><a href="{{ '/assets/data/editions.json' | relative_url }}" download="early-music-concerts-editions-and-bibliography.json">Editions and bibliography</a> — bibliographic records cited in the dataset.</li>
+        <li><a href="{{ '/assets/data/archives.json' | relative_url }}" download="early-music-concerts-archives.json">Archives</a> — collection names, credits, and reference links.</li>
+      </ul>
+      <p><a class="primary-button data-download-button" href="{{ '/assets/downloads/early-music-concerts-data.zip' | relative_url }}" download="early-music-concerts-data.zip">Download all data (ZIP)</a></p>
     </section>
   </article>
 </div>

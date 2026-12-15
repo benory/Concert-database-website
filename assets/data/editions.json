@@ -56,6 +56,32 @@
     "publication_year": "1927"
   },
   {
+    "id": "EDN:Einstein_1942",
+    "author": "Alfred Einstein",
+    "container_title": "The Golden Age of the Madrigal: Twelve Italian Madrigals for Five-Part Chorus of Mixed Voices",
+    "location": "New York",
+    "publisher": "G. Schirmer",
+    "publication_year": "1942"
+  },
+  {
+    "id": "EDN:Einstein_1949",
+    "author": "Alfred Einstein",
+    "container_title": "The Italian Madrigal",
+    "volume": "3 vols.",
+    "location": "Princeton",
+    "publisher": "Princeton University Press",
+    "publication_year": "1949"
+  },
+  {
+    "id": "EDN:Davison_1946",
+    "author": "Archibald T. Davison and Willi Apel",
+    "container_title": "Historical Anthology of Music",
+    "volume": "1",
+    "location": "London",
+    "publisher": "Oxford University Press",
+    "publication_year": "1946"
+  },
+  {
     "id": "BIB:AdJb_1980",
     "author": "Archiv der Jugendmusikbewegung",
     "container_title": "Die Deutsche Jugendmusikbewegung in Dokumenten Ihrer Zeit von den Anfängen bis 1933",
@@ -91,6 +117,15 @@
     "pages": "325–67"
   },
   {
+    "id": "EDN:Winterfeld_1843",
+    "container_title": "Der evangelische Kirchgensang und sein Verhältnis zur Kunst des Tonsatzes",
+    "editor": "Carl von Winterfeld",
+    "volume": "1",
+    "location": "Leipzig",
+    "publisher": "Breitkopf & Härtel",
+    "publication_year": "1843"
+  },
+  {
     "id": "EDN:Coussemaker_1865",
     "container_title": "L'art harmonique aux XIIe & XIIIe Siècles",
     "editor": "Charles Edmond Henri de Coussemaker",
@@ -105,6 +140,28 @@
     "location": "Paris",
     "publisher": "A. Durand and Pédone-Lauriel",
     "publication_year": "1872"
+  },
+  {
+    "id": "EDN:Goudimel_1895",
+    "author": "Claude Goudimel",
+    "container_title": "1er Fasc. des 150 Psaumes (Éd. de 1580)",
+    "editor": "Henry Expert",
+    "series": "Les Maîtres Musiciens de la Renaissance Française",
+    "series_volume": "2",
+    "location": "Paris",
+    "publisher": "Alphonse Leduc",
+    "publication_year": "1895"
+  },
+  {
+    "id": "EDN:Janequin_1898",
+    "author": "Clément Janequin",
+    "container_title": "Chansons (Attaingnant 1529(?))",
+    "editor": "Henry Expert",
+    "series": "Les Maîtres Musiciens de la Renaissance Française",
+    "series_volume": "7",
+    "location": "Paris",
+    "publisher": "Alphonse Leduc",
+    "publication_year": "1898"
   },
   {
     "id": "BIB:Leech_Wilkinson_2002",
@@ -161,6 +218,8 @@
     "container_title": "Rondeaux, Virelais und Balladen",
     "editor": "Friedrich Gennrich",
     "volume": "1",
+    "series": "Gesellschaft für romanische Literatur",
+    "series_volume": "43",
     "location": "Dresden",
     "publisher": "Gesselschaft für Romanische Literatur",
     "publication_year": "1921"
@@ -172,7 +231,7 @@
     "container_title": "Zeitschrift für Musikwissenschaft",
     "volume": "7",
     "publication_year": "1925",
-    "pages": "pp. 65–98"
+    "pages": "65–98"
   },
   {
     "id": "BIB:Ludwig_1923",
@@ -184,13 +243,22 @@
     "pages": "434–60"
   },
   {
-    "id": "EDN:Ludwig_1923",
+    "id": "EDN:Ludwig_1923a",
     "author": "Friedrich Ludwig",
     "article_title": "Die Quellen der Motetten ältesten Stils",
     "container_title": "Archiv für Musikwissenschaft",
     "volume": "5",
     "publication_year": "1923",
-    "pages": "pp. 185–222"
+    "pages": "185–222"
+  },
+  {
+    "id": "EDN:Ludwig_1923b",
+    "author": "Friedrich Ludwig",
+    "article_title": "Musik des Mittelalters in der Badischen Kunsthalle Karlsruhe, 24.–26. September 1922",
+    "container_title": "Zeitschrift für Musikwissenschaft",
+    "volume": "5",
+    "publication_year": "1924",
+    "pages": "434–60"
   },
   {
     "id": "EDN:Ludwig_1924a",
@@ -199,7 +267,7 @@
     "container_title": "Archiv für Musikwissenschaft",
     "volume": "5",
     "publication_year": "1924",
-    "pages": "pp. 273–315"
+    "pages": "273–315"
   },
   {
     "id": "EDN:Ludwig_1924b",
@@ -210,7 +278,7 @@
     "location": "Frankfurt",
     "publisher": "Frankfurter Verlags-Anstalt",
     "publication_year": "1924",
-    "pages": "pp. 228–50"
+    "pages": "228–50"
   },
   {
     "id": "EDN:Arnold_1867",
@@ -222,7 +290,27 @@
     "location": "Leipzig",
     "publisher": "Breitkopf & Härtel",
     "publication_year": "1867",
-    "pages": "pp. 1–90"
+    "pages": "1–90"
+  },
+  {
+    "id": "EDN:Jode_1925",
+    "container_title": "Der Kanon: Ein Singbuch für Alle",
+    "editor": "Fritz Jöde",
+    "volume": "1",
+    "location": "Wolfenbüttel",
+    "publisher": "Georg Kallmeyer",
+    "publication_year": "1925"
+  },
+  {
+    "id": "EDN:Binchois_1933",
+    "author": "Gilles Binchois",
+    "container_title": "Sechzehn weltliche Lieder",
+    "editor": "Wilibald Gurlitt",
+    "series": "Das Chorwerk",
+    "series_volume": "22",
+    "location": "Wolfenbüttel",
+    "publisher": "Möseler",
+    "publication_year": "1933"
   },
   {
     "id": "EDN:Lisio_1893",
@@ -236,8 +324,8 @@
     "id": "EDN:Adler_Koller_1900",
     "container_title": "Sechs Trienter Codices: Geistliche und Weltliche Kompositionen des XV. Jhrs.",
     "editor": "Guido Adler and Oswald Koller",
-    "volume": "14–15",
     "series": "Denkmäler der Tonkunst in Österreich",
+    "series_volume": "14–15",
     "location": "Vienna",
     "publication_year": "1900"
   },
@@ -246,11 +334,22 @@
     "author": "Guillaume de Machaut",
     "container_title": "Musikalische Werke: Balladen, Rondeaux, und Virelais",
     "editor": "Friedrich Ludwig",
-    "volume": "1",
     "series": "Publikationen älterer Musik",
+    "series_volume": "1",
     "location": "Leipzig",
     "publisher": "Breitkopf & Härtel",
     "publication_year": "1926"
+  },
+  {
+    "id": "EDN:Du_Fay_1932",
+    "author": "Guillaume Du Fay",
+    "container_title": "Zwölf geistliche und weltliche Werke",
+    "editor": "Heinrich Besseler",
+    "series": "Das Chorwerk",
+    "series_volume": "19",
+    "location": "Wolfenbüttel",
+    "publisher": "Möseler",
+    "publication_year": "1932"
   },
   {
     "id": "EDN:Wooldridge_1897",
@@ -264,8 +363,8 @@
     "id": "EDN:Wooldridge_1901",
     "author": "H. E. Wooldridge",
     "container_title": "The Polyphonic Period, Part I: Method of Musical Art, 330–1330",
-    "volume": "1",
     "series": "The Oxford History of Music",
+    "series_volume": "1",
     "location": "Oxford",
     "publisher": "Clarendon",
     "publication_year": "1901"
@@ -274,8 +373,8 @@
     "id": "EDN:Wooldridge_1905",
     "author": "H. E. Wooldridge",
     "container_title": "The Polyphonic Period, Part II: Method of Musical Art, 1300–1600",
-    "volume": "2",
     "series": "The Oxford History of Music",
+    "series_volume": "2",
     "location": "Oxford",
     "publisher": "Clarendon",
     "publication_year": "1905"
@@ -286,7 +385,15 @@
     "article_title": "Zwei Ebracher Marienlieder",
     "container_title": "Zeitschrift für Musikwissenschaft",
     "volume": "8",
-    "pages": "pp. 1–9"
+    "pages": "1–9"
+  },
+  {
+    "id": "EDN:Gleason_1942",
+    "container_title": "Examples of Music Before 1400",
+    "editor": "Harold Gleason",
+    "location": "New York",
+    "publisher": "Appleton-Century-Crofts",
+    "publication_year": "1942"
   },
   {
     "id": "BIB:Haskell_1988",
@@ -297,25 +404,55 @@
     "publication_year": "1988"
   },
   {
+    "id": "EDN:Finck_1932",
+    "author": "Heinrich Finck",
+    "container_title": "Missa In summis",
+    "editor": "Karl Hasse",
+    "series": "Das Chorwerk",
+    "series_volume": "21",
+    "location": "Wolfenbüttel",
+    "publisher": "Möseler",
+    "publication_year": "1932"
+  },
+  {
     "id": "EDN:Isaac_1907",
     "author": "Heinrich Isaac",
     "container_title": "Weltliche Werke",
     "editor": "Johannes Wolf",
-    "volume": "28",
     "series": "Denkmäler der Tonkunst in Österreich",
+    "series_volume": "28",
     "location": "Vienna",
     "publisher": "Artaria",
     "publication_year": "1907"
   },
   {
+    "id": "EDN:Isaac_1930",
+    "author": "Heinrich Isaac",
+    "container_title": "Missa Carminum",
+    "editor": "Reinhold Heyden",
+    "series": "Das Chorwerk",
+    "series_volume": "7",
+    "location": "Wolfenbüttel",
+    "publisher": "Möseler",
+    "publication_year": "1930"
+  },
+  {
     "id": "EDN:Rietsch_1919",
     "container_title": "Gesänge von Frauenlob, Reinmar v. Zweter und Alexander",
     "editor": "Heinrich Rietsch",
-    "volume": "41",
     "series": "Denkmäler der Tonkunst in Österreich",
+    "series_volume": "41",
     "location": "Vienna",
     "publisher": "Artaria",
     "publication_year": "1919"
+  },
+  {
+    "id": "EDN:Hewitt_1942",
+    "container_title": "Harmonice musices odhecaton A",
+    "editor": "Helen Hewitt",
+    "location": "Cambridge",
+    "publisher": "Medieval Academy of America",
+    "publication_year": "1942"
   },
   {
     "id": "BIB:Hewitt_1966",
@@ -325,6 +462,26 @@
     "volume": "19",
     "publication_year": "1966",
     "pages": "433"
+  },
+  {
+    "id": "EDN:Expert_1897",
+    "container_title": "Trente et une Chansons musicales (Attaingnant 1529)",
+    "editor": "Henry Expert",
+    "series": "Les Maîtres Musiciens de la Renaissance Française",
+    "series_volume": "5",
+    "location": "Paris",
+    "publisher": "Alphonse Leduc",
+    "publication_year": "1897"
+  },
+  {
+    "id": "EDN:Expert_1899",
+    "container_title": "Liber Quindecim missarum",
+    "editor": "Henry Expert",
+    "series": "Les Maîtres Musiciens de la Renaissance Française",
+    "series_volume": "9",
+    "location": "Paris",
+    "publisher": "Alphonse Leduc",
+    "publication_year": "1899"
   },
   {
     "id": "BIB:Mishkin_1941",
@@ -439,8 +596,8 @@
     "author": "Jacob Obrecht",
     "container_title": "Motetten, Bundel IV",
     "editor": "Johannes Wolf",
-    "volume": "6",
-    "series": "Werken van Jacob Obrecht",
+    "series": "<i>Werken van Jacob Obrecht</i>",
+    "series_volume": "6",
     "location": "Amsterdam; Leipzig",
     "publisher": "G. Alsbach & Co.; Breitkopf & Härtel"
   },
@@ -457,7 +614,7 @@
     "id": "EDN:Wolf_1904",
     "author": "Johannes Wolf",
     "container_title": "Geschichte der Mensural-Notation von 1250 bis 1460",
-    "volume": "3",
+    "volume": "3 vols.",
     "location": "Leipzig",
     "publisher": "Breitkopf & Härtel",
     "publication_year": "1904"
@@ -469,14 +626,25 @@
     "container_title": "Archiv für Musikwissenschaft",
     "volume": "1",
     "publication_year": "1918",
-    "pages": "pp. 10–42"
+    "pages": "10–42"
+  },
+  {
+    "id": "EDN:Wolf_1919",
+    "author": "Johannes Wolf",
+    "container_title": "Handbuch der Notationskunde: Tonschriften der Neuzeit, Tabulaturen, Partitur, Generalbaß und Reformversuche",
+    "volume": "2",
+    "series": "Musikgeschichte nach Gattungen",
+    "series_volume": "8",
+    "location": "Leipzig",
+    "publisher": "Breitkopf & Härtel",
+    "publication_year": "1919"
   },
   {
     "id": "EDN:Dowland_1923a",
     "author": "John Dowland",
     "container_title": "Third Book of Airs, 1603",
-    "volume": "10",
     "series": "The English School of Lutenist Song Writers",
+    "series_volume": "10",
     "location": "London",
     "publisher": "Stainer & Bell",
     "publication_year": "1923"
@@ -485,8 +653,8 @@
     "id": "EDN:Dowland_1923b",
     "author": "John Dowland",
     "container_title": "Third Book of Airs, 1603",
-    "volume": "11",
     "series": "The English School of Lutenist Song Writers",
+    "series_volume": "11",
     "location": "London",
     "publisher": "Stainer & Bell",
     "publication_year": "1923"
@@ -499,11 +667,11 @@
     "publication_year": "2005"
   },
   {
-    "id": "EDN:Müller-Blattau_1923",
+    "id": "EDN:Muller-Blattau_1923",
     "author": "Joseph Müller-Blattau",
     "container_title": "Grundzüge einer Geschichte der Fuge",
-    "volume": "1",
     "series": "Königsberger Studien zur Musikwissenschaft",
+    "series_volume": "1",
     "location": "Königsberg",
     "publisher": "K. Jüterbock",
     "publication_year": "1923"
@@ -513,7 +681,7 @@
     "author": "Josquin des Prez",
     "container_title": "Motetten Bundel II",
     "editor": "Albert Smijers",
-    "series": "Werken van Josquin des Prés",
+    "series": "<i>Werken van Josquin des Prés</i>",
     "location": "Amsterdam",
     "publisher": "G. Alsbach & Co.",
     "publication_year": "1923"
@@ -523,10 +691,21 @@
     "author": "Josquin des Prez",
     "container_title": "Wereldlijke Werken II",
     "editor": "Albert Smijers",
-    "series": "Werken van Josquin des Prés",
+    "series": "<i>Werken van Josquin des Prés</i>",
     "location": "Amsterdam",
     "publisher": "G. Alsbach & Co.",
     "publication_year": "1924"
+  },
+  {
+    "id": "EDN:Josquin_1929",
+    "author": "Josquin des Prez",
+    "container_title": "Missa Pange lingua",
+    "editor": "Friedrich Blume",
+    "series": "Das Chorwerk",
+    "series_volume": "1",
+    "location": "Wolfenbüttel",
+    "publisher": "Möseler",
+    "publication_year": "1929"
   },
   {
     "id": "BIB:Bruxelles_1927",
@@ -545,13 +724,24 @@
     "publication_year": "1784"
   },
   {
+    "id": "EDN:Lasso_1894",
+    "author": "Orlando di Lasso",
+    "container_title": "Premier Fascicule des Mélanges",
+    "editor": "Henry Expert",
+    "series": "Les Maîtres Musiciens de la Renaissance Française",
+    "series_volume": "1",
+    "location": "Paris",
+    "publisher": "Alphonse Leduc",
+    "publication_year": "1894"
+  },
+  {
     "id": "EDN:Ursprung_1923",
     "author": "Otto Ursprung",
     "article_title": "Vier Studien zur Geschichte des deutschen Liedes: II. Die Mondseer Liederhandschrift und Hermann, der Münch von Salzburg",
     "container_title": "Archiv für Musikwissenschaft",
     "volume": "5",
     "publication_year": "1923",
-    "pages": "pp. 11–30"
+    "pages": "11–30"
   },
   {
     "id": "EDN:Schubiger_1858",
@@ -615,7 +805,7 @@
     "container_title": "Sammelbände der Internationalen Musikgesellschaft",
     "volume": "12",
     "publication_year": "1911",
-    "pages": "pp. 475–500"
+    "pages": "475–500"
   },
   {
     "id": "BIB:Schmoll_1985",
@@ -638,8 +828,8 @@
     "id": "EDN:Terry_1924",
     "author": "Richard R. Terry",
     "container_title": "John Taverner c. 1495–1545, Part II",
-    "volume": "3",
     "series": "Tudor Church Music",
+    "series_volume": "3",
     "location": "London",
     "publisher": "Oxford University Press",
     "publication_year": "1924"
@@ -648,11 +838,21 @@
     "id": "EDN:Ficker_Orel_1920",
     "container_title": "Sechs Trienter Codices: Geistliche und Weltliche Kompositionen des XV. Jhrs., 4. Auswahl",
     "editor": "Rudolf Ficker and Alfred Orel",
-    "volume": "53",
     "series": "Denkmäler der Tonkunst in Österreich",
+    "series_volume": "53",
     "location": "Vienna",
     "publisher": "Artaria",
     "publication_year": "1920"
+  },
+  {
+    "id": "EDN:Gerber_1934",
+    "container_title": "Deutsche Meister des 15. Jahrhunderts",
+    "editor": "Rudolf Gerber",
+    "series": "Das Chorwerk",
+    "series_volume": "32",
+    "location": "Wolfenbüttel",
+    "publisher": "Möseler",
+    "publication_year": "1934"
   },
   {
     "id": "BIB:Ficker_1925",
@@ -826,7 +1026,7 @@
     "container_title": "Sammelbände der Internationalen Musikgesellschaft",
     "volume": "2",
     "publication_year": "1901",
-    "pages": "pp. 342–92"
+    "pages": "342–92"
   },
   {
     "id": "BIB:Blankenburg_1933",
@@ -842,15 +1042,15 @@
     "container_title": "Kirchenmusikalisches Jahrbuch",
     "volume": "17",
     "publication_year": "1902",
-    "pages": "pp. 1–46"
+    "pages": "1–46"
   },
   {
     "id": "EDN:Byrd_1920",
     "author": "William Byrd",
     "container_title": "Psalms Songs and Sonnets, Some Solemn Others Joyful to 3. 4. 5. and 6. Parts",
     "editor": "Edmund H. Fellowes",
-    "volume": "16",
     "series": "The English Madrigal School",
+    "series_volume": "16",
     "location": "London",
     "publisher": "Stainer & Bell",
     "publication_year": "1920"

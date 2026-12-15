@@ -25,15 +25,17 @@ class Element {
   trigger(key) { this.events[key]?.(); }
 }
 
-const ids = ["page", "year-chart", "ranking-chart", "place-table", "summary", "group", "place-filter", "ranking-more", "place-more",
+const ids = ["edition-unit", "edition-count", "page", "year-chart", "ranking-chart", "place-table", "summary", "group", "place-filter", "ranking-more", "place-more",
   "ranking-visible-count", "place-visible-count", "start", "end", "date-output", "date-track", "date-reset", "first-year", "last-year",
-  "ranking-title", "ranking-unit", "ranking-note", "activity-title", "country-filter",
+  "ranking-title", "ranking-unit", "ranking-note", "activity-title", "country-filter", "place-title",
   "secondary-card", "places-panel", "performers-panel", "performers-title", "performers-unit", "performers-note",
   "performers-chart", "performers-more", "performers-visible-count"];
 const nodes = new Map(ids.map((id) => [`analysis-${id}`, new Element()]));
 const metrics = ["programs", "performances"].map((analysisMetric) => new Element({ analysisMetric }));
+const groups = ["year", "decade"].map((analysisGroup) => new Element({ analysisGroup }));
 const categories = ["composers", "pieces", "sources", "editions"].map((analysisRanking) => new Element({ analysisRanking }));
 const secondary = ["performers", "places"].map((analysisSecondary) => new Element({ analysisSecondary }));
+const editionCounts = ["concerts", "pieces"].map((analysisEditionCount) => new Element({ analysisEditionCount }));
 const performersToggle = secondary.find((button) => button.dataset.analysisSecondary === "performers");
 const placesToggle = secondary.find((button) => button.dataset.analysisSecondary === "places");
 let persisted = "";
@@ -43,10 +45,10 @@ const context = {
   document: {
     currentScript: { src: "https://example.org/assets/js/core.js" },
     getElementById: (id) => nodes.get(id),
-    querySelectorAll: (selector) => selector.includes("data-analysis-ranking") ? categories
-      : selector.includes("data-analysis-secondary") ? secondary : metrics,
+    querySelectorAll: (selector) => selector.includes("data-analysis-edition-count") ? editionCounts : selector.includes("data-analysis-ranking") ? categories
+      : selector.includes("data-analysis-secondary") ? secondary : selector.includes("data-analysis-group") ? groups : metrics,
     querySelector: (selector) => selector.startsWith("#") ? nodes.get(selector.slice(1))
-      : (selector.includes("data-analysis-ranking") ? categories : selector.includes("data-analysis-secondary") ? secondary : metrics).find((element) => element.attributes["aria-pressed"] === "true"),
+      : (selector.includes("data-analysis-edition-count") ? editionCounts : selector.includes("data-analysis-ranking") ? categories : selector.includes("data-analysis-secondary") ? secondary : selector.includes("data-analysis-group") ? groups : metrics).find((element) => element.attributes["aria-pressed"] === "true"),
   },
   history: { replaceState: (_a, _b, url) => { persisted = url; } },
   Option: function Option(text, value) { this.text = text; this.value = value; },
@@ -122,6 +124,8 @@ async function main() {
   const editions = A.ranking(fixture, concerts, "editions");
   assert.equal(editions.length, 2);
   assert.ok(editions.every((row) => row.count === 2));
+  assert.ok(A.ranking(fixture, concerts, "editions", "pieces").every((row) => row.count === 4),
+    "Count an edition once per program entry, including repeated pieces but excluding duplicate edition IDs within an entry");
   const performers = A.ranking(fixture, concerts, "performers");
   assert.equal(performers.length, 1);
   assert.equal(performers[0].name, "Authority name");
@@ -157,19 +161,28 @@ async function main() {
     assert.equal(option.text, `${option.value} [${count.toLocaleString()}]`);
   }
   assert.equal(get("activity-title").textContent, "Programs by Year");
+  const shadedBars = [...get("year-chart").innerHTML.matchAll(/<rect[^>]*style="fill:rgb\((\d+), (\d+), (\d+)\)"[^>]*><title>[^<]*: (\d+)<\/title>/g)]
+    .map((match) => ({ count: Number(match[4]), brightness: Number(match[1]) + Number(match[2]) + Number(match[3]) }))
+    .sort((a, b) => a.count - b.count);
+  assert.ok(shadedBars.length > 1);
+  assert.ok(shadedBars[0].brightness > shadedBars.at(-1).brightness, "Higher counts must receive darker green shades");
+  assert.ok(shadedBars.every((bar, index) => !index || bar.brightness <= shadedBars[index - 1].brightness), "Shading follows counts consistently");
   get("year-chart").clientWidth = 272;
   metrics[1].trigger("click");
   assert.equal(get("activity-title").textContent, "Performed items by Year");
   assert.match(get("year-chart").innerHTML, /viewBox="0 0 272 195.5"/, "Narrow charts must preserve axis labels at the requested design scale");
   delete get("year-chart").clientWidth;
-  get("group").value = "decade";
-  get("group").trigger("change");
+  groups[1].trigger("click");
+  assert.equal(groups[1].attributes["aria-pressed"], "true");
+  assert.equal(groups[0].attributes["aria-pressed"], "false");
+  assert.match(persisted, /group=decade/);
   assert.equal(get("activity-title").textContent, "Performed items by Decade");
   assert.match(get("year-chart").innerHTML, /1916–1919/);
   metrics[0].trigger("click");
   assert.equal(get("activity-title").textContent, "Programs by Decade");
-  get("group").value = "year";
-  get("group").trigger("change");
+  groups[0].trigger("click");
+  assert.equal(groups[0].attributes["aria-pressed"], "true");
+  assert.ok(!persisted.includes("group="));
   assert.equal(get("start").min, 1915);
   assert.equal(get("first-year").textContent, "≤1915");
   assert.match(get("year-chart").innerHTML, /class="chart-axis-label"[^>]*>≤1915<\/text>/);
@@ -182,8 +195,15 @@ async function main() {
   get("end").value = "1925";
   get("start").trigger("input");
   assert.equal(get("date-output").textContent, "1924–1925");
+  assert.equal(get("activity-title").textContent, "Programs, 1924–25");
+  assert.equal(get("ranking-title").textContent, "Most frequently programmed composers, 1924–25");
+  assert.equal(get("performers-title").textContent, "Most frequent performers and directors, 1924–25");
+  assert.equal(get("place-title").textContent, "Places, 1924–25");
+  metrics[1].trigger("click");
+  assert.equal(get("activity-title").textContent, "Performed items, 1924–25");
+  metrics[0].trigger("click");
   assert.match(get("summary").innerHTML, new RegExp(`${early.length} concert programs`));
-  assert.ok(!get("summary").innerHTML.includes("1924–1925"), "Selected dates appear only beside the slider");
+  assert.ok(!get("summary").innerHTML.includes("1924–1925"), "The summary omits dates already shown in chart titles");
   assert.match(persisted, /start=1924/);
   assert.match(persisted, /end=1925/);
   assert.match(get("year-chart").innerHTML, /is-outside-range/);
@@ -216,6 +236,7 @@ async function main() {
   for (const category of categories.slice(2)) {
     category.trigger("click");
     assert.equal(get("ranking-unit").textContent, "Concerts");
+    assert.ok(get("ranking-title").textContent.endsWith(", 1924–25"));
   }
   const leftChart = get("ranking-chart").innerHTML;
   performersToggle.trigger("click");
@@ -241,10 +262,14 @@ async function main() {
   get("end").value = "1915";
   get("start").trigger("input");
   assert.equal(get("date-output").textContent, "≤1915");
+  assert.equal(get("activity-title").textContent, "Programs, ≤1915");
   assert.match(get("summary").innerHTML, new RegExp(`${historic.length} concert programs`));
   assert.equal(get("start").attributes["aria-valuetext"], "≤1915");
   get("date-reset").trigger("click");
   assert.equal(get("date-reset").hidden, true);
+  assert.equal(get("activity-title").textContent, "Programs by Year");
+  assert.equal(get("place-title").textContent, "Places");
+  assert.equal(get("performers-title").textContent, "Most frequent performers and directors");
   assert.match(get("summary").innerHTML, new RegExp(`${database.concerts.length} concert programs`));
   categories[0].trigger("click");
   assert.equal((get("ranking-chart").innerHTML.match(/role="listitem"/g) || []).length, 20);
@@ -265,23 +290,81 @@ async function main() {
   for (const row of sourceRows.filter((row) => !printRows.includes(row))) {
     assert.ok(get("ranking-chart").innerHTML.includes(`>${DB.escapeHtml(row.name)}</a>`), "Manuscript labels remain upright");
   }
+  categories[3].trigger("click");
+  const allEditions = A.ranking(database, database.concerts, "editions");
+  assert.equal((get("ranking-chart").innerHTML.match(/role="listitem"/g) || []).length, 10, "Editions initially show ten entries");
+  assert.ok(!get("ranking-chart").innerHTML.includes('class="rank-detail"'), "Editions use a single citation rather than a separate detail line");
+  const editionLabels = [...get("ranking-chart").innerHTML.matchAll(/<span class="rank-label">(.*?)<\/span><span class="rank-track"/g)].map((match) => match[1]);
+  allEditions.slice(0, 10).forEach((row, index) => {
+    const expected = row.edition ? context.window.ConcertBibliography.note({ ...row.edition, series: "", series_volume: "", publisher: "", location: "" }) : row.name;
+    assert.equal(editionLabels[index].replace(/<\/?cite>/g, "").replace(/<a\b[^>]*>|<\/a>/g, ""), DB.escapeHtml(expected), "Edition labels omit series and publication place/publisher while retaining the citation");
+    if (row.edition?.container_title) assert.ok(editionLabels[index].includes("<cite>"), "Book and journal titles remain italicized");
+    const destination = new URL(editionLabels[index].match(/href="([^"]+)"/)[1].replaceAll("&amp;", "&"), "https://example.org");
+    assert.equal(destination.pathname, "/concerts/");
+    assert.equal(destination.searchParams.get(row.id ? "edition" : "edition_text"), row.id || row.name);
+    const filters = { edition: destination.searchParams.get("edition"), editionText: destination.searchParams.get("edition_text") };
+    assert.equal(context.window.ConcertResults.authorityConcerts(database, filters).length, row.count,
+      "Edition links return precisely the concerts counted by the analysis ranking");
+  });
+  assert.equal(get("edition-count").hidden, false);
+  assert.equal(get("ranking-unit").hidden, true);
+  assert.equal(get("edition-unit").hidden, false);
+  assert.equal(get("edition-unit").textContent, "Concerts");
+  const performersBeforeEditionToggle = get("performers-chart").innerHTML;
+  editionCounts[1].trigger("click");
+  const perPieceEditions = A.ranking(database, database.concerts, "editions", "pieces");
+  assert.equal(get("ranking-unit").textContent, "Pieces");
+  assert.equal(get("edition-unit").textContent, "Pieces");
+  assert.match(get("ranking-chart").attributes["aria-label"], /ranked by pieces/);
+  assert.match(get("ranking-note").textContent, /once per performed piece/);
+  assert.match(persisted, /edition_count=pieces/);
+  assert.equal((get("ranking-chart").innerHTML.match(/role="listitem"/g) || []).length, 10);
+  assert.equal(get("performers-chart").innerHTML, performersBeforeEditionToggle, "The edition toggle leaves performer counts unchanged");
+  const displayedPieceCounts = [...get("ranking-chart").innerHTML.matchAll(/<strong title="(\d+) pieces"/g)].map((match) => Number(match[1]));
+  assert.deepEqual(displayedPieceCounts, Array.from(perPieceEditions.slice(0, 10), (row) => row.count));
+  editionCounts[0].trigger("click");
+  assert.equal(get("ranking-unit").textContent, "Concerts");
+  assert.ok(!persisted.includes("edition_count="));
+  const aubryIndex = allEditions.slice(0, 10).findIndex((row) => row.id === "EDN:Aubry_1908");
+  assert.ok(aubryIndex >= 0);
+  assert.ok(editionLabels[aubryIndex].endsWith("(1908).</a>"));
+  assert.ok(!editionLabels[aubryIndex].includes("Paris"));
+  assert.ok(!get("ranking-chart").innerHTML.includes("Early Bodleian Music"));
+  get("ranking-more").trigger("click");
+  assert.equal((get("ranking-chart").innerHTML.match(/role="listitem"/g) || []).length, allEditions.length);
+  assert.equal(get("ranking-more").textContent, "Show top 10");
+  get("ranking-more").trigger("click");
+  assert.equal((get("ranking-chart").innerHTML.match(/role="listitem"/g) || []).length, 10);
   categories[0].trigger("click");
 
+  assert.equal(get("edition-count").hidden, true);
+  assert.equal(get("edition-unit").hidden, true);
+  assert.equal(get("ranking-unit").hidden, false);
   const allPerformers = A.ranking(database, database.concerts, "performers");
-  assert.equal((get("performers-chart").innerHTML.match(/role="listitem"/g) || []).length, 20);
+  const performerDetails = [...get("performers-chart").innerHTML.matchAll(/<div class="ranked-bar"[^>]*>(.*?)<span class="rank-track"/g)].map((match) => match[1]);
+  allPerformers.slice(0, 12).forEach((row, index) => {
+    const person = { ...database.people.get(row.id || DB.normalize(row.name)), ...row.person };
+    const expected = String(person.position || "").trim() || [...row.roles].join(" · ");
+    if (expected) assert.ok(performerDetails[index].includes(`<small class="rank-detail">${DB.escapeHtml(expected)}</small>`),
+      "The People sheet Position takes priority over program roles in descriptions");
+  });
+  assert.equal((get("performers-chart").innerHTML.match(/role="listitem"/g) || []).length, 12);
   get("performers-more").trigger("click");
   assert.equal((get("performers-chart").innerHTML.match(/role="listitem"/g) || []).length, allPerformers.length);
+  assert.equal(get("performers-more").textContent, "Show top 12");
   assert.equal((get("ranking-chart").innerHTML.match(/role="listitem"/g) || []).length, 20, "Performer expansion does not expand composers");
   placesToggle.trigger("click");
   assert.equal(get("places-panel").hidden, false);
   assert.equal(get("performers-panel").hidden, true);
   assert.match(persisted, /secondary=places/);
+  assert.equal((get("place-table").innerHTML.match(/<tr>/g) || []).length, 17);
   get("place-more").trigger("click");
   assert.equal(get("place-more").attributes["aria-expanded"], "true");
+  assert.equal(get("place-more").textContent, "Show top 17");
   performersToggle.trigger("click");
   assert.equal((get("performers-chart").innerHTML.match(/role="listitem"/g) || []).length, allPerformers.length, "Performer expansion survives switching to Places and back");
   get("performers-more").trigger("click");
-  assert.equal((get("performers-chart").innerHTML.match(/role="listitem"/g) || []).length, 20);
+  assert.equal((get("performers-chart").innerHTML.match(/role="listitem"/g) || []).length, 12);
 
   get("place-filter").value = "Innsbruck, Austria";
   get("country-filter").value = "Germany";
@@ -289,6 +372,10 @@ async function main() {
   assert.equal(get("place-filter").value, "", "Changing country clears a place outside that country");
   assert.ok(get("place-filter").options.every((option) => !option.value || option.value.endsWith(", Germany") || option.value === "Germany"));
   assert.match(persisted, /country=Germany/);
+  assert.equal(get("ranking-title").textContent, "Most frequently programmed composers in Germany");
+  assert.equal(get("performers-title").textContent, "Most frequent performers and directors in Germany");
+  assert.equal(get("place-title").textContent, "Places in Germany");
+  assert.equal(get("activity-title").textContent, "Programs in Germany");
   assert.ok(!persisted.includes("breakdown="));
   assert.match(get("summary").innerHTML, new RegExp(`${germanConcerts.length} concert programs`));
   assert.match(get("ranking-chart").innerHTML, /country=Germany/);
@@ -300,6 +387,12 @@ async function main() {
   get("end").value = "1925";
   get("start").trigger("input");
   assert.match(get("summary").innerHTML, new RegExp(`${germanEarly.length} concert programs`));
+  assert.equal(get("ranking-title").textContent, "Most frequently programmed composers in Germany, 1924–25");
+  get("place-filter").value = "Nuremberg, Germany";
+  get("place-filter").trigger("change");
+  assert.equal(get("ranking-title").textContent, "Most frequently programmed composers in Nuremberg, Germany, 1924–25");
+  get("place-filter").value = "";
+  get("place-filter").trigger("change");
   get("date-reset").trigger("click");
   assert.match(get("summary").innerHTML, new RegExp(`${germanConcerts.length} concert programs`));
   get("country-filter").value = "";
@@ -310,6 +403,7 @@ async function main() {
   get("end").value = String(database.maxYear - 1);
   get("start").trigger("input");
   assert.equal(get("start").value, get("end").value, "Slider handles cannot cross");
+  assert.equal(get("activity-title").textContent, `Programs, ${get("start").value}`);
   context.window.location.search = "?ranking=performers&start=1924&end=1925";
   load("analysis.js");
   await new Promise(setImmediate);
@@ -319,6 +413,15 @@ async function main() {
   assert.ok(!persisted.includes("ranking=performers"));
   assert.match(persisted, /start=1924/);
   assert.match(persisted, /end=1925/);
+  get("country-filter").value = "Czechia";
+  get("country-filter").trigger("change");
+  get("date-reset").trigger("click");
+  assert.equal(get("ranking-title").textContent, "Most frequently programmed composers in Czechia");
+  get("start").value = "1956";
+  get("end").value = "1959";
+  get("start").trigger("input");
+  assert.equal(get("ranking-title").textContent, "Most frequently programmed composers in Czechia, 1956–59");
+  assert.equal(get("activity-title").textContent, "Programs in Czechia, 1956–59");
   context.window.location.search = "?secondary=places";
   load("analysis.js");
   await new Promise(setImmediate);

@@ -28,6 +28,7 @@
     let identity = suggestion.name;
     if (suggestion.kind === "person") identity = personSuggestionLabel(suggestion);
     if (suggestion.kind === "composer") identity = composerSuggestionLabel(suggestion);
+    if (suggestion.kind === "edition") identity += " (edition)";
     return `${identity}, ${suggestionConcertCountLabel(suggestion)}`;
   }
 
@@ -151,10 +152,35 @@
     }));
   }
 
+  function buildEditionSuggestions(programs, editionsById) {
+    const grouped = new Map();
+    const plain = (value) => String(value || "").replace(/<\/?i>/gi, "").trim();
+    programs.forEach((program) => {
+      (program.edition_ids || []).forEach((identifier) => {
+        const edition = editionsById.get(identifier);
+        if (!edition) return;
+        if (!grouped.has(identifier)) {
+          const title = plain(edition.article_title || edition.container_title);
+          const name = [plain(edition.author || edition.editor), title].filter(Boolean).join(", ")
+            + (edition.publication_year ? ` (${plain(edition.publication_year)})` : "");
+          const aliases = [identifier, edition.author, edition.editor, edition.article_title, edition.container_title,
+            edition.series, edition.publication_year].filter(Boolean).map(plain);
+          grouped.set(identifier, {
+            kind: "edition", id: identifier, name: name || DB.displayIdentifier(identifier), authority: edition,
+            concertIds: new Set(), normalizedName: DB.normalize(name), normalizedAliases: aliases.map(DB.normalize),
+          });
+        }
+        grouped.get(identifier).concertIds.add(program.concert_id);
+      });
+    });
+    return [...grouped.values()].map((edition) => ({ ...edition, sortCount: edition.concertIds.size }));
+  }
+
   function suggestionDestination(suggestion) {
     if (suggestion.kind === "person") return DB.personConcertsUrl(suggestion);
     if (suggestion.kind === "composer") return DB.composerUrl({ id: suggestion.id, name: suggestion.name });
     if (suggestion.kind === "source") return DB.sourceConcertsUrl(suggestion.authority || suggestion);
+    if (suggestion.kind === "edition") return DB.url("/concerts/", { edition: suggestion.id });
     const params = new URLSearchParams({ q: suggestion.name });
     if (suggestion.kind === "city") params.set("city", suggestion.name);
     if (suggestion.kind === "country") params.set("country", suggestion.name);
@@ -184,6 +210,7 @@
       ...buildPersonSuggestions(database.people),
       ...buildPlaceSuggestions(database.concerts),
       ...buildSourceSuggestions(database.programs, database.sourcesById),
+      ...buildEditionSuggestions(database.programs, database.editionsById),
     ];
     let visible = [];
     let active = -1;
@@ -241,7 +268,7 @@
       if (!visible.length) {
         close();
         if (status) status.textContent = DB.normalize(input.value).length >= 2
-          ? "No composer, person, place, or source suggestions."
+          ? "No composer, person, place, source, or edition suggestions."
           : "";
         return;
       }
@@ -259,10 +286,15 @@
         const nameText = document.createElement("span");
         const printTitle = suggestion.kind === "source"
           ? suggestion.authority?.sigla?.match(/^(.+?)\s+\([^()]*\d{4}[^()]*\)$/)?.[1] : null;
-        if (printTitle) {
+        const editionTitle = suggestion.kind === "edition" && !suggestion.authority?.article_title
+          ? String(suggestion.authority?.container_title || "").replace(/<\/?i>/gi, "").trim() : "";
+        const italicTitle = printTitle || editionTitle;
+        if (italicTitle && suggestion.name.includes(italicTitle)) {
+          const index = suggestion.name.indexOf(italicTitle);
           const title = document.createElement("i");
-          title.textContent = printTitle;
-          nameText.append(title, document.createTextNode(suggestion.name.slice(printTitle.length)));
+          title.textContent = italicTitle;
+          nameText.append(document.createTextNode(suggestion.name.slice(0, index)), title,
+            document.createTextNode(suggestion.name.slice(index + italicTitle.length)));
         } else {
           nameText.textContent = suggestion.name;
         }
@@ -283,6 +315,8 @@
           qualifier.append(document.createTextNode(" (composer"));
           DB.appendDating(qualifier, dating);
           qualifier.append(document.createTextNode(")"));
+        } else if (suggestion.kind === "edition") {
+          qualifier.textContent = " (edition)";
         }
         const concertCount = document.createElement("span");
         concertCount.className = "search-suggestion-count";

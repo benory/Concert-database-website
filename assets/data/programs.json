@@ -17,7 +17,7 @@
     "standardized_work_name": "Der Wald hat sich entlaubet",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "source_id": "Lochheimer Liederbuch (um 1400)",
+    "source_id": "SRC:Berlin_40613",
     "work_key": "der wald hat sich entlaubet::com anonymous"
   },
   {
@@ -504,6 +504,16 @@
     "piece_id": "CON:1914_12_13a_p01",
     "concert_id": "CON:1914_12_13a",
     "order": 1,
+    "work_name": "O bone Jesu",
+    "standardized_work_name": "O bone Jesu",
+    "composer_name": "Palestrina",
+    "composer_id": "COM:Giovanni_Pierluigi_da_Palestrina",
+    "work_key": "o bone jesu::com giovanni pierluigi da palestrina"
+  },
+  {
+    "piece_id": "CON:1914_12_13a_p01",
+    "concert_id": "CON:1914_12_13a",
+    "order": 1,
     "work_name": "Ave Maria",
     "standardized_work_name": "Ave Maria",
     "composer_name": "Arcadelt",
@@ -519,16 +529,6 @@
     "composer_name": "Ingegneri",
     "composer_id": "COM:MarcAntonio_Ingegneri",
     "work_key": "ecce quomodo moritur justus::com marcantonio ingegneri"
-  },
-  {
-    "piece_id": "CON:1914_12_13a_p01",
-    "concert_id": "CON:1914_12_13a",
-    "order": 1,
-    "work_name": "O bone Jesu",
-    "standardized_work_name": "O bone Jesu",
-    "composer_name": "Palestrina",
-    "composer_id": "COM:Giovanni_Pierluigi_da_Palestrina",
-    "work_key": "o bone jesu::com giovanni pierluigi da palestrina"
   },
   {
     "piece_id": "CON:1915_11_17a_p01",
@@ -661,7 +661,7 @@
     "standardized_work_name": "In te Domine speravi",
     "composer_name": "Waclaw Szamotulski",
     "composer_id": "COM:Waclaw_z_Szamotul",
-    "source_id": "Nuremberg edition (1554)",
+    "source_id": "SRC:Berg_1554a",
     "work_key": "in te domine speravi::com waclaw z szamotul"
   },
   {
@@ -672,7 +672,7 @@
     "standardized_work_name": "In monte oliveti",
     "composer_name": "Nicolas Zielenski",
     "composer_id": "COM:Mikolaj_Zielenski",
-    "source_id": "Venice edition (1611)",
+    "source_id": "SRC:Zielenski_1611a",
     "work_key": "in monte oliveti::com mikolaj zielenski"
   },
   {
@@ -683,7 +683,7 @@
     "standardized_work_name": "Per signum crucis",
     "composer_name": "Nicolas Zielenski",
     "composer_id": "COM:Mikolaj_Zielenski",
-    "source_id": "Venice edition (1611)",
+    "source_id": "SRC:Zielenski_1611a",
     "work_key": "per signum crucis::com mikolaj zielenski"
   },
   {
@@ -793,7 +793,7 @@
     "standardized_work_name": "Agnus Dei de la messe Mente tota",
     "composer_name": "Fevim",
     "composer_id": "COM:Antoine_de_Fevin",
-    "edition": "Les Maitres musiciens de la Renaissance française, ed. Henry Expert",
+    "edition": "EDN:Expert_1899",
     "work_key": "agnus dei de la messe mente tota::com antoine de fevin"
   },
   {
@@ -826,7 +826,7 @@
     "standardized_work_name": "O Seigneur loue sera, psaume LXXV",
     "composer_name": "Goudimel",
     "composer_id": "COM:Claude_Goudimel",
-    "edition": "Les Maitres musiciens de la Renaissance française, ed. Henry Expert",
+    "edition": "EDN:Goudimel_1895",
     "work_key": "o seigneur loue sera psaume lxxv::com claude goudimel"
   },
   {
@@ -837,7 +837,7 @@
     "standardized_work_name": "D'où vient celà, psaume X",
     "composer_name": "Goudimel",
     "composer_id": "COM:Claude_Goudimel",
-    "edition": "Les Maitres musiciens de la Renaissance française, ed. Henry Expert",
+    "edition": "EDN:Goudimel_1895",
     "work_key": "d ou vient cela psaume x::com claude goudimel"
   },
   {
@@ -848,7 +848,7 @@
     "standardized_work_name": "L'aultre jour",
     "composer_name": "Consilium",
     "composer_id": "COM:Jean_Conseil",
-    "edition": "Les Maitres musiciens de la Renaissance française, ed. Henry Expert",
+    "edition": "EDN:Expert_1897",
     "work_key": "l aultre jour::com jean conseil"
   },
   {
@@ -859,7 +859,7 @@
     "standardized_work_name": "En entrant en un giradin",
     "composer_name": "Claudin de Sermisy",
     "composer_id": "COM:Claudin_de_Sermisy",
-    "edition": "Les Maitres musiciens de la Renaissance française, ed. Henry Expert",
+    "edition": "EDN:Expert_1897",
     "work_key": "en entrant en un giradin::com claudin de sermisy"
   },
   {
@@ -870,7 +870,7 @@
     "standardized_work_name": "Réveillez-vous – Le chant des oyseaux",
     "composer_name": "C. Janequin",
     "composer_id": "COM:Clement_Janequin",
-    "edition": "Les Maitres musiciens de la Renaissance française, ed. Henry Expert",
+    "edition": "EDN:Janequin_1898",
     "work_key": "reveillez vous le chant des oyseaux::com clement janequin"
   },
   {
@@ -947,7 +947,7 @@
     "standardized_work_name": "Dokąd mnie chcesz pomnieć",
     "composer_name": "Mikołaj Gomółka",
     "composer_id": "COM:Mikolaj_Gomolka",
-    "source_id": "Krakow print (1580)",
+    "source_id": "SRC:Gomolka_1580a",
     "edition": "oprac. Józef Reiss",
     "work_key": "dokad mnie chcesz pomniec::com mikolaj gomolka"
   },
@@ -971,7 +971,7 @@
     "standardized_work_name": "Per signum crucis",
     "composer_name": "Mikołaj Zieleński",
     "composer_id": "COM:Mikolaj_Zielenski",
-    "source_id": "Communiones totius anni (Venice, 1611)",
+    "source_id": "SRC:Zielenski_1611a",
     "edition": "oprac. ks. Józef Surzyński",
     "work_key": "per signum crucis::com mikolaj zielenski"
   },
@@ -1291,6 +1291,261 @@
     "work_key": "missa quinque vocum de doloribus kyrie et gloria::com pierre de la rue"
   },
   {
+    "piece_id": "CON:1922_09_24a_p01",
+    "concert_id": "CON:1922_09_24a",
+    "order": 1,
+    "work_name": "Respice Domine",
+    "standardized_work_name": "Respice Domine",
+    "composer_name": "Anonymous",
+    "composer_id": "COM:Anonymous",
+    "edition": "vatikanische Ausgabe des Graduals",
+    "work_key": "respice domine::com anonymous"
+  },
+  {
+    "piece_id": "CON:1922_09_24a_p02",
+    "concert_id": "CON:1922_09_24a",
+    "order": 2,
+    "work_name": "Christus factus est pro nobis obediens usque ad mortem",
+    "standardized_work_name": "Christus factus est pro nobis obediens usque ad mortem",
+    "composer_name": "Anonymous",
+    "composer_id": "COM:Anonymous",
+    "edition": "vatikanische Ausgabe des Graduals",
+    "work_key": "christus factus est pro nobis obediens usque ad mortem::com anonymous"
+  },
+  {
+    "piece_id": "CON:1922_09_24a_p03",
+    "concert_id": "CON:1922_09_24a",
+    "order": 3,
+    "work_name": "Veni sancte Spiritus",
+    "standardized_work_name": "Veni sancte Spiritus",
+    "composer_name": "Anonymous",
+    "composer_id": "COM:Anonymous",
+    "edition": "vatikanische Ausgabe des Graduals",
+    "work_key": "veni sancte spiritus::com anonymous"
+  },
+  {
+    "piece_id": "CON:1922_09_24a_p04",
+    "concert_id": "CON:1922_09_24a",
+    "order": 4,
+    "work_name": "Salve regina",
+    "standardized_work_name": "Salve regina",
+    "composer_name": "Anonymous",
+    "composer_id": "COM:Anonymous",
+    "edition": "vatikanische Ausgabe des Antiphonars",
+    "work_key": "salve regina::com anonymous"
+  },
+  {
+    "piece_id": "CON:1922_09_24a_p05",
+    "concert_id": "CON:1922_09_24a",
+    "order": 5,
+    "work_name": "Alma redemptoris",
+    "standardized_work_name": "Alma redemptoris",
+    "composer_name": "Anonymous",
+    "composer_id": "COM:Anonymous",
+    "edition": "vatikanische Ausgabe des Antiphonars",
+    "work_key": "alma redemptoris::com anonymous"
+  },
+  {
+    "piece_id": "CON:1922_09_25a_p01",
+    "concert_id": "CON:1922_09_25a",
+    "order": 1,
+    "work_name": "Alleluya Pascha nostrum immolatus est Christus, with Gaudeat and Radix",
+    "standardized_work_name": "Alleluya Pascha nostrum immolatus est Christus, with Gaudeat and Radix",
+    "composer_name": "Leonin; Perotin",
+    "composer_id": "COM:Leonin; COM:Perotin",
+    "work_key": "alleluya pascha nostrum immolatus est christus with gaudeat and radix::com leonin com perotin"
+  },
+  {
+    "piece_id": "CON:1922_09_25a_p02",
+    "concert_id": "CON:1922_09_25a",
+    "order": 2,
+    "work_name": "Homo luge / Homo miserabilis / Brumans est mors",
+    "standardized_work_name": "Homo luge / Homo miserabilis / Brumans est mors",
+    "composer_name": "Anonymous",
+    "composer_id": "COM:Anonymous",
+    "source_id": "SRC:Darmstadt_3471",
+    "work_key": "homo luge homo miserabilis brumans est mors::com anonymous"
+  },
+  {
+    "piece_id": "CON:1922_09_25a_p03",
+    "concert_id": "CON:1922_09_25a",
+    "order": 3,
+    "work_name": "Kyrie",
+    "standardized_work_name": "Kyrie",
+    "composer_name": "Machaut",
+    "composer_id": "COM:Guillaume_de_Machaut",
+    "work_key": "kyrie::com guillaume de machaut"
+  },
+  {
+    "piece_id": "CON:1922_09_25a_p04",
+    "concert_id": "CON:1922_09_25a",
+    "order": 4,
+    "work_name": "Alma redemptoris",
+    "standardized_work_name": "Alma redemptoris",
+    "composer_name": "Dufay",
+    "composer_id": "COM:Guillaume_Du_Fay",
+    "source_id": "SRC:Trent_1379",
+    "edition": "EDN:Ficker_Orel_1920",
+    "edition_pages": "p. 19",
+    "work_key": "alma redemptoris::com guillaume du fay"
+  },
+  {
+    "piece_id": "CON:1922_09_25a_p05",
+    "concert_id": "CON:1922_09_25a",
+    "order": 5,
+    "work_name": "Salve regina",
+    "standardized_work_name": "Salve regina",
+    "composer_name": "Dufay",
+    "composer_id": "COM:Guillaume_Du_Fay",
+    "source_id": "SRC:Trent_1376",
+    "edition": "EDN:Ficker_Orel_1920",
+    "edition_pages": "p. 178",
+    "work_key": "salve regina::com guillaume du fay"
+  },
+  {
+    "piece_id": "CON:1922_09_26a_p01",
+    "concert_id": "CON:1922_09_26a",
+    "order": 1,
+    "work_name": "Jolietement mi tient li mal d'amer / Ja ne m'en departirai d'amer / Au cuer ai un mal",
+    "standardized_work_name": "Jolietement mi tient li mal d'amer / Ja ne m'en departirai d'amer / Au cuer ai un mal",
+    "composer_name": "Anonymous",
+    "composer_id": "COM:Anonymous",
+    "edition": "EDN:Aubry_1908",
+    "edition_pages": "No. 53",
+    "work_key": "jolietement mi tient li mal d amer ja ne m en departirai d amer au cuer ai un mal::com anonymous"
+  },
+  {
+    "piece_id": "CON:1922_09_26a_p02",
+    "concert_id": "CON:1922_09_26a",
+    "order": 2,
+    "work_name": "Nu alerst lebe ich mir werde",
+    "standardized_work_name": "Nu alerst lebe ich mir werde",
+    "composer_name": "Walther von der Vogelweide",
+    "composer_id": "COM:Walther_von_der_Vogelweide",
+    "work_key": "nu alerst lebe ich mir werde::com walther von der vogelweide"
+  },
+  {
+    "piece_id": "CON:1922_09_26a_p03",
+    "concert_id": "CON:1922_09_26a",
+    "order": 3,
+    "work_name": "2. Estampie royal",
+    "standardized_work_name": "2. Estampie royal",
+    "composer_name": "Anonymous",
+    "composer_id": "COM:Anonymous",
+    "source_id": "SRC:Paris_844",
+    "edition": "EDN:Aubry_1907",
+    "work_key": "2 estampie royal::com anonymous"
+  },
+  {
+    "piece_id": "CON:1922_09_26a_p04",
+    "concert_id": "CON:1922_09_26a",
+    "order": 4,
+    "work_name": "1. Danse",
+    "standardized_work_name": "1. Danse",
+    "composer_name": "Anonymous",
+    "composer_id": "COM:Anonymous",
+    "source_id": "SRC:Paris_844",
+    "edition": "EDN:Aubry_1907",
+    "work_key": "1 danse::com anonymous"
+  },
+  {
+    "piece_id": "CON:1922_09_26a_p05",
+    "concert_id": "CON:1922_09_26a",
+    "order": 5,
+    "work_name": "In seculum viellatoris",
+    "standardized_work_name": "In seculum viellatoris",
+    "composer_name": "Anonymous",
+    "composer_id": "COM:Anonymous",
+    "source_id": "SRC:Bamberg_115",
+    "edition": "EDN:Aubry_1908",
+    "edition_pages": "No. 105",
+    "work_key": "in seculum viellatoris::com anonymous"
+  },
+  {
+    "piece_id": "CON:1922_09_26a_p06",
+    "concert_id": "CON:1922_09_26a",
+    "order": 6,
+    "work_name": "Geistliche Symphonia",
+    "standardized_work_name": "Geistliche Symphonia",
+    "composer_name": "Anonymous",
+    "composer_id": "COM:Anonymous",
+    "work_key": "geistliche symphonia::com anonymous"
+  },
+  {
+    "piece_id": "CON:1922_09_26a_p07",
+    "concert_id": "CON:1922_09_26a",
+    "order": 7,
+    "work_name": "Lamento di Tristano",
+    "standardized_work_name": "Lamento di Tristano",
+    "composer_name": "Anonymous",
+    "composer_id": "COM:Anonymous",
+    "source_id": "SRC:London_29987",
+    "work_key": "lamento di tristano::com anonymous"
+  },
+  {
+    "piece_id": "CON:1922_09_26a_p08",
+    "concert_id": "CON:1922_09_26a",
+    "order": 8,
+    "work_name": "Gram pianto agli occhi",
+    "standardized_work_name": "Gram pianto agli occhi",
+    "composer_name": "Francesco Landini",
+    "composer_id": "COM:Francesco_Landini",
+    "work_key": "gram pianto agli occhi::com francesco landini"
+  },
+  {
+    "piece_id": "CON:1922_09_26a_p09",
+    "concert_id": "CON:1922_09_26a",
+    "order": 9,
+    "work_name": "Der Wald hat sich entlaubet",
+    "standardized_work_name": "Der Wald hat sich entlaubet",
+    "composer_name": "Anonymous",
+    "composer_id": "COM:Anonymous",
+    "source_id": "SRC:Berlin_40613",
+    "work_key": "der wald hat sich entlaubet::com anonymous"
+  },
+  {
+    "piece_id": "CON:1922_09_26a_p10",
+    "concert_id": "CON:1922_09_26a",
+    "order": 10,
+    "work_name": "Se j'eusse un seul jour d'esperance",
+    "standardized_work_name": "Se j'eusse un seul jour d'esperance",
+    "composer_name": "Binchois",
+    "composer_id": "COM:Gilles_Binchois",
+    "work_key": "se j eusse un seul jour d esperance::com gilles binchois"
+  },
+  {
+    "piece_id": "CON:1922_09_26a_p11",
+    "concert_id": "CON:1922_09_26a",
+    "order": 11,
+    "work_name": "Le jour s'endort",
+    "standardized_work_name": "Le jour s'endort",
+    "composer_name": "Dufay",
+    "composer_id": "COM:Guillaume_Du_Fay",
+    "work_key": "le jour s endort::com guillaume du fay"
+  },
+  {
+    "piece_id": "CON:1922_09_26a_p12",
+    "concert_id": "CON:1922_09_26a",
+    "order": 12,
+    "work_name": "De plus en plus se renouvelle",
+    "standardized_work_name": "De plus en plus se renouvelle",
+    "composer_name": "Binchois",
+    "composer_id": "COM:Gilles_Binchois",
+    "edition": "EDN:Stainer_1898",
+    "edition_pages": "p. 80",
+    "work_key": "de plus en plus se renouvelle::com gilles binchois"
+  },
+  {
+    "piece_id": "CON:1922_09_26a_p13",
+    "concert_id": "CON:1922_09_26a",
+    "order": 13,
+    "work_name": "Adieu, mon amoureuse joye",
+    "standardized_work_name": "Adieu, mon amoureuse joye",
+    "composer_name": "Binchois",
+    "composer_id": "COM:Gilles_Binchois",
+    "work_key": "adieu mon amoureuse joye::com gilles binchois"
+  },
+  {
     "piece_id": "CON:1923_03_04a_p01",
     "concert_id": "CON:1923_03_04a",
     "order": 1,
@@ -1511,7 +1766,7 @@
     "composer_name": "Leoninus und Perotinus Magnus",
     "composer_id": "COM:Leonin; COM:Perotin",
     "source_id": "SRC:Wolfenbuttel_628; SRC:Wolfenbuttel_1099; SRC:Florence_29",
-    "edition": "Fr. Ludwig, Zeitschrift für Musikwissenschaft, Jahrgang 5 (Leipzig, 1923)",
+    "edition": "EDN:Ludwig_1923b",
     "edition_pages": "S. 447 bis 457",
     "work_key": "alleluja pascha nostrum::com leonin com perotin"
   },
@@ -1564,7 +1819,7 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Montpellier_196",
     "folios": "fol. 249v",
-    "edition": "E. de Coussemaker, L'art harmonique aux XIIe et XIIIe siècles (Paris, 1865)",
+    "edition": "EDN:Coussemaker_1865",
     "edition_pages": "Beispiel Nr. 32",
     "work_key": "li doz termines m agree::com anonymous"
   },
@@ -1576,7 +1831,7 @@
     "standardized_work_name": "Fis, Maris, de vostre amour",
     "composer_name": "Adam de la Halle",
     "composer_id": "COM:Adam_de_la_Halle",
-    "edition": "E. de Coussemaker, Oeuvres complètes du trouvère Adam de la Halle (Paris, 1872); Friedrich Gennrich, Rondeaux, Virelais und Balladen, Bd. 1 (Dresden, 1921)",
+    "edition": "EDN:Coussemaker_1872",
     "edition_pages": "S. 217; Nr. 71",
     "work_key": "fis maris de vostre amour::com adam de la halle"
   },
@@ -1588,7 +1843,7 @@
     "standardized_work_name": "A Dieu commant amouretes",
     "composer_name": "Adam de la Halle",
     "composer_id": "COM:Adam_de_la_Halle",
-    "edition": "E. de Coussemaker, Oeuvres complètes du trouvère Adam de la Halle (Paris, 1872); Friedrich Gennrich, Rondeaux, Virelais und Balladen, Bd. 1 (Dresden, 1921)",
+    "edition": "EDN:Coussemaker_1872",
     "edition_pages": "S. 215; Nr. 70",
     "work_key": "a dieu commant amouretes::com adam de la halle"
   },
@@ -1602,7 +1857,7 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
     "folios": "fol. 3v",
-    "edition": "Pierre Aubry, Cent Motets du XIIIe siècle (Paris, 1908)",
+    "edition": "EDN:Aubry_1908",
     "edition_pages": "Nr. 5",
     "work_key": "alma redemptoris mater::com anonymous"
   },
@@ -1616,7 +1871,7 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
     "folios": "fols. 48v–49r",
-    "edition": "Pierre Aubry, Cent Motets du XIIIe siècle (Paris, 1908)",
+    "edition": "EDN:Aubry_1908",
     "edition_pages": "Nr. 75",
     "work_key": "o maria maris stella::com anonymous"
   },
@@ -1630,7 +1885,7 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Montpellier_196; SRC:Bamberg_115",
     "folios": "fol. 277v; fols. 31v–32r",
-    "edition": "E. de Coussemaker, L'art harmonique aux XIIe et XIIIe siècles (Paris, 1865); Pierre Aubry, Cent Motets du XIIIe siècle (Paris, 1908)",
+    "edition": "EDN:Coussemaker_1865",
     "edition_pages": "Nr. 39; Nr. 52",
     "work_key": "je me cuidoie tenir::com anonymous"
   },
@@ -1644,7 +1899,7 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Montpellier_196",
     "folios": "fol. 146v",
-    "edition": "Joseph Müller-Blattau, Grundzüge einer Geschichte der Fuge (Königsberg, 1923)",
+    "edition": "EDN:Muller-Blattau_1923",
     "edition_pages": "Anhang, Nr. III",
     "work_key": "riens ne puet plus doumagier::com anonymous"
   },
@@ -1658,7 +1913,7 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
     "folios": "fols. 31v–32r",
-    "edition": "Pierre Aubry, Cent Motets du XIIIe siècle (Paris, 1908)",
+    "edition": "EDN:Aubry_1908",
     "edition_pages": "Nr. 53",
     "work_key": "je ne m en departirai d amer::com anonymous"
   },
@@ -1671,7 +1926,7 @@
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
-    "edition": "Pierre Aubry, Cent Motets du XIIIe siècle (Paris, 1908)",
+    "edition": "EDN:Aubry_1908",
     "edition_pages": "Nr. 37",
     "work_key": "homo miserabilis tu nunquam es stabilis::com anonymous"
   },
@@ -1696,7 +1951,7 @@
     "composer_name": "Gratiosus de Padua",
     "composer_id": "COM:Grazioso_da_Padua",
     "source_id": "SRC:Padua_684",
-    "edition": "Johannes Wolf, Geschichte der Mensural-Notation von 1250 bis 1460, Teil II und III (Leipzig, 1904)",
+    "edition": "EDN:Wolf_1904",
     "edition_pages": "Nr. 62",
     "work_key": "sanctus::com grazioso da padua"
   },
@@ -1722,7 +1977,7 @@
     "composer_name": "Lionel Power",
     "composer_id": "COM:Leonel_Power",
     "source_id": "SRC:London_57950",
-    "edition": "W. Barclay Squire, Sammelbände der Internationalen Musikgesellschaft, Jahrgang 2 (Leipzig, 1901)",
+    "edition": "EDN:Squire_1901b",
     "edition_pages": "S. 378 f.",
     "work_key": "ave regina coelorum::com leonel power"
   },
@@ -1815,7 +2070,7 @@
     "standardized_work_name": "Reis glorios, verais lums e clartatz",
     "composer_name": "Guiraut de Bornelh",
     "composer_id": "COM:Giraut_de_Bornelh",
-    "edition": "P. Aubry, Trouvères et Troubadours (Paris, 1909)",
+    "edition": "EDN:Aubry_1909",
     "edition_pages": "S. 87 f.",
     "work_key": "reis glorios verais lums e clartatz::com giraut de bornelh"
   },
@@ -1827,7 +2082,7 @@
     "standardized_work_name": "Kalenda maya",
     "composer_name": "Rambaut de Vaqueiras",
     "composer_id": "COM:Rambaut_de_Vaquerias",
-    "edition": "P. Aubry, Trouvères et Troubadours (Paris, 1909)",
+    "edition": "EDN:Aubry_1909",
     "edition_pages": "S. 56 f.",
     "work_key": "kalenda maya::com rambaut de vaquerias"
   },
@@ -1852,7 +2107,7 @@
     "standardized_work_name": "Ma viele vieler veut un biau son",
     "composer_name": "Gautier de Coinci",
     "composer_id": "COM:Gautier_de_Coincy",
-    "edition": "P. Aubry, Trouvères et Troubadours (Paris, 1909)",
+    "edition": "EDN:Aubry_1909",
     "edition_pages": "S. 114 f.",
     "work_key": "ma viele vieler veut un biau son::com gautier de coincy"
   },
@@ -1865,8 +2120,8 @@
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
     "source_id": "Handschriften Montpellier und Bamberg",
-    "edition": "Fr. Gennrich, Rondeaux, Virelais und Balladen, Bd. 1",
-    "edition_pages": "Nr. 56",
+    "edition": "EDN:Gennrich_1921",
+    "edition_pages": "no. 56",
     "work_key": "iolietement mi tient li mal d amer::com anonymous"
   },
   {
@@ -1878,8 +2133,8 @@
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
     "source_id": "Handschriften Montpellier und Bamberg",
-    "edition": "Fr. Gennrich, Rondeaux, Virelais und Balladen, Bd. 1",
-    "edition_pages": "Nr. 55",
+    "edition": "EDN:Gennrich_1921",
+    "edition_pages": "no. 55",
     "work_key": "bele ysabelot m a mort::com anonymous"
   },
   {
@@ -1958,7 +2213,7 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:London_29987",
     "folios": "fol. 63r",
-    "edition": "Johannes Wolf, Archiv für Musikwissenschaft, Jahrgang 1 (Leipzig, 1918)",
+    "edition": "EDN:Wolf_1918",
     "edition_pages": "S. 41, Nr. 13",
     "work_key": "ductia lamento di tristano mit rotta::com anonymous"
   },
@@ -1972,7 +2227,7 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:London_29987",
     "folios": "fol. 62r",
-    "edition": "Johannes Wolf, Archiv für Musikwissenschaft, Jahrgang 1 (Leipzig, 1918)",
+    "edition": "EDN:Wolf_1918",
     "edition_pages": "S. 39 f., Nr. 11",
     "work_key": "saltarello::com anonymous"
   },
@@ -1986,7 +2241,7 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Paris_844",
     "folios": "fol. 5r",
-    "edition": "P. Aubry, Estampies et danses royales (Paris, 1907)",
+    "edition": "EDN:Aubry_1907",
     "edition_pages": "S. 14",
     "work_key": "danse royal::com anonymous"
   },
@@ -2000,7 +2255,7 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Paris_844",
     "folios": "fols. 103v–104r",
-    "edition": "P. Aubry, Estampies et danses royales (Paris, 1907)",
+    "edition": "EDN:Aubry_1907",
     "edition_pages": "S. 15 f.",
     "work_key": "estampie royal::com anonymous"
   },
@@ -2014,7 +2269,7 @@
     "composer_id": "COM:Piero",
     "source_id": "SRC:Florence_26",
     "folios": "fol. 93r",
-    "edition": "Joh. Wolf, Geschichte der Mensuralnotation",
+    "edition": "EDN:Wolf_1904",
     "edition_pages": "Nr. 56",
     "work_key": "con bracchi assai e molti sparveri::com piero"
   },
@@ -2028,7 +2283,7 @@
     "composer_id": "COM:Francesco_Landini",
     "source_id": "SRC:Florence_87",
     "folios": "fol. 143r",
-    "edition": "Joh. Wolf, Geschichte der Mensuralnotation",
+    "edition": "EDN:Wolf_1904",
     "edition_pages": "Nr. 52",
     "work_key": "per la mie dolce piaga::com francesco landini"
   },
@@ -2080,9 +2335,9 @@
     "standardized_work_name": "Plains de pluors et gemissemens",
     "composer_name": "Gilles Binchois",
     "composer_id": "COM:Gilles_Binchois",
-    "source_id": "Handschriften Oxford und Escorial",
+    "source_id": "SRC:Oxford_213; SRC:Escorial_VIII24",
     "folios": "fol. 66r; fol. 16v",
-    "edition": "Stainer, Dufay and his contemporaries (London, 1898); Kopie des musikwissenschaftlichen Seminars der Universität Freiburg i. Br.",
+    "edition": "EDN:Stainer_1898",
     "edition_pages": "S. 77 ff.",
     "work_key": "plains de pluors et gemissemens::com gilles binchois"
   },
@@ -2094,7 +2349,7 @@
     "standardized_work_name": "Adieu, adieu, mon joileux souvenir",
     "composer_name": "Gilles Binchois",
     "composer_id": "COM:Gilles_Binchois",
-    "source_id": "Handschriften Escorial; Oxford; SRC:Vatican_1411; SRC:Escorial_IVa24",
+    "source_id": "Handschriften Escorial; SRC:Oxford_213; SRC:Vatican_1411; SRC:Escorial_IVa24",
     "folios": "fol. 27v; fol. 56v; no. 3; fol. 5v",
     "edition": "Kopien des musikwissenschaftlichen Seminars der Universität Freiburg i. Br.; Stainer, Dufay and his contemporaries (London, 1898)",
     "edition_pages": "S. 44 ff.",
@@ -2122,7 +2377,7 @@
     "standardized_work_name": "Adieu, m'amour et ma maitresse",
     "composer_name": "Gilles Binchois",
     "composer_id": "COM:Gilles_Binchois",
-    "source_id": "Handschriften Oxford; SRC:Paris_4379",
+    "source_id": "SRC:Oxford_213; SRC:Paris_4379",
     "folios": "fol. 86v; fol. 59r",
     "edition": "Kopien des musikwissenschaftlichen Seminars der Universität Freiburg i. Br.",
     "work_key": "adieu m amour et ma maitresse::com gilles binchois"
@@ -2466,7 +2721,7 @@
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
-    "edition": "Pierre Aubry, Cent Motets du XIIIe siècle (Paris, 1908)",
+    "edition": "EDN:Aubry_1908",
     "edition_pages": "No. 5",
     "work_key": "alma redemptoris mater::com anonymous"
   },
@@ -2479,7 +2734,7 @@
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
-    "edition": "Pierre Aubry, Cent Motets du XIIIe siècle (Paris, 1908)",
+    "edition": "EDN:Aubry_1908",
     "edition_pages": "No. 75",
     "work_key": "o maria maris stella::com anonymous"
   },
@@ -2925,7 +3180,7 @@
     "standardized_work_name": "Kyrie und Agnus aus der Missa super Benedicta",
     "composer_name": "Adriaen Willaert",
     "composer_id": "COM:Adrian_Willaert",
-    "edition": "Averkamp",
+    "edition": "EDN:Willaert_1915",
     "work_key": "kyrie und agnus aus der missa super benedicta::com adrian willaert"
   },
   {
@@ -3117,7 +3372,7 @@
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
-    "edition": "Pierre Aubry, Cent Motets du 13e siècle (Paris, 1908)",
+    "edition": "EDN:Aubry_1908",
     "work_key": "deus in adjutorium::com anonymous"
   },
   {
@@ -3129,7 +3384,7 @@
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
-    "edition": "Pierre Aubry, Cent Motets du 13e siècle (Paris, 1908)",
+    "edition": "EDN:Aubry_1908",
     "work_key": "homo luge homo miserabilis brumans est mors::com anonymous"
   },
   {
@@ -3141,7 +3396,7 @@
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
-    "edition": "Pierre Aubry, Cent Motets du 13e siècle (Paris, 1908)",
+    "edition": "EDN:Aubry_1908",
     "work_key": "entre copin je me cuidoie bele ysabelot::com anonymous"
   },
   {
@@ -3163,7 +3418,7 @@
     "composer_name": "Guillaume de Machaut",
     "composer_id": "COM:Guillaume_de_Machaut",
     "source_id": "SRC:Paris_22545-46",
-    "edition": "Johannes Wolf, Geschichte der Mensuralnotation von 1250–1460, III (Leipzig, 1904)",
+    "edition": "EDN:Wolf_1904",
     "work_key": "quant en moy vint premierement::com guillaume de machaut"
   },
   {
@@ -3199,7 +3454,7 @@
     "composer_name": "Leonellus",
     "composer_id": "COM:Leonel_Power",
     "source_id": "SRC:London_57950",
-    "edition": "W. Barclay Squire, Sammelbände der Internationalen Musikgesellschaft, II",
+    "edition": "EDN:Squire_1901b",
     "edition_pages": "378 f.",
     "work_key": "ave regina coelorum::com leonel power"
   },
@@ -3226,7 +3481,7 @@
     "composer_name": "Guillaume Dufay",
     "composer_id": "COM:Guillaume_Du_Fay",
     "source_id": "SRC:Oxford_213",
-    "edition": "Sir John Stainer, Dufay and his Contemporaries (London, 1898)",
+    "edition": "EDN:Stainer_1898",
     "edition_pages": "118 f.",
     "work_key": "mon cuer me fait::com guillaume du fay"
   },
@@ -3497,7 +3752,7 @@
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
-    "edition": "P. Aubry, Cent Motets",
+    "edition": "EDN:Aubry_1908",
     "work_key": "deus in adjutorium::com anonymous"
   },
   {
@@ -3509,7 +3764,7 @@
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
-    "edition": "P. Aubry, Cent Motets",
+    "edition": "EDN:Aubry_1908",
     "work_key": "styrps regia armonizans cantica amen::com anonymous"
   },
   {
@@ -3521,7 +3776,7 @@
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
-    "edition": "P. Aubry, Cent Motets",
+    "edition": "EDN:Aubry_1908",
     "work_key": "entre copin je me cudoie bele ysabelot::com anonymous"
   },
   {
@@ -3544,7 +3799,7 @@
     "composer_name": "Leonellus",
     "composer_id": "COM:Leonel_Power",
     "source_id": "SRC:London_57950",
-    "edition": "W. Barclay Squire",
+    "edition": "EDN:Squire_1901b",
     "work_key": "ave regina::com leonel power"
   },
   {
@@ -3604,7 +3859,7 @@
     "composer_name": "Guillaume Dufay",
     "composer_id": "COM:Guillaume_Du_Fay",
     "source_id": "SRC:Oxford_213",
-    "edition": "Stainer",
+    "edition": "EDN:Stainer_1898",
     "work_key": "mon cuer me fait::com guillaume du fay"
   },
   {
@@ -3640,7 +3895,7 @@
     "composer_name": "Anonym",
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Oxford_213",
-    "edition": "Stainer",
+    "edition": "EDN:Stainer_1898",
     "work_key": "der tag der ist so freudenreich::com anonymous"
   },
   {
@@ -3664,7 +3919,7 @@
     "composer_name": "Adriaen Willaert",
     "composer_id": "COM:Adrian_Willaert",
     "source_id": "SRC:sHertogenbosch_153",
-    "edition": "Averkamp",
+    "edition": "EDN:Willaert_1915",
     "work_key": "agnus dei aus der missa super benedicta::com adrian willaert"
   },
   {
@@ -4146,7 +4401,7 @@
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
-    "edition": "Pierre Aubry, Cent motets du 13e siècle",
+    "edition": "EDN:Aubry_1908",
     "work_key": "chanconnete a la cheminee veritatem::com anonymous"
   },
   {
@@ -4158,7 +4413,7 @@
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
-    "edition": "Pierre Aubry, Cent motets du 13e siècle",
+    "edition": "EDN:Aubry_1908",
     "work_key": "entre copin je me cudoie bele ysabelot::com anonymous"
   },
   {
@@ -4170,7 +4425,7 @@
     "composer_name": "Guillaume de Machaut",
     "composer_id": "COM:Guillaume_de_Machaut",
     "source_id": "SRC:Paris_22545-46",
-    "edition": "Johannes Wolf, Geschichte der Mensuralnotation, Band 2 and 3",
+    "edition": "EDN:Wolf_1904",
     "work_key": "s amours ne fait::com guillaume de machaut"
   },
   {
@@ -4182,7 +4437,7 @@
     "composer_name": "Guillaume de Machaut",
     "composer_id": "COM:Guillaume_de_Machaut",
     "source_id": "SRC:Oxford_213",
-    "edition": "Johannes Wolf, Geschichte der Mensuralnotation, Band 2 and 3",
+    "edition": "EDN:Wolf_1904",
     "work_key": "credo aus der messe::com guillaume de machaut"
   },
   {
@@ -4194,7 +4449,7 @@
     "composer_name": "Guillaume Dufay",
     "composer_id": "COM:Guillaume_Du_Fay",
     "source_id": "SRC:Escorial_IVa24",
-    "edition": "Stainer 1898",
+    "edition": "EDN:Stainer_1898",
     "work_key": "mon cuer me fait::com guillaume du fay"
   },
   {
@@ -4266,7 +4521,7 @@
     "standardized_work_name": "Agnus Dei aus der Missa super Benedicta",
     "composer_name": "Adriaen Willaert",
     "composer_id": "COM:Adrian_Willaert",
-    "edition": "Averkamp 1915",
+    "edition": "EDN:Willaert_1915",
     "work_key": "agnus dei aus der missa super benedicta::com adrian willaert"
   },
   {
@@ -4402,7 +4657,7 @@
     "composer_name": "Magister Leoninus",
     "composer_id": "COM:Leonin",
     "source_id": "SRC:Wolfenbuttel_628",
-    "edition": "Fr. Ludwig, Zeitschrift für Musikwissenschaft V",
+    "edition": "EDN:Ludwig_1923b",
     "edition_pages": "448 ff.",
     "work_key": "alleluya pascha::com leonin"
   },
@@ -4415,7 +4670,7 @@
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
-    "edition": "P. Aubry, Cent motets du 13e siècle (Paris, 1908)",
+    "edition": "EDN:Aubry_1908",
     "work_key": "chanconnete a la cheminee veritatem::com anonymous"
   },
   {
@@ -4427,7 +4682,7 @@
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
-    "edition": "P. Aubry, Cent motets du 13e siècle (Paris, 1908)",
+    "edition": "EDN:Aubry_1908",
     "work_key": "entre copin je me cuidoie bele ysabelot::com anonymous"
   },
   {
@@ -4438,7 +4693,7 @@
     "standardized_work_name": "S'amours ne fait",
     "composer_name": "Guillaume de Machaut",
     "composer_id": "COM:Guillaume_de_Machaut",
-    "edition": "G. de Machaut, Musikalische Werke I, herausgegeben von Fr. Ludwig (Leipzig, 1926)",
+    "edition": "EDN:Machaut_1926",
     "work_key": "s amours ne fait::com guillaume de machaut"
   },
   {
@@ -4450,7 +4705,7 @@
     "composer_name": "Guillaume de Machaut",
     "composer_id": "COM:Guillaume_de_Machaut",
     "source_id": "SRC:Paris_22545-46",
-    "edition": "Joh. Wolf, Geschichte der Mensuralnotation von 1250–1460, Bd. 2 und 3 (Leipzig, 1904)",
+    "edition": "EDN:Wolf_1904",
     "work_key": "credo aus der messe::com guillaume de machaut"
   },
   {
@@ -4462,7 +4717,7 @@
     "composer_name": "Guillaume Dufay",
     "composer_id": "COM:Guillaume_Du_Fay",
     "source_id": "SRC:Oxford_213",
-    "edition": "Sir John Stainer, Dufay and his Contemporaries (London, 1898)",
+    "edition": "EDN:Stainer_1898",
     "work_key": "mon cuer me fait::com guillaume du fay"
   },
   {
@@ -4550,7 +4805,7 @@
     "composer_name": "Adriaen Willaert",
     "composer_id": "COM:Adrian_Willaert",
     "source_id": "SRC:sHertogenbosch_153",
-    "edition": "A. Averkamp (Amsterdam und Leipzig, 1915)",
+    "edition": "EDN:Willaert_1915",
     "work_key": "agnus dei aus der missa super benedicta::com adrian willaert"
   },
   {
@@ -4937,7 +5192,7 @@
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
     "source_id": "Musica Enchiriadis",
-    "edition": "M. Gerbert, Scriptores I",
+    "edition": "EDN:Gerberto_1784",
     "edition_pages": "169 f.",
     "work_key": "rex caeli domine maris undisoni::com anonymous"
   },
@@ -5007,7 +5262,7 @@
     "standardized_work_name": "Or voi je bien / Eximium decus virginum",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "P. Aubry, Cent motets du 13me siècle",
+    "edition": "EDN:Aubry_1908",
     "work_key": "or voi je bien eximium decus virginum::com anonymous"
   },
   {
@@ -5018,7 +5273,7 @@
     "standardized_work_name": "Tanzstück aus England",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "J. Wolf, Archiv für Musikwissenschaft I",
+    "edition": "EDN:Wolf_1918",
     "edition_pages": "S. 19",
     "work_key": "tanzstuck aus england::com anonymous"
   },
@@ -5031,7 +5286,7 @@
     "composer_name": "Johannes de Florentia",
     "composer_id": "COM:Giovanni_da_Cascia",
     "source_id": "SRC:Florence_26; SRC:Paris_568; SRC:Paris_6771",
-    "edition": "R. Ficker (Übertragung)",
+    "edition": "Transcribed by Rudolf von Ficker",
     "work_key": "io son un pellegrin::com giovanni da cascia"
   },
   {
@@ -5042,7 +5297,7 @@
     "standardized_work_name": "Je puis trop bien ma dame comparer",
     "composer_name": "Guillaume de Machaut",
     "composer_id": "COM:Guillaume_de_Machaut",
-    "edition": "F. Ludwig, Gesamtausgabe der musikalischen Werke von G. de M.",
+    "edition": "EDN:Machaut_1926",
     "work_key": "je puis trop bien ma dame comparer::com guillaume de machaut"
   },
   {
@@ -5064,7 +5319,7 @@
     "standardized_work_name": "Rex coeli ... malis",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "M. Gerbert, Scriptores, I",
+    "edition": "EDN:Gerberto_1784",
     "edition_pages": "169 f.",
     "work_key": "rex coeli malis::com anonymous"
   },
@@ -5125,7 +5380,7 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Wolfenbuttel_628; SRC:Florence_29",
     "folios": "fol. 145v; fol. 278v",
-    "edition": "H. E. Wooldridge, The Oxford History of Music, I",
+    "edition": "EDN:Wooldridge_1901",
     "edition_pages": "253 ff.",
     "work_key": "pater noster commiserans::com anonymous"
   },
@@ -5138,7 +5393,7 @@
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
-    "edition": "Pierre Aubry, Cent motets du 13e siècle",
+    "edition": "EDN:Aubry_1908",
     "work_key": "or voi je eximium virgo::com anonymous"
   },
   {
@@ -5173,7 +5428,7 @@
     "standardized_work_name": "Je puis trop bien",
     "composer_name": "Guillaume de Machaut",
     "composer_id": "COM:Guillaume_de_Machaut",
-    "edition": "F. Ludwig, Gesamtausgabe der musikalischen Werke von G. de M.",
+    "edition": "EDN:Machaut_1926",
     "work_key": "je puis trop bien::com guillaume de machaut"
   },
   {
@@ -5207,7 +5462,7 @@
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
-    "edition": "P. Aubry, Cent Motets du XIIIe siècle",
+    "edition": "EDN:Aubry_1908",
     "edition_pages": "No. 30",
     "work_key": "psallat chorus eximie pater aptatur::com anonymous"
   },
@@ -5221,7 +5476,7 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Montpellier_196",
     "folios": "fol. 372r",
-    "edition": "P. Aubry, Cent Motets",
+    "edition": "EDN:Aubry_1908",
     "edition_pages": "III, 151",
     "work_key": "mariae assumptio salvatoris mater::com anonymous"
   },
@@ -5234,7 +5489,7 @@
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
-    "edition": "P. Aubry, Cent Motets",
+    "edition": "EDN:Aubry_1908",
     "edition_pages": "No. 105",
     "work_key": "in seculum viellatoris::com anonymous"
   },
@@ -5258,7 +5513,7 @@
     "composer_name": "anon.",
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:London_29987",
-    "edition": "J. Wolf, Archiv f. Musikwissenschaft",
+    "edition": "EDN:Wolf_1918",
     "edition_pages": "I, 24 ff.",
     "work_key": "istampita ghaetta::com anonymous"
   },
@@ -5271,7 +5526,7 @@
     "composer_name": "anon.",
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:London_29987",
-    "edition": "J. Wolf, Archiv f. Musikwissenschaft",
+    "edition": "EDN:Wolf_1918",
     "edition_pages": "I, 24 ff.",
     "work_key": "lamento di tristano::com anonymous"
   },
@@ -5284,7 +5539,7 @@
     "composer_name": "anon.",
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:London_29987",
-    "edition": "J. Wolf, Archiv f. Musikwissenschaft",
+    "edition": "EDN:Wolf_1918",
     "edition_pages": "I, 24 ff.",
     "work_key": "saltarello::com anonymous"
   },
@@ -5790,7 +6045,7 @@
     "standardized_work_name": "De toutes flours",
     "composer_name": "Guillaume de Machaut",
     "composer_id": "COM:Guillaume_de_Machaut",
-    "edition": "Friedrich Ludwig, G. d. M. Musikalische Werke",
+    "edition": "EDN:Machaut_1926",
     "edition_pages": "I",
     "work_key": "de toutes flours::com guillaume de machaut"
   },
@@ -5803,7 +6058,7 @@
     "composer_name": "Johannes de Florentia (?)",
     "composer_id": "COM:Giovanni_da_Cascia",
     "source_id": "SRC:Florence_26",
-    "edition": "Rudolf v. Ficker, arrangement",
+    "edition": "Transcribed by Rudolf von Ficker",
     "work_key": "io son un pellegrin::com giovanni da cascia"
   },
   {
@@ -7991,7 +8246,7 @@
     "standardized_work_name": "In Te Domine speravi",
     "composer_name": "Wacław ze Szamotuł",
     "composer_id": "COM:Waclaw_z_Szamotul",
-    "source_id": "Psalmorum selectorum tomus quartus, Montani et Neuberi (Nuremberg, 1554)",
+    "source_id": "SRC:Berg_1554a",
     "edition": "Polska jej dzieje i kultura (Warsaw, 1929)",
     "edition_pages": "t. 1, z. 23–24",
     "work_key": "in te domine speravi::com waclaw z szamotul"
@@ -8017,7 +8272,7 @@
     "standardized_work_name": "W tobie ja samym Panie!",
     "composer_name": "Mikołaj Gomółka",
     "composer_id": "COM:Mikolaj_Gomolka",
-    "source_id": "Melodiae na Psałterz Polski (Krakow: drukarnia Łazarzowa, 1580)",
+    "source_id": "SRC:Gomolka_1580a",
     "edition": "Melodje na Psałterz Polski, ed. Józef Reiss (Krakow, 1923–27)",
     "work_key": "w tobie ja samym panie::com mikolaj gomolka"
   },
@@ -8029,7 +8284,7 @@
     "standardized_work_name": "Wszechmocny Panie",
     "composer_name": "Mikołaj Gomółka",
     "composer_id": "COM:Mikolaj_Gomolka",
-    "source_id": "Melodiae na Psałterz Polski (Krakow: drukarnia Łazarzowa, 1580)",
+    "source_id": "SRC:Gomolka_1580a",
     "edition": "Melodje na Psałterz Polski, ed. Józef Reiss (Krakow, 1923–27)",
     "work_key": "wszechmocny panie::com mikolaj gomolka"
   },
@@ -8205,7 +8460,7 @@
     "standardized_work_name": "Je ne saurais aimer autre que vous",
     "composer_name": "Anthoine de Bertrand",
     "composer_id": "COM:Anthoine_de_Bertrand",
-    "source_id": "Second livre des Amours de Pierre de Ronsard (Paris, 1578)",
+    "source_id": "SRC:Bertrand_1578a",
     "edition": "Monuments de la Musique Française au temps de la Renaissance, ed. Henry Expert (Paris, 1927)",
     "work_key": "je ne saurais aimer autre que vous::com anthoine de bertrand"
   },
@@ -8754,7 +9009,7 @@
     "standardized_work_name": "Missa Pange Lingua",
     "composer_name": "Josquin des Pres",
     "composer_id": "COM:Josquin_des_Prez",
-    "edition": "Blume Chorwerk",
+    "edition": "EDN:Josquin_1929",
     "work_key": "missa pange lingua::com josquin des prez"
   },
   {
@@ -8852,7 +9107,7 @@
     "composer_name": "Ludwig Senfl",
     "composer_id": "COM:Ludwig_Senfl",
     "source_id": "Handschrift der Bayerischen Staatsbibliothek München, Cod. X 9",
-    "edition": "C. von Winterfeld, Der evangelische Kirchengesang, I (Leipzig, 1843)",
+    "edition": "EDN:Winterfeld_1843",
     "edition_pages": "Notenanhang S. 7ff.",
     "work_key": "da jesus an dem kreuze stund::com ludwig senfl"
   },
@@ -10121,16 +10376,6 @@
     "piece_id": "CON:1931_12_19a_p03",
     "concert_id": "CON:1931_12_19a",
     "order": 3,
-    "work_name": "Es ist ein Ros' entsprungen",
-    "standardized_work_name": "Es ist ein Ros' entsprungen",
-    "composer_name": "Michael Praetorius",
-    "composer_id": "COM:Michael_Praetorius",
-    "work_key": "es ist ein ros entsprungen::com michael praetorius"
-  },
-  {
-    "piece_id": "CON:1931_12_19a_p03",
-    "concert_id": "CON:1931_12_19a",
-    "order": 3,
     "work_name": "Euch ist ein Kindlein heut geborn",
     "standardized_work_name": "Euch ist ein Kindlein heut geborn",
     "composer_name": "Johannes Eccard",
@@ -10138,14 +10383,14 @@
     "work_key": "euch ist ein kindlein heut geborn::com johann eccard"
   },
   {
-    "piece_id": "CON:1931_12_19a_p04",
+    "piece_id": "CON:1931_12_19a_p03",
     "concert_id": "CON:1931_12_19a",
-    "order": 4,
-    "work_name": "Den die Hirten lobeten sehre",
-    "standardized_work_name": "Den die Hirten lobeten sehre",
+    "order": 3,
+    "work_name": "Es ist ein Ros' entsprungen",
+    "standardized_work_name": "Es ist ein Ros' entsprungen",
     "composer_name": "Michael Praetorius",
     "composer_id": "COM:Michael_Praetorius",
-    "work_key": "den die hirten lobeten sehre::com michael praetorius"
+    "work_key": "es ist ein ros entsprungen::com michael praetorius"
   },
   {
     "piece_id": "CON:1931_12_19a_p04",
@@ -10156,6 +10401,16 @@
     "composer_name": "Melchior Vulpius",
     "composer_id": "COM:Melchior_Vulpius",
     "work_key": "es ist ein ros entsprungen::com melchior vulpius"
+  },
+  {
+    "piece_id": "CON:1931_12_19a_p04",
+    "concert_id": "CON:1931_12_19a",
+    "order": 4,
+    "work_name": "Den die Hirten lobeten sehre",
+    "standardized_work_name": "Den die Hirten lobeten sehre",
+    "composer_name": "Michael Praetorius",
+    "composer_id": "COM:Michael_Praetorius",
+    "work_key": "den die hirten lobeten sehre::com michael praetorius"
   },
   {
     "piece_id": "CON:1931_12_19a_p05",
@@ -11623,7 +11878,7 @@
     "standardized_work_name": "Kanon",
     "composer_name": "Michael Praetorius",
     "composer_id": "COM:Michael_Praetorius",
-    "edition": "Der Kanon, herausgegeben von Fritz Jöde, Georg Kallmeyer-Verlag, Wolfenbüttel; Alte Kanons, herausgegeben von Konrad Ameln; Neue Kanons; Instrumentalkanons von Johann Walter, herausgegeben von Wilhelm Ehmann",
+    "edition": "EDN:Jode_1925; Alte Kanons, herausgegeben von Konrad Ameln; Neue Kanons; Instrumentalkanons von Johann Walter, herausgegeben von Wilhelm Ehmann",
     "edition_pages": "Heft 1: Bärenreiter-Ausgabe 116; Heft 2: in Vorbereitung; Bärenreiter-Ausgabe 115; Heft 1: Bärenreiter-Ausgabe 429; Heft 2: Bärenreiter-Ausgabe 498",
     "work_key": "kanon::com michael praetorius"
   },
@@ -11700,7 +11955,7 @@
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
-    "edition": "Pierre Aubry, Cent motets du treizième siècle",
+    "edition": "EDN:Aubry_1908",
     "edition_pages": "drei Bände",
     "work_key": "in seculum viellatoris::com anonymous"
   },
@@ -11712,8 +11967,8 @@
     "standardized_work_name": "Stantipes",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "source_id": "Londoner Handschrift",
-    "edition": "Archiv für Musikwissenschaft, herausgegeben von Johannes Wolf",
+    "source_id": "SRC:London_978",
+    "edition": "EDN:Wolf_1918",
     "edition_pages": "I, 1",
     "work_key": "stantipes::com anonymous"
   },
@@ -13005,7 +13260,7 @@
     "composer_name": "Jacobo da Bologna",
     "composer_id": "COM:Jacopo_da_Bologna",
     "source_id": "SRC:Florence_26",
-    "edition": "Übertragung von Fr. Ludwig",
+    "edition": "Transcribed by Friedrich Ludwig",
     "work_key": "nel bel giardin::com jacopo da bologna"
   },
   {
@@ -13832,7 +14087,7 @@
     "composer_name": "Anonyme",
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Petrucci_1501a",
-    "edition": "Mise en partition par Ch. Van den Borren",
+    "edition": "Transcribed by Charles Van den Borren",
     "work_key": "dit le bourguygnon::com anonymous"
   },
   {
@@ -13843,8 +14098,7 @@
     "standardized_work_name": "De plus en plus",
     "composer_name": "Gilles Binchois",
     "composer_id": "COM:Gilles_Binchois",
-    "edition": "Gurlitt, Chorwerk",
-    "edition_pages": "Heft 22 (1933)",
+    "edition": "EDN:Binchois_1933",
     "work_key": "de plus en plus::com gilles binchois"
   },
   {
@@ -13855,8 +14109,7 @@
     "standardized_work_name": "Adieu m’amour",
     "composer_name": "Guillaume Dufay",
     "composer_id": "COM:Guillaume_Du_Fay",
-    "edition": "Besseler, Chorwerk",
-    "edition_pages": "Heft 19 (1932)",
+    "edition": "EDN:Du_Fay_1932",
     "work_key": "adieu m amour::com guillaume du fay"
   },
   {
@@ -13867,7 +14120,7 @@
     "standardized_work_name": "J’atendray tant",
     "composer_name": "Guillaume Dufay",
     "composer_id": "COM:Guillaume_Du_Fay",
-    "edition": "Stainer, Dufay and his Contemporaries (1898)",
+    "edition": "EDN:Stainer_1898",
     "work_key": "j atendray tant::com guillaume du fay"
   },
   {
@@ -13879,7 +14132,7 @@
     "composer_name": "Pierre de la Rue",
     "composer_id": "COM:Pierre_de_La_Rue",
     "source_id": "SRC:Brussels_228",
-    "edition": "Mise en partition par Ch. Van den Borren",
+    "edition": "Transcribed by Charles Van den Borren",
     "work_key": "autant en emporte le vent::com pierre de la rue"
   },
   {
@@ -13915,7 +14168,7 @@
     "composer_name": "Josquin des Prez",
     "composer_id": "COM:Josquin_des_Prez",
     "source_id": "SRC:Petrucci_1501a",
-    "edition": "Mise en partition par Ch. Van den Borren",
+    "edition": "Transcribed by Charles Van den Borren",
     "work_key": "bergerette savoyenne::com josquin des prez"
   },
   {
@@ -13926,7 +14179,7 @@
     "standardized_work_name": "Pour l’amour de ma doulce amye",
     "composer_name": "Guillaume Dufay",
     "composer_id": "COM:Guillaume_Du_Fay",
-    "edition": "Stainer, Dufay and his Contemporaries (1898)",
+    "edition": "EDN:Stainer_1898",
     "work_key": "pour l amour de ma doulce amye::com guillaume du fay"
   },
   {
@@ -13938,7 +14191,7 @@
     "composer_name": "Anonyme",
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Brussels_228",
-    "edition": "Mise en partition par Ch. Van den Borren",
+    "edition": "Transcribed by Charles Van den Borren",
     "work_key": "il me fait mal de vous veoir languir::com anonymous"
   },
   {
@@ -13950,7 +14203,7 @@
     "composer_name": "Loyset Compère",
     "composer_id": "COM:Loyset_Compere",
     "source_id": "SRC:Petrucci_1501a",
-    "edition": "Mise en partition par Ch. Van den Borren",
+    "edition": "Transcribed by Charles Van den Borren",
     "work_key": "nous sommes de l ordre de saint babuyn::com loyset compere"
   },
   {
@@ -13961,8 +14214,7 @@
     "standardized_work_name": "Alma Redemptoris Mater",
     "composer_name": "Guillaume Dufay",
     "composer_id": "COM:Guillaume_Du_Fay",
-    "edition": "Besseler, Chorwerk",
-    "edition_pages": "Heft 19 (1932)",
+    "edition": "EDN:Du_Fay_1932",
     "work_key": "alma redemptoris mater::com guillaume du fay"
   },
   {
@@ -13973,8 +14225,7 @@
     "standardized_work_name": "Vergine bella",
     "composer_name": "Guillaume Dufay",
     "composer_id": "COM:Guillaume_Du_Fay",
-    "edition": "Besseler, Chorwerk",
-    "edition_pages": "Heft 19 (1932)",
+    "edition": "EDN:Du_Fay_1932",
     "work_key": "vergine bella::com guillaume du fay"
   },
   {
@@ -13986,7 +14237,7 @@
     "composer_name": "Antoine Brumel",
     "composer_id": "COM:Antoine_Brumel",
     "source_id": "SRC:Brumel_1503a",
-    "edition": "Mise en partition par Ch. Van den Borren",
+    "edition": "Transcribed by Charles Van den Borren",
     "work_key": "agnus dei de la messe bergerette savoyenne::com antoine brumel"
   },
   {
@@ -14107,7 +14358,7 @@
     "standardized_work_name": "Fanfare du Roy",
     "composer_name": "Josquin des Prés",
     "composer_id": "COM:Josquin_des_Prez",
-    "source_id": "Harmonice musices Odhecaton, Petrucci (Venice, 1503)",
+    "source_id": "SRC:Petrucci_1503a",
     "work_key": "fanfare du roy::com josquin des prez"
   },
   {
@@ -14128,7 +14379,7 @@
     "standardized_work_name": "Nenciozza mia",
     "composer_name": "Jean Japart",
     "composer_id": "COM:Jean_Japart",
-    "source_id": "Harmonice musices Odhecaton, Petrucci (Venice, 1503)",
+    "source_id": "SRC:Petrucci_1503a",
     "work_key": "nenciozza mia::com jean japart"
   },
   {
@@ -14139,7 +14390,7 @@
     "standardized_work_name": "Mille Regretz",
     "composer_name": "Josquin des Prés",
     "composer_id": "COM:Josquin_des_Prez",
-    "source_id": "Onziesme Livre de Chansons à 4 parties, Tielman Susato (Antwerp, 1549)",
+    "source_id": "SRC:Susato_1549a",
     "work_key": "mille regretz::com josquin des prez"
   },
   {
@@ -14172,7 +14423,7 @@
     "standardized_work_name": "Lecker Beetgen en Cleyn Bier",
     "composer_name": "Jos. Baston",
     "composer_id": "COM:Josquin_Baston",
-    "source_id": "Het 1ste Musyck Boexken, Tielman Susato (Antwerp, 1551)",
+    "source_id": "SRC:Susato_1551a",
     "work_key": "lecker beetgen en cleyn bier::com josquin baston"
   },
   {
@@ -14183,7 +14434,7 @@
     "standardized_work_name": "Un' altra volta",
     "composer_name": "Cyprien de Rore",
     "composer_id": "COM:Cipriano_de_Rore",
-    "source_id": "Deuxième livre des madrigaux à 4 voix",
+    "source_id": "SRC:Rore_1557a",
     "work_key": "un altra volta::com cipriano de rore"
   },
   {
@@ -14194,7 +14445,7 @@
     "standardized_work_name": "La Bataille",
     "composer_name": "Clément Jannequin; Philippe Verdelot",
     "composer_id": "COM:Clement_Janequin; COM:Philippe_Verdelot",
-    "source_id": "Dixiesme Livre de Tielman Susato (Antwerp, 1545)",
+    "source_id": "SRC:Susato_1545a",
     "work_key": "la bataille::com clement janequin com philippe verdelot"
   },
   {
@@ -14205,7 +14456,7 @@
     "standardized_work_name": "Ricercar",
     "composer_name": "Adrien Willaert",
     "composer_id": "COM:Adrian_Willaert",
-    "source_id": "Motetti trium vocum, Gardane (Venice, 1552)",
+    "source_id": "SRC:Gardano_1551a",
     "work_key": "ricercar::com adrian willaert"
   },
   {
@@ -14216,7 +14467,7 @@
     "standardized_work_name": "Miséricorde",
     "composer_name": "Clemens non Papa",
     "composer_id": "COM:Clemens_non_Papa",
-    "source_id": "Hortus musarum, Pierre Phalèse (Louvain, 1552)",
+    "source_id": "SRC:Phalese_1552a",
     "work_key": "misericorde::com clemens non papa"
   },
   {
@@ -14227,7 +14478,7 @@
     "standardized_work_name": "Le Chant des oiseaux",
     "composer_name": "Nicolas Gombert",
     "composer_id": "COM:Nicolas_Gombert",
-    "source_id": "Dixiesme Livre de Tielman Susato (Antwerp, 1545)",
+    "source_id": "SRC:Susato_1545a",
     "work_key": "le chant des oiseaux::com nicolas gombert"
   },
   {
@@ -14238,7 +14489,7 @@
     "standardized_work_name": "Dedans Tournay, ville jolie",
     "composer_name": "Thomas Créquillon",
     "composer_id": "COM:Thomas_Crecquillon",
-    "source_id": "Tiers Livre de chansons à 4 parties, Tielman Susato (Antwerp, 1544)",
+    "source_id": "SRC:Crecquillon_1544a",
     "work_key": "dedans tournay ville jolie::com thomas crecquillon"
   },
   {
@@ -14249,7 +14500,7 @@
     "standardized_work_name": "Celle qui a fâcheux mari",
     "composer_name": "Pierre de Manchicourt",
     "composer_id": "COM:Pierre_de_Manchicourt",
-    "source_id": "Neuviesme Livre des chansons à quatre parties, Tielman Susato (Antwerp, 1545)",
+    "source_id": "SRC:Manchicourt_1545a",
     "work_key": "celle qui a facheux mari::com pierre de manchicourt"
   },
   {
@@ -14260,7 +14511,7 @@
     "standardized_work_name": "Scaldava il sol",
     "composer_name": "Luca Marenzio",
     "composer_id": "COM:Luca_Marenzio",
-    "source_id": "Il Terzo libro di Madrigali a Cinque voci (Venice, 1582)",
+    "source_id": "SRC:Marenzio_1582a",
     "work_key": "scaldava il sol::com luca marenzio"
   },
   {
@@ -14291,7 +14542,7 @@
     "standardized_work_name": "Bergérette",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "Het derde Musyck boexken mit vier partijen (Antwerp, 1551) and Liber primum leviorum carminum (Louvain, 1571)",
+    "source_id": "SRC:Susato_1551c; Liber primum leviorum carminum (Louvain, 1571)",
     "work_key": "bergerette::com anonymous"
   },
   {
@@ -14302,7 +14553,7 @@
     "standardized_work_name": "Fagot",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "Het derde Musyck boexken mit vier partijen (Antwerp, 1551) and Liber primum leviorum carminum (Louvain, 1571)",
+    "source_id": "SRC:Susato_1551c; Liber primum leviorum carminum (Louvain, 1571)",
     "work_key": "fagot::com anonymous"
   },
   {
@@ -14313,7 +14564,7 @@
     "standardized_work_name": "La mourisque",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "Het derde Musyck boexken mit vier partijen (Antwerp, 1551) and Liber primum leviorum carminum (Louvain, 1571)",
+    "source_id": "SRC:Susato_1551c; Liber primum leviorum carminum (Louvain, 1571)",
     "work_key": "la mourisque::com anonymous"
   },
   {
@@ -14324,7 +14575,7 @@
     "standardized_work_name": "Ronde Mille Ducas",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "Het derde Musyck boexken mit vier partijen (Antwerp, 1551) and Liber primum leviorum carminum (Louvain, 1571)",
+    "source_id": "SRC:Susato_1551c; Liber primum leviorum carminum (Louvain, 1571)",
     "work_key": "ronde mille ducas::com anonymous"
   },
   {
@@ -14335,7 +14586,7 @@
     "standardized_work_name": "Hoboecken Dans",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "Het derde Musyck boexken mit vier partijen (Antwerp, 1551) and Liber primum leviorum carminum (Louvain, 1571)",
+    "source_id": "SRC:Susato_1551c; Liber primum leviorum carminum (Louvain, 1571)",
     "work_key": "hoboecken dans::com anonymous"
   },
   {
@@ -14346,7 +14597,7 @@
     "standardized_work_name": "Branle Gay",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "Het derde Musyck boexken mit vier partijen (Antwerp, 1551) and Liber primum leviorum carminum (Louvain, 1571)",
+    "source_id": "SRC:Susato_1551c; Liber primum leviorum carminum (Louvain, 1571)",
     "work_key": "branle gay::com anonymous"
   },
   {
@@ -14357,7 +14608,7 @@
     "standardized_work_name": "Passomezzo d'Italie",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "Het derde Musyck boexken mit vier partijen (Antwerp, 1551) and Liber primum leviorum carminum (Louvain, 1571)",
+    "source_id": "SRC:Susato_1551c; Liber primum leviorum carminum (Louvain, 1571)",
     "work_key": "passomezzo d italie::com anonymous"
   },
   {
@@ -14368,7 +14619,7 @@
     "standardized_work_name": "Branle de Bourgogne",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "Het derde Musyck boexken mit vier partijen (Antwerp, 1551) and Liber primum leviorum carminum (Louvain, 1571)",
+    "source_id": "SRC:Susato_1551c; Liber primum leviorum carminum (Louvain, 1571)",
     "work_key": "branle de bourgogne::com anonymous"
   },
   {
@@ -14379,7 +14630,7 @@
     "standardized_work_name": "Volte",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "Het derde Musyck boexken mit vier partijen (Antwerp, 1551) and Liber primum leviorum carminum (Louvain, 1571)",
+    "source_id": "SRC:Susato_1551c; Liber primum leviorum carminum (Louvain, 1571)",
     "work_key": "volte::com anonymous"
   },
   {
@@ -14630,7 +14881,7 @@
     "standardized_work_name": "Holendisch (welsch) giger liedlein",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "transcribed by Otto Gombosi",
+    "edition": "Transcribed by Otto Gombosi",
     "work_key": "holendisch welsch giger liedlein::com anonymous"
   },
   {
@@ -14641,7 +14892,7 @@
     "standardized_work_name": "Ain Padoaner",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "transcribed by Otto Gombosi",
+    "edition": "Transcribed by Otto Gombosi",
     "work_key": "ain padoaner::com anonymous"
   },
   {
@@ -14652,7 +14903,7 @@
     "standardized_work_name": "Chorea und Proportio (Hoftanz Der schwarz Knab)",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "transcribed by Otto Gombosi",
+    "edition": "Transcribed by Otto Gombosi",
     "work_key": "chorea und proportio hoftanz der schwarz knab::com anonymous"
   },
   {
@@ -14685,7 +14936,7 @@
     "standardized_work_name": "La Gamba, Gagliarda",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "transcribed by Otto Gombosi",
+    "edition": "Transcribed by Otto Gombosi",
     "work_key": "la gamba gagliarda::com anonymous"
   },
   {
@@ -14696,7 +14947,7 @@
     "standardized_work_name": "Ein schöner Dantz",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "transcribed by Otto Gombosi",
+    "edition": "Transcribed by Otto Gombosi",
     "work_key": "ein schoner dantz::com anonymous"
   },
   {
@@ -14707,7 +14958,7 @@
     "standardized_work_name": "Force d’Ercole",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "transcribed by Otto Gombosi",
+    "edition": "Transcribed by Otto Gombosi",
     "work_key": "force d ercole::com anonymous"
   },
   {
@@ -15631,7 +15882,7 @@
     "standardized_work_name": "Je sui aussi com cilz",
     "composer_name": "Guillaume de Machaut",
     "composer_id": "COM:Guillaume_de_Machaut",
-    "edition": "Guillaume de Machaut, Musikalische Werke, ed. Friedrich Ludwig (1926)",
+    "edition": "EDN:Machaut_1926",
     "edition_pages": "I, p. 21",
     "work_key": "je sui aussi com cilz::com guillaume de machaut"
   },
@@ -15657,8 +15908,8 @@
     "composer_name": "Anonym",
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:London_28550",
-    "edition": "Johannes Wolf, Handbuch der Notationskunde (1919)",
-    "edition_pages": "II, p. 9",
+    "edition": "EDN:Wolf_1919",
+    "edition_pages": "p. 9",
     "work_key": "orgelmusik des 14 jahrhunderts::com anonymous"
   },
   {
@@ -15670,7 +15921,7 @@
     "composer_name": "Anonym",
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:London_29987",
-    "edition": "Johannes Wolf, Archiv für Musikwissenschaft (1918/19)",
+    "edition": "EDN:Wolf_1918",
     "edition_pages": "Jg. 1, pp. 28, 40",
     "work_key": "istampita isabella::com anonymous"
   },
@@ -15683,7 +15934,7 @@
     "composer_name": "Anonym",
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:London_29987",
-    "edition": "Johannes Wolf, Archiv für Musikwissenschaft (1918/19)",
+    "edition": "EDN:Wolf_1918",
     "edition_pages": "Jg. 1, pp. 28, 40",
     "work_key": "saltarello::com anonymous"
   },
@@ -15889,7 +16140,7 @@
     "standardized_work_name": "Chanson de May du Roy Saint Louis",
     "composer_name": "Saint Louis Roy de France (attribuée à)",
     "composer_id": "COM:Louis_IX",
-    "source_id": "manuscrit français 12.483 de la Bibliothèque Nationale",
+    "source_id": "SRC:Paris_12483",
     "work_key": "chanson de may du roy saint louis::com louis ix"
   },
   {
@@ -16994,7 +17245,7 @@
     "standardized_work_name": "Cedan L'Antiche",
     "composer_name": "Luca Marenzio",
     "composer_id": "COM:Luca_Marenzio",
-    "source_id": "Il secondo libro di madrigali a sei voci (Venice, 1594)",
+    "source_id": "SRC:Marenzio_1594a",
     "work_key": "cedan l antiche::com luca marenzio"
   },
   {
@@ -17036,7 +17287,7 @@
     "standardized_work_name": "The Fair Young Virgin",
     "composer_name": "William Byrd",
     "composer_id": "COM:William_Byrd",
-    "source_id": "Musica Transalpina (1588)",
+    "source_id": "SRC:East_1588a",
     "work_key": "the fair young virgin::com william byrd"
   },
   {
@@ -17057,7 +17308,7 @@
     "standardized_work_name": "All Creatures Now",
     "composer_name": "John Bennet",
     "composer_id": "COM:John_Bennet",
-    "source_id": "Triomphe d'Oriana (1601)",
+    "source_id": "SRC:Morley_1601a",
     "work_key": "all creatures now::com john bennet"
   },
   {
@@ -18397,7 +18648,7 @@
     "standardized_work_name": "Sumer is icumen in",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "Arranged by Richard Dyer-Bennet",
+    "edition": "Transcribed by Richard Dyer-Bennet",
     "work_key": "sumer is icumen in::com anonymous"
   },
   {
@@ -20447,7 +20698,7 @@
     "standardized_work_name": "Deum time",
     "composer_name": "Léonin",
     "composer_id": "COM:Leonin",
-    "edition": "Restitution des œuvres pour le concert par Safford Cape",
+    "edition": "Transcribed by Safford Cape",
     "work_key": "deum time::com leonin"
   },
   {
@@ -20458,7 +20709,7 @@
     "standardized_work_name": "Danse",
     "composer_name": "Anonyme",
     "composer_id": "COM:Anonymous",
-    "edition": "Restitution des œuvres pour le concert par Safford Cape",
+    "edition": "Transcribed by Safford Cape",
     "work_key": "danse::com anonymous"
   },
   {
@@ -20469,7 +20720,7 @@
     "standardized_work_name": "In saeculum viellatoris",
     "composer_name": "Anonyme",
     "composer_id": "COM:Anonymous",
-    "edition": "Restitution des œuvres pour le concert par Safford Cape",
+    "edition": "Transcribed by Safford Cape",
     "work_key": "in saeculum viellatoris::com anonymous"
   },
   {
@@ -20480,7 +20731,7 @@
     "standardized_work_name": "Dieu! comment pourroie",
     "composer_name": "Adam de la Halle",
     "composer_id": "COM:Adam_de_la_Halle",
-    "edition": "Restitution des œuvres pour le concert par Safford Cape",
+    "edition": "Transcribed by Safford Cape",
     "work_key": "dieu comment pourroie::com adam de la halle"
   },
   {
@@ -20491,7 +20742,7 @@
     "standardized_work_name": "C'est la fins",
     "composer_name": "William d'Amiens",
     "composer_id": "COM:Guillaume_dAmiens",
-    "edition": "Restitution des œuvres pour le concert par Safford Cape",
+    "edition": "Transcribed by Safford Cape",
     "work_key": "c est la fins::com guillaume damiens"
   },
   {
@@ -20502,7 +20753,7 @@
     "standardized_work_name": "Tuit cil qui sunt enamourat",
     "composer_name": "Anonyme",
     "composer_id": "COM:Anonymous",
-    "edition": "Restitution des œuvres pour le concert par Safford Cape",
+    "edition": "Transcribed by Safford Cape",
     "work_key": "tuit cil qui sunt enamourat::com anonymous"
   },
   {
@@ -20513,7 +20764,7 @@
     "standardized_work_name": "En mai la rosée",
     "composer_name": "Anonyme",
     "composer_id": "COM:Anonymous",
-    "edition": "Restitution des œuvres pour le concert par Safford Cape",
+    "edition": "Transcribed by Safford Cape",
     "work_key": "en mai la rosee::com anonymous"
   },
   {
@@ -20524,7 +20775,7 @@
     "standardized_work_name": "Le moulin de Paris",
     "composer_name": "Anonyme",
     "composer_id": "COM:Anonymous",
-    "edition": "Restitution des œuvres pour le concert par Safford Cape",
+    "edition": "Transcribed by Safford Cape",
     "work_key": "le moulin de paris::com anonymous"
   },
   {
@@ -20535,7 +20786,7 @@
     "standardized_work_name": "Quant Théséus — Ne quier véoir",
     "composer_name": "Guillaume de Machaut",
     "composer_id": "COM:Guillaume_de_Machaut",
-    "edition": "Restitution des œuvres pour le concert par Safford Cape",
+    "edition": "Transcribed by Safford Cape",
     "work_key": "quant theseus ne quier veoir::com guillaume de machaut"
   },
   {
@@ -20546,7 +20797,7 @@
     "standardized_work_name": "Fenice fu",
     "composer_name": "Jacopo da Bologna",
     "composer_id": "COM:Jacopo_da_Bologna",
-    "edition": "Restitution des œuvres pour le concert par Safford Cape",
+    "edition": "Transcribed by Safford Cape",
     "work_key": "fenice fu::com jacopo da bologna"
   },
   {
@@ -20557,7 +20808,7 @@
     "standardized_work_name": "Tosto che l'alba",
     "composer_name": "Ghirardellus de Florentia",
     "composer_id": "COM:Gherardello_da_Firenze",
-    "edition": "Restitution des œuvres pour le concert par Safford Cape",
+    "edition": "Transcribed by Safford Cape",
     "work_key": "tosto che l alba::com gherardello da firenze"
   },
   {
@@ -20568,7 +20819,7 @@
     "standardized_work_name": "Sicut lilium",
     "composer_name": "Antoine Brumel",
     "composer_id": "COM:Antoine_Brumel",
-    "edition": "Restitution des œuvres pour le concert par Safford Cape",
+    "edition": "Transcribed by Safford Cape",
     "work_key": "sicut lilium::com antoine brumel"
   },
   {
@@ -20579,7 +20830,7 @@
     "standardized_work_name": "Hosanna de la messe Se la face ay pale",
     "composer_name": "Guillaume Dufay",
     "composer_id": "COM:Guillaume_Du_Fay",
-    "edition": "Restitution des œuvres pour le concert par Safford Cape",
+    "edition": "Transcribed by Safford Cape",
     "work_key": "hosanna de la messe se la face ay pale::com guillaume du fay"
   },
   {
@@ -20590,7 +20841,7 @@
     "standardized_work_name": "Non e tempo d'aspectare",
     "composer_name": "Marchetto Cara",
     "composer_id": "COM:Marchetto_Cara",
-    "edition": "Restitution des œuvres pour le concert par Safford Cape",
+    "edition": "Transcribed by Safford Cape",
     "work_key": "non e tempo d aspectare::com marchetto cara"
   },
   {
@@ -20601,7 +20852,7 @@
     "standardized_work_name": "Je ne dis mot",
     "composer_name": "Anonyme",
     "composer_id": "COM:Anonymous",
-    "edition": "Restitution des œuvres pour le concert par Safford Cape",
+    "edition": "Transcribed by Safford Cape",
     "work_key": "je ne dis mot::com anonymous"
   },
   {
@@ -20612,7 +20863,7 @@
     "standardized_work_name": "Danse italienne",
     "composer_name": "Anonyme",
     "composer_id": "COM:Anonymous",
-    "edition": "Restitution des œuvres pour le concert par Safford Cape",
+    "edition": "Transcribed by Safford Cape",
     "work_key": "danse italienne::com anonymous"
   },
   {
@@ -20623,7 +20874,7 @@
     "standardized_work_name": "A la cazza",
     "composer_name": "Anonyme",
     "composer_id": "COM:Anonymous",
-    "edition": "Restitution des œuvres pour le concert par Safford Cape",
+    "edition": "Transcribed by Safford Cape",
     "work_key": "a la cazza::com anonymous"
   },
   {
@@ -20634,7 +20885,7 @@
     "standardized_work_name": "Tristre plaisir",
     "composer_name": "Gilles Binchois",
     "composer_id": "COM:Gilles_Binchois",
-    "edition": "Restitution des œuvres pour le concert par Safford Cape",
+    "edition": "Transcribed by Safford Cape",
     "work_key": "tristre plaisir::com gilles binchois"
   },
   {
@@ -20645,7 +20896,7 @@
     "standardized_work_name": "Ich hab dir zu viel getrauet",
     "composer_name": "Hans Leo Hassler",
     "composer_id": "COM:Hans_Leo_Hassler",
-    "edition": "Restitution des œuvres pour le concert par Safford Cape",
+    "edition": "Transcribed by Safford Cape",
     "work_key": "ich hab dir zu viel getrauet::com hans leo hassler"
   },
   {
@@ -20656,7 +20907,7 @@
     "standardized_work_name": "Hélas",
     "composer_name": "Hendrik Isaac",
     "composer_id": "COM:Heinrich_Isaac",
-    "edition": "Restitution des œuvres pour le concert par Safford Cape",
+    "edition": "Transcribed by Safford Cape",
     "work_key": "helas::com heinrich isaac"
   },
   {
@@ -20667,7 +20918,7 @@
     "standardized_work_name": "Por unos puertos arriba",
     "composer_name": "Ribera",
     "composer_id": "COM:Antonio_de_Ribera",
-    "edition": "Restitution des œuvres pour le concert par Safford Cape",
+    "edition": "Transcribed by Safford Cape",
     "work_key": "por unos puertos arriba::com antonio de ribera"
   },
   {
@@ -20678,7 +20929,7 @@
     "standardized_work_name": "Pavane",
     "composer_name": "Anonyme",
     "composer_id": "COM:Anonymous",
-    "edition": "Restitution des œuvres pour le concert par Safford Cape",
+    "edition": "Transcribed by Safford Cape",
     "work_key": "pavane::com anonymous"
   },
   {
@@ -20689,7 +20940,7 @@
     "standardized_work_name": "Branle de Champagne",
     "composer_name": "Claude Gervaise",
     "composer_id": "COM:Claude_Gervaise",
-    "edition": "Restitution des œuvres pour le concert par Safford Cape",
+    "edition": "Transcribed by Safford Cape",
     "work_key": "branle de champagne::com claude gervaise"
   },
   {
@@ -20700,7 +20951,7 @@
     "standardized_work_name": "Tourdion",
     "composer_name": "Anonyme",
     "composer_id": "COM:Anonymous",
-    "edition": "Restitution des œuvres pour le concert par Safford Cape",
+    "edition": "Transcribed by Safford Cape",
     "work_key": "tourdion::com anonymous"
   },
   {
@@ -20711,7 +20962,7 @@
     "standardized_work_name": "He! compaignons",
     "composer_name": "Guillaume Dufay",
     "composer_id": "COM:Guillaume_Du_Fay",
-    "edition": "Restitution des œuvres pour le concert par Safford Cape",
+    "edition": "Transcribed by Safford Cape",
     "work_key": "he compaignons::com guillaume du fay"
   },
   {
@@ -20722,7 +20973,7 @@
     "standardized_work_name": "Pour l'amour de ma douce amie",
     "composer_name": "Guillaume Dufay",
     "composer_id": "COM:Guillaume_Du_Fay",
-    "edition": "Restitution des œuvres pour le concert par Safford Cape",
+    "edition": "Transcribed by Safford Cape",
     "work_key": "pour l amour de ma douce amie::com guillaume du fay"
   },
   {
@@ -20733,7 +20984,7 @@
     "standardized_work_name": "Una sañosa porfia",
     "composer_name": "Juan del Encina",
     "composer_id": "COM:Juan_del_Encina",
-    "edition": "Restitution des œuvres pour le concert par Safford Cape",
+    "edition": "Transcribed by Safford Cape",
     "work_key": "una sanosa porfia::com juan del encina"
   },
   {
@@ -20744,7 +20995,7 @@
     "standardized_work_name": "El grillo",
     "composer_name": "Josquin des Prez",
     "composer_id": "COM:Josquin_des_Prez",
-    "edition": "Restitution des œuvres pour le concert par Safford Cape",
+    "edition": "Transcribed by Safford Cape",
     "work_key": "el grillo::com josquin des prez"
   },
   {
@@ -21415,7 +21666,7 @@
     "standardized_work_name": "A quest'olmo",
     "composer_name": "Claudio Monteverdi",
     "composer_id": "COM:Claudio_Monteverdi",
-    "source_id": "Livres VII, VIII et IX",
+    "source_id": "SRC:Monteverdi_1619a",
     "work_key": "a quest olmo::com claudio monteverdi"
   },
   {
@@ -21426,7 +21677,7 @@
     "standardized_work_name": "Tu dormi",
     "composer_name": "Claudio Monteverdi",
     "composer_id": "COM:Claudio_Monteverdi",
-    "source_id": "Livres VII, VIII et IX",
+    "source_id": "SRC:Monteverdi_1619a",
     "work_key": "tu dormi::com claudio monteverdi"
   },
   {
@@ -21437,7 +21688,7 @@
     "standardized_work_name": "Con che soavità",
     "composer_name": "Claudio Monteverdi",
     "composer_id": "COM:Claudio_Monteverdi",
-    "source_id": "Livres VII, VIII et IX",
+    "source_id": "SRC:Monteverdi_1619a",
     "work_key": "con che soavita::com claudio monteverdi"
   },
   {
@@ -21448,7 +21699,7 @@
     "standardized_work_name": "Zefiro torna",
     "composer_name": "Claudio Monteverdi",
     "composer_id": "COM:Claudio_Monteverdi",
-    "source_id": "Livres VII, VIII et IX",
+    "source_id": "SRC:Monteverdi_1651a",
     "work_key": "zefiro torna::com claudio monteverdi"
   },
   {
@@ -21459,7 +21710,7 @@
     "standardized_work_name": "Chiome d'oro",
     "composer_name": "Claudio Monteverdi",
     "composer_id": "COM:Claudio_Monteverdi",
-    "source_id": "Livres VII, VIII et IX",
+    "source_id": "SRC:Monteverdi_1619a",
     "work_key": "chiome d oro::com claudio monteverdi"
   },
   {
@@ -21470,7 +21721,7 @@
     "standardized_work_name": "Hor che 'l ciel e la terra",
     "composer_name": "Claudio Monteverdi",
     "composer_id": "COM:Claudio_Monteverdi",
-    "source_id": "Livres VII, VIII et IX",
+    "source_id": "SRC:Monteverdi_1638a",
     "work_key": "hor che l ciel e la terra::com claudio monteverdi"
   },
   {
@@ -21481,7 +21732,7 @@
     "standardized_work_name": "Lamento della Ninfa",
     "composer_name": "Claudio Monteverdi",
     "composer_id": "COM:Claudio_Monteverdi",
-    "source_id": "Livres VII, VIII et IX",
+    "source_id": "SRC:Monteverdi_1638a",
     "work_key": "lamento della ninfa::com claudio monteverdi"
   },
   {
@@ -21492,7 +21743,7 @@
     "standardized_work_name": "Tirsi e Clori",
     "composer_name": "Claudio Monteverdi",
     "composer_id": "COM:Claudio_Monteverdi",
-    "source_id": "Livres VII, VIII et IX",
+    "source_id": "SRC:Monteverdi_1619a",
     "work_key": "tirsi e clori::com claudio monteverdi"
   },
   {
@@ -21514,7 +21765,7 @@
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
     "source_id": "Weise 1545",
-    "edition": "Satz von Armin Knab",
+    "edition": "Setting by Armin Knab",
     "work_key": "frisch auf in gottes namen::com anonymous"
   },
   {
@@ -21750,7 +22001,7 @@
     "standardized_work_name": "Lamento di Tristano",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "Réalisation de Paul Collaer",
+    "edition": "Transcribed by Paul Collaer",
     "work_key": "lamento di tristano::com anonymous"
   },
   {
@@ -21761,7 +22012,7 @@
     "standardized_work_name": "Kalenda Maya",
     "composer_name": "Raimbaut de Vaqueiras",
     "composer_id": "COM:Rambaut_de_Vaquerias",
-    "edition": "Réalisation de Paul Collaer",
+    "edition": "Transcribed by Paul Collaer",
     "work_key": "kalenda maya::com rambaut de vaquerias"
   },
   {
@@ -21772,7 +22023,7 @@
     "standardized_work_name": "El mois de mai",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "Réalisation de Paul Collaer",
+    "edition": "Transcribed by Paul Collaer",
     "work_key": "el mois de mai::com anonymous"
   },
   {
@@ -21783,7 +22034,7 @@
     "standardized_work_name": "Al Entrada del tem clar",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "Réalisation de Paul Collaer",
+    "edition": "Transcribed by Paul Collaer",
     "work_key": "al entrada del tem clar::com anonymous"
   },
   {
@@ -21794,7 +22045,7 @@
     "standardized_work_name": "Je donne à tous les amoureux",
     "composer_name": "Guillaume Dufay",
     "composer_id": "COM:Guillaume_Du_Fay",
-    "edition": "Réalisation de Paul Collaer",
+    "edition": "Transcribed by Paul Collaer",
     "work_key": "je donne a tous les amoureux::com guillaume du fay"
   },
   {
@@ -21805,7 +22056,7 @@
     "standardized_work_name": "Belle Doëtte",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "Réalisation de Paul Collaer",
+    "edition": "Transcribed by Paul Collaer",
     "work_key": "belle doette::com anonymous"
   },
   {
@@ -21816,7 +22067,7 @@
     "standardized_work_name": "Can vei la lauzeta",
     "composer_name": "Bernard de Ventadour",
     "composer_id": "COM:Bernart_de_Ventadorn",
-    "edition": "Réalisation de Paul Collaer",
+    "edition": "Transcribed by Paul Collaer",
     "work_key": "can vei la lauzeta::com bernart de ventadorn"
   },
   {
@@ -21827,7 +22078,7 @@
     "standardized_work_name": "La quarte Estampie royale",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "Réalisation de Paul Collaer",
+    "edition": "Transcribed by Paul Collaer",
     "work_key": "la quarte estampie royale::com anonymous"
   },
   {
@@ -21838,7 +22089,7 @@
     "standardized_work_name": "Apris ai en chantant",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "Réalisation de Paul Collaer",
+    "edition": "Transcribed by Paul Collaer",
     "work_key": "apris ai en chantant::com anonymous"
   },
   {
@@ -21849,7 +22100,7 @@
     "standardized_work_name": "Lonc le rieu de la fontaine",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "Réalisation de Paul Collaer",
+    "edition": "Transcribed by Paul Collaer",
     "work_key": "lonc le rieu de la fontaine::com anonymous"
   },
   {
@@ -21860,7 +22111,7 @@
     "standardized_work_name": "Un sirventesc novel",
     "composer_name": "Peire Cardenal",
     "composer_id": "COM:Peire_Cardenal",
-    "edition": "Réalisation de Paul Collaer",
+    "edition": "Transcribed by Paul Collaer",
     "work_key": "un sirventesc novel::com peire cardenal"
   },
   {
@@ -21871,7 +22122,7 @@
     "standardized_work_name": "Saltarello",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "Réalisation de Paul Collaer",
+    "edition": "Transcribed by Paul Collaer",
     "work_key": "saltarello::com anonymous"
   },
   {
@@ -21882,7 +22133,7 @@
     "standardized_work_name": "Bem platz longa nuech oscura",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "Réalisation de Paul Collaer",
+    "edition": "Transcribed by Paul Collaer",
     "work_key": "bem platz longa nuech oscura::com anonymous"
   },
   {
@@ -21893,7 +22144,7 @@
     "standardized_work_name": "Ce fut en mai",
     "composer_name": "Moniot d'Arras",
     "composer_id": "COM:Moniot_dArras",
-    "edition": "Réalisation de Paul Collaer",
+    "edition": "Transcribed by Paul Collaer",
     "work_key": "ce fut en mai::com moniot darras"
   },
   {
@@ -21904,7 +22155,7 @@
     "standardized_work_name": "Summer is icomen in",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "Réalisation de Paul Collaer",
+    "edition": "Transcribed by Paul Collaer",
     "work_key": "summer is icomen in::com anonymous"
   },
   {
@@ -22486,7 +22737,7 @@
     "standardized_work_name": "Célébrons sans cesse",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "celebrons sans cesse::com orlando di lasso"
   },
   {
@@ -22497,7 +22748,7 @@
     "standardized_work_name": "Tu, traditora",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "tu traditora::com orlando di lasso"
   },
   {
@@ -22508,7 +22759,7 @@
     "standardized_work_name": "Io ti vorria",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "io ti vorria::com orlando di lasso"
   },
   {
@@ -22519,7 +22770,7 @@
     "standardized_work_name": "S'io ve dico",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "s io ve dico::com orlando di lasso"
   },
   {
@@ -22530,7 +22781,7 @@
     "standardized_work_name": "S'io ti vedess' una sol volt' il giorno",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "s io ti vedess una sol volt il giorno::com orlando di lasso"
   },
   {
@@ -22541,7 +22792,7 @@
     "standardized_work_name": "Allala, pia calia",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "allala pia calia::com orlando di lasso"
   },
   {
@@ -22552,7 +22803,7 @@
     "standardized_work_name": "En un chasteau",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "en un chasteau::com orlando di lasso"
   },
   {
@@ -22563,7 +22814,7 @@
     "standardized_work_name": "Baur, was tregst im Sack?",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "baur was tregst im sack::com orlando di lasso"
   },
   {
@@ -22574,7 +22825,7 @@
     "standardized_work_name": "Matona mia cara",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "matona mia cara::com orlando di lasso"
   },
   {
@@ -22585,7 +22836,7 @@
     "standardized_work_name": "Fuyons tous d'amour le jeu",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "fuyons tous d amour le jeu::com orlando di lasso"
   },
   {
@@ -22596,7 +22847,7 @@
     "standardized_work_name": "Quand mon mary",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "quand mon mary::com orlando di lasso"
   },
   {
@@ -22607,7 +22858,7 @@
     "standardized_work_name": "O la, o che bon eccho!",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "o la o che bon eccho::com orlando di lasso"
   },
   {
@@ -22618,7 +22869,7 @@
     "standardized_work_name": "Un jour l'amant et l'amye",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "un jour l amant et l amye::com orlando di lasso"
   },
   {
@@ -22629,7 +22880,7 @@
     "standardized_work_name": "Le rossignol plaisant et gratieux",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "le rossignol plaisant et gratieux::com orlando di lasso"
   },
   {
@@ -22640,7 +22891,7 @@
     "standardized_work_name": "Bon jour, mon coeur",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "bon jour mon coeur::com orlando di lasso"
   },
   {
@@ -22651,7 +22902,7 @@
     "standardized_work_name": "Annelein, du singst fein",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "annelein du singst fein::com orlando di lasso"
   },
   {
@@ -22662,7 +22913,7 @@
     "standardized_work_name": "Je l'ayme bien et l'aymeray",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "je l ayme bien et l aymeray::com orlando di lasso"
   },
   {
@@ -22673,7 +22924,7 @@
     "standardized_work_name": "Hélas, j'ay sans mercy",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "helas j ay sans mercy::com orlando di lasso"
   },
   {
@@ -22684,7 +22935,7 @@
     "standardized_work_name": "Come la cera al foco",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "come la cera al foco::com orlando di lasso"
   },
   {
@@ -22695,7 +22946,7 @@
     "standardized_work_name": "Poi ch'el mio largo pianto",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "poi ch el mio largo pianto::com orlando di lasso"
   },
   {
@@ -22706,7 +22957,7 @@
     "standardized_work_name": "Ardo, si, ma non t'amo",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "ardo si ma non t amo::com orlando di lasso"
   },
   {
@@ -22717,7 +22968,7 @@
     "standardized_work_name": "Valle profonda",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "valle profonda::com orlando di lasso"
   },
   {
@@ -22728,7 +22979,7 @@
     "standardized_work_name": "Hor che la nuova e vaga primavera",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "hor che la nuova e vaga primavera::com orlando di lasso"
   },
   {
@@ -22739,7 +22990,7 @@
     "standardized_work_name": "Quare tristis es, anima mea?",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "quare tristis es anima mea::com orlando di lasso"
   },
   {
@@ -22750,7 +23001,7 @@
     "standardized_work_name": "Concupiscendo concupiscit",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "concupiscendo concupiscit::com orlando di lasso"
   },
   {
@@ -22761,7 +23012,7 @@
     "standardized_work_name": "Quem vidistis, pastores?",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "quem vidistis pastores::com orlando di lasso"
   },
   {
@@ -22772,7 +23023,7 @@
     "standardized_work_name": "Videntes stellam",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "videntes stellam::com orlando di lasso"
   },
   {
@@ -22783,7 +23034,7 @@
     "standardized_work_name": "Domine, convertere",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "domine convertere::com orlando di lasso"
   },
   {
@@ -22794,7 +23045,7 @@
     "standardized_work_name": "O Maria, clausus hortus",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "o maria clausus hortus::com orlando di lasso"
   },
   {
@@ -22805,7 +23056,7 @@
     "standardized_work_name": "In monte Oliveti",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "in monte oliveti::com orlando di lasso"
   },
   {
@@ -22816,7 +23067,7 @@
     "standardized_work_name": "Surgens Jesus",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "surgens jesus::com orlando di lasso"
   },
   {
@@ -22827,7 +23078,7 @@
     "standardized_work_name": "Domine, labia mea aperies",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "domine labia mea aperies::com orlando di lasso"
   },
   {
@@ -22838,7 +23089,7 @@
     "standardized_work_name": "O sacrum convivium",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "o sacrum convivium::com orlando di lasso"
   },
   {
@@ -22849,7 +23100,7 @@
     "standardized_work_name": "Quasi cedrus exaltata sum",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "quasi cedrus exaltata sum::com orlando di lasso"
   },
   {
@@ -22860,7 +23111,7 @@
     "standardized_work_name": "Gaudent in coelis",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "gaudent in coelis::com orlando di lasso"
   },
   {
@@ -22871,7 +23122,7 @@
     "standardized_work_name": "Heu mihi, Domine",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "heu mihi domine::com orlando di lasso"
   },
   {
@@ -22882,7 +23133,7 @@
     "standardized_work_name": "Magnificat (du 7me ton)",
     "composer_name": "Roland de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "réunies, transcrites et instrumentées par Paul Hooreman",
+    "edition": "Transcribed by Paul Hooreman",
     "work_key": "magnificat du 7me ton::com orlando di lasso"
   },
   {
@@ -25020,7 +25271,7 @@
     "composer_name": "Antonio Cifra",
     "composer_id": "COM:Antonio_Cifra",
     "source_id": "SRC:Cifra_1615a",
-    "edition": "Einstein Collection",
+    "edition": "Alfred Einstein Collection at Smith College",
     "work_key": "usciva omai aria del gazella::com antonio cifra"
   },
   {
@@ -25032,7 +25283,7 @@
     "composer_name": "Antonio Cifra",
     "composer_id": "COM:Antonio_Cifra",
     "source_id": "SRC:Cifra_1615a",
-    "edition": "Einstein Collection",
+    "edition": "Alfred Einstein Collection at Smith College",
     "work_key": "fa nuove crespe aria di romanesca::com antonio cifra"
   },
   {
@@ -25881,7 +26132,7 @@
     "standardized_work_name": "Credo, Missa in Summis",
     "composer_name": "Heinrich Finck",
     "composer_id": "COM:Heinrich_Finck",
-    "edition": "Das Chorwerk, Heft 31, ed. F. Blume, Ausgabe Kallmeyer",
+    "edition": "EDN:Finck_1932",
     "work_key": "credo missa in summis::com heinrich finck"
   },
   {
@@ -25903,7 +26154,7 @@
     "standardized_work_name": "Hor oires une chanzon",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "Odhecaton, ed. H. Hewitt",
+    "edition": "EDN:Hewitt_1942",
     "work_key": "hor oires une chanzon::com anonymous"
   },
   {
@@ -25925,7 +26176,7 @@
     "standardized_work_name": "Brunette",
     "composer_name": "Johannes Stokhem",
     "composer_id": "COM:Johannes_de_Stokem",
-    "edition": "Odhecaton, ed. H. Hewitt",
+    "edition": "EDN:Hewitt_1942",
     "work_key": "brunette::com johannes de stokem"
   },
   {
@@ -25969,7 +26220,7 @@
     "standardized_work_name": "Nuntius celso",
     "composer_name": "Adam von Fulda",
     "composer_id": "COM:Adam_von_Fulda",
-    "edition": "Das Chorwerk, Heft 32, ed. F. Blume, Ausgabe Kallmeyer",
+    "edition": "EDN:Gerber_1934",
     "work_key": "nuntius celso::com adam von fulda"
   },
   {
@@ -26002,7 +26253,7 @@
     "standardized_work_name": "Ma bouche rit",
     "composer_name": "Johannes Ockeghem",
     "composer_id": "COM:Johannes_Okeghem",
-    "edition": "Odhecaton, ed. H. Hewitt",
+    "edition": "EDN:Hewitt_1942",
     "work_key": "ma bouche rit::com johannes okeghem"
   },
   {
@@ -27023,7 +27274,7 @@
     "standardized_work_name": "5 Kontratanzmelodien",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "Sätze v. A. B. Speckner",
+    "edition": "Settings by A. B. Speckner",
     "work_key": "5 kontratanzmelodien::com anonymous"
   },
   {
@@ -27054,7 +27305,7 @@
     "standardized_work_name": "Aquilare (\"Jazz\" um 1400)",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "Übertragung R. v. Ficker",
+    "edition": "Transcribed by Rudolf von Ficker",
     "work_key": "aquilare jazz um 1400::com anonymous"
   },
   {
@@ -29430,7 +29681,7 @@
     "standardized_work_name": "Pseaulme 86",
     "composer_name": "Jan Pietersz Sweelinck",
     "composer_id": "COM:Jan_Pieterszoon_Sweelinck",
-    "source_id": "Book II (1613)",
+    "source_id": "SRC:Sweelinck_1613a",
     "work_key": "pseaulme 86::com jan pieterszoon sweelinck"
   },
   {
@@ -29441,7 +29692,7 @@
     "standardized_work_name": "Pseaulme 81",
     "composer_name": "Jan Pietersz Sweelinck",
     "composer_id": "COM:Jan_Pieterszoon_Sweelinck",
-    "source_id": "Book IV (1621)",
+    "source_id": "SRC:Sweelinck_1621a",
     "work_key": "pseaulme 81::com jan pieterszoon sweelinck"
   },
   {
@@ -29482,7 +29733,7 @@
     "standardized_work_name": "Pseaulme 86",
     "composer_name": "Jan Pietersz Sweelinck",
     "composer_id": "COM:Jan_Pieterszoon_Sweelinck",
-    "source_id": "Book II (1613)",
+    "source_id": "SRC:Sweelinck_1613a",
     "work_key": "pseaulme 86::com jan pieterszoon sweelinck"
   },
   {
@@ -29493,7 +29744,7 @@
     "standardized_work_name": "Pseaulme 81",
     "composer_name": "Jan Pietersz Sweelinck",
     "composer_id": "COM:Jan_Pieterszoon_Sweelinck",
-    "source_id": "Book IV (1621)",
+    "source_id": "SRC:Sweelinck_1621a",
     "work_key": "pseaulme 81::com jan pieterszoon sweelinck"
   },
   {
@@ -29534,7 +29785,7 @@
     "standardized_work_name": "Pseaulme 86",
     "composer_name": "Jan Pietersz Sweelinck",
     "composer_id": "COM:Jan_Pieterszoon_Sweelinck",
-    "source_id": "Book II (1613)",
+    "source_id": "SRC:Sweelinck_1613a",
     "work_key": "pseaulme 86::com jan pieterszoon sweelinck"
   },
   {
@@ -29545,7 +29796,7 @@
     "standardized_work_name": "Pseaulme 81",
     "composer_name": "Jan Pietersz Sweelinck",
     "composer_id": "COM:Jan_Pieterszoon_Sweelinck",
-    "source_id": "Book IV (1621)",
+    "source_id": "SRC:Sweelinck_1621a",
     "work_key": "pseaulme 81::com jan pieterszoon sweelinck"
   },
   {
@@ -32673,7 +32924,7 @@
     "standardized_work_name": "Quand'io ero giovinetto",
     "composer_name": "Giovanni Gabrieli",
     "composer_id": "COM:Giovanni_Gabrieli",
-    "edition": "Einstein, The Golden Age of the Madrigal",
+    "edition": "EDN:Einstein_1942",
     "work_key": "quand io ero giovinetto::com giovanni gabrieli"
   },
   {
@@ -32694,7 +32945,7 @@
     "standardized_work_name": "O sonno, o della queta humida ombrosa",
     "composer_name": "Marco da Gagliano",
     "composer_id": "COM:Marco_da_Gagliano",
-    "edition": "Einstein, The Italian Madrigal",
+    "edition": "EDN:Einstein_1949",
     "work_key": "o sonno o della queta humida ombrosa::com marco da gagliano"
   },
   {
@@ -34139,7 +34390,6 @@
     "standardized_work_name": "Die Sonn, die ist verblichen",
     "composer_name": "Stephan Zirler",
     "composer_id": "COM:Stephan_Zirler",
-    "edition": "`",
     "work_key": "die sonn die ist verblichen::com stephan zirler"
   },
   {
@@ -37626,7 +37876,7 @@
     "standardized_work_name": "Kyrie and Sanctus from Missa Solemne",
     "composer_name": "Isaac",
     "composer_id": "COM:Heinrich_Isaac",
-    "edition": "transcribed and edited by Louise Cuyler",
+    "edition": "Transcribed by Denis Stevens and Stephen Tuttle",
     "work_key": "kyrie and sanctus from missa solemne::com heinrich isaac"
   },
   {
@@ -38296,7 +38546,7 @@
     "standardized_work_name": "Ce moys de may",
     "composer_name": "Janequin",
     "composer_id": "COM:Clement_Janequin",
-    "edition": "Textes conformes aux éditions d'Henry Expert",
+    "edition": "EDN:Expert_1897",
     "work_key": "ce moys de may::com clement janequin"
   },
   {
@@ -38307,7 +38557,7 @@
     "standardized_work_name": "Au joly, joly jeu du pousse avant",
     "composer_name": "Janequin",
     "composer_id": "COM:Clement_Janequin",
-    "edition": "Textes conformes aux éditions d'Henry Expert",
+    "edition": "EDN:Expert_1897",
     "work_key": "au joly joly jeu du pousse avant::com clement janequin"
   },
   {
@@ -38340,7 +38590,7 @@
     "standardized_work_name": "La nuit froide et sombre",
     "composer_name": "R. de Lassus",
     "composer_id": "COM:Orlando_di_Lasso",
-    "edition": "Textes conformes aux éditions d'Henry Expert",
+    "edition": "EDN:Lasso_1894",
     "work_key": "la nuit froide et sombre::com orlando di lasso"
   },
   {
@@ -38638,7 +38888,7 @@
     "standardized_work_name": "Missa Magne Deus",
     "composer_name": "Isaac",
     "composer_id": "COM:Heinrich_Isaac",
-    "edition": "Transcribed and edited by Louise Cuyler",
+    "edition": "Transcribed by Louise Cuyler",
     "work_key": "missa magne deus::com heinrich isaac"
   },
   {
@@ -41878,7 +42128,6 @@
     "composer_name": "Perotinus",
     "composer_id": "COM:Perotin",
     "edition": "EDN:Ficker_1930",
-    "work_edition_scan": "https://drive.google.com/file/d/1fvWLeZxzuMsrNfjI6HWhlCEmtp39gA_6/view?usp=share_link",
     "work_key": "sederunt principes::com perotin"
   },
   {
@@ -45684,7 +45933,6 @@
     "source_id": "SRC:Vienna_18810",
     "edition": "EDN:Isaac_1907",
     "edition_pages": "pp. 104–5",
-    "work_edition_scan": "https://drive.google.com/file/d/1m2owhlaAGQqhmnOvURgnlUhhLoK4gFHx/view?usp=share_link",
     "work_key": "si dormiero::com heinrich isaac"
   },
   {
@@ -46018,7 +46266,7 @@
     "standardized_work_name": "Helas madam",
     "composer_name": "Henry VIII",
     "composer_id": "COM:Henry_VIII",
-    "edition": "Harvard Anthology of Music, I (Davison & Apel); Examples of Music Before 1400 (Gleason)",
+    "edition": "EDN:Davison_1946; EDN:Gleason_1942",
     "work_key": "helas madam::com henry viii"
   },
   {
@@ -46029,7 +46277,7 @@
     "standardized_work_name": "Sancta Maria",
     "composer_name": "John Dunstable",
     "composer_id": "COM:John_Dunstaple",
-    "edition": "Harvard Anthology of Music, I (Davison & Apel); Examples of Music Before 1400 (Gleason)",
+    "edition": "EDN:Davison_1946; EDN:Gleason_1942",
     "work_key": "sancta maria::com john dunstaple"
   },
   {
@@ -46040,7 +46288,7 @@
     "standardized_work_name": "Stantipes",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "Harvard Anthology of Music, I (Davison & Apel); Examples of Music Before 1400 (Gleason)",
+    "edition": "EDN:Davison_1946; EDN:Gleason_1942",
     "work_key": "stantipes::com anonymous"
   },
   {
@@ -46051,7 +46299,7 @@
     "standardized_work_name": "Trotto",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "Harvard Anthology of Music, I (Davison & Apel); Examples of Music Before 1400 (Gleason)",
+    "edition": "EDN:Davison_1946; EDN:Gleason_1942",
     "work_key": "trotto::com anonymous"
   },
   {
@@ -46062,7 +46310,7 @@
     "standardized_work_name": "Gloria",
     "composer_name": "School of Worcester",
     "composer_id": "COM:Anonymous",
-    "edition": "Harvard Anthology of Music, I (Davison & Apel); Examples of Music Before 1400 (Gleason)",
+    "edition": "EDN:Davison_1946; EDN:Gleason_1942",
     "work_key": "gloria::com anonymous"
   },
   {
@@ -46073,7 +46321,7 @@
     "standardized_work_name": "Alleluia",
     "composer_name": "School of Worcester",
     "composer_id": "COM:Anonymous",
-    "edition": "Harvard Anthology of Music, I (Davison & Apel); Examples of Music Before 1400 (Gleason)",
+    "edition": "EDN:Davison_1946; EDN:Gleason_1942",
     "work_key": "alleluia::com anonymous"
   },
   {
@@ -46953,7 +47201,7 @@
     "standardized_work_name": "Alman a 4",
     "composer_name": "Thomas Tomkins",
     "composer_id": "COM:Thomas_Tomkins",
-    "edition": "transcribed and edited by Denis Stevens and Stephen Tuttle",
+    "edition": "Transcribed by Denis Stevens and Stephen Tuttle",
     "work_key": "alman a 4::com thomas tomkins"
   },
   {
@@ -46964,7 +47212,7 @@
     "standardized_work_name": "Pavan a 5",
     "composer_name": "Thomas Tomkins",
     "composer_id": "COM:Thomas_Tomkins",
-    "edition": "transcribed and edited by Denis Stevens and Stephen Tuttle",
+    "edition": "Transcribed by Denis Stevens and Stephen Tuttle",
     "work_key": "pavan a 5::com thomas tomkins"
   },
   {
@@ -46975,7 +47223,7 @@
     "standardized_work_name": "Fantasia a 3",
     "composer_name": "Thomas Tomkins",
     "composer_id": "COM:Thomas_Tomkins",
-    "edition": "transcribed and edited by Denis Stevens and Stephen Tuttle",
+    "edition": "Transcribed by Denis Stevens and Stephen Tuttle",
     "work_key": "fantasia a 3::com thomas tomkins"
   },
   {
@@ -46986,7 +47234,7 @@
     "standardized_work_name": "Toy, made at Poole Court",
     "composer_name": "Thomas Tomkins",
     "composer_id": "COM:Thomas_Tomkins",
-    "edition": "transcribed and edited by Denis Stevens and Stephen Tuttle",
+    "edition": "Transcribed by Denis Stevens and Stephen Tuttle",
     "work_key": "toy made at poole court::com thomas tomkins"
   },
   {
@@ -46997,7 +47245,7 @@
     "standardized_work_name": "Pavan and Galliard, Earl Strafford",
     "composer_name": "Thomas Tomkins",
     "composer_id": "COM:Thomas_Tomkins",
-    "edition": "transcribed and edited by Denis Stevens and Stephen Tuttle",
+    "edition": "Transcribed by Denis Stevens and Stephen Tuttle",
     "work_key": "pavan and galliard earl strafford::com thomas tomkins"
   },
   {
@@ -47008,7 +47256,7 @@
     "standardized_work_name": "Fancy",
     "composer_name": "Thomas Tomkins",
     "composer_id": "COM:Thomas_Tomkins",
-    "edition": "transcribed and edited by Denis Stevens and Stephen Tuttle",
+    "edition": "Transcribed by Denis Stevens and Stephen Tuttle",
     "work_key": "fancy::com thomas tomkins"
   },
   {
@@ -47019,7 +47267,7 @@
     "standardized_work_name": "Lady Folliot's Galliard",
     "composer_name": "Thomas Tomkins",
     "composer_id": "COM:Thomas_Tomkins",
-    "edition": "transcribed and edited by Denis Stevens and Stephen Tuttle",
+    "edition": "Transcribed by Denis Stevens and Stephen Tuttle",
     "work_key": "lady folliot s galliard::com thomas tomkins"
   },
   {
@@ -47030,7 +47278,7 @@
     "standardized_work_name": "Variations on \"What if a Day\"",
     "composer_name": "Thomas Tomkins",
     "composer_id": "COM:Thomas_Tomkins",
-    "edition": "transcribed and edited by Denis Stevens and Stephen Tuttle",
+    "edition": "Transcribed by Denis Stevens and Stephen Tuttle",
     "work_key": "variations on what if a day::com thomas tomkins"
   },
   {
@@ -47041,7 +47289,7 @@
     "standardized_work_name": "Fantasia a 6",
     "composer_name": "Thomas Tomkins",
     "composer_id": "COM:Thomas_Tomkins",
-    "edition": "transcribed and edited by Denis Stevens and Stephen Tuttle",
+    "edition": "Transcribed by Denis Stevens and Stephen Tuttle",
     "work_key": "fantasia a 6::com thomas tomkins"
   },
   {
@@ -47052,7 +47300,7 @@
     "standardized_work_name": "Pavan and Galliard a 6",
     "composer_name": "Thomas Tomkins",
     "composer_id": "COM:Thomas_Tomkins",
-    "edition": "transcribed and edited by Denis Stevens and Stephen Tuttle",
+    "edition": "Transcribed by Denis Stevens and Stephen Tuttle",
     "work_key": "pavan and galliard a 6::com thomas tomkins"
   },
   {
@@ -47063,7 +47311,7 @@
     "standardized_work_name": "Pavan a 5",
     "composer_name": "Thomas Tomkins",
     "composer_id": "COM:Thomas_Tomkins",
-    "edition": "transcribed and edited by Denis Stevens and Stephen Tuttle",
+    "edition": "Transcribed by Denis Stevens and Stephen Tuttle",
     "work_key": "pavan a 5::com thomas tomkins"
   },
   {
@@ -47074,7 +47322,7 @@
     "standardized_work_name": "Fantasia a 3",
     "composer_name": "Thomas Tomkins",
     "composer_id": "COM:Thomas_Tomkins",
-    "edition": "transcribed and edited by Denis Stevens and Stephen Tuttle",
+    "edition": "Transcribed by Denis Stevens and Stephen Tuttle",
     "work_key": "fantasia a 3::com thomas tomkins"
   },
   {
@@ -47085,7 +47333,7 @@
     "standardized_work_name": "In Nomine a 3",
     "composer_name": "Thomas Tomkins",
     "composer_id": "COM:Thomas_Tomkins",
-    "edition": "transcribed and edited by Denis Stevens and Stephen Tuttle",
+    "edition": "Transcribed by Denis Stevens and Stephen Tuttle",
     "work_key": "in nomine a 3::com thomas tomkins"
   },
   {
@@ -47096,7 +47344,7 @@
     "standardized_work_name": "Miserere",
     "composer_name": "Thomas Tomkins",
     "composer_id": "COM:Thomas_Tomkins",
-    "edition": "transcribed and edited by Denis Stevens and Stephen Tuttle",
+    "edition": "Transcribed by Denis Stevens and Stephen Tuttle",
     "work_key": "miserere::com thomas tomkins"
   },
   {
@@ -47107,7 +47355,7 @@
     "standardized_work_name": "A Sad Pavan, for these distracted times",
     "composer_name": "Thomas Tomkins",
     "composer_id": "COM:Thomas_Tomkins",
-    "edition": "transcribed and edited by Denis Stevens and Stephen Tuttle",
+    "edition": "Transcribed by Denis Stevens and Stephen Tuttle",
     "work_key": "a sad pavan for these distracted times::com thomas tomkins"
   },
   {
@@ -47118,7 +47366,7 @@
     "standardized_work_name": "Worster Brawls",
     "composer_name": "Thomas Tomkins",
     "composer_id": "COM:Thomas_Tomkins",
-    "edition": "transcribed and edited by Denis Stevens and Stephen Tuttle",
+    "edition": "Transcribed by Denis Stevens and Stephen Tuttle",
     "work_key": "worster brawls::com thomas tomkins"
   },
   {
@@ -47129,7 +47377,7 @@
     "standardized_work_name": "Variations on \"Robin Hood\"",
     "composer_name": "Thomas Tomkins",
     "composer_id": "COM:Thomas_Tomkins",
-    "edition": "transcribed and edited by Denis Stevens and Stephen Tuttle",
+    "edition": "Transcribed by Denis Stevens and Stephen Tuttle",
     "work_key": "variations on robin hood::com thomas tomkins"
   },
   {
@@ -47140,7 +47388,7 @@
     "standardized_work_name": "Fantasia a 3",
     "composer_name": "Thomas Tomkins",
     "composer_id": "COM:Thomas_Tomkins",
-    "edition": "transcribed and edited by Denis Stevens and Stephen Tuttle",
+    "edition": "Transcribed by Denis Stevens and Stephen Tuttle",
     "work_key": "fantasia a 3::com thomas tomkins"
   },
   {
@@ -47151,7 +47399,7 @@
     "standardized_work_name": "Fantasia a 6",
     "composer_name": "Thomas Tomkins",
     "composer_id": "COM:Thomas_Tomkins",
-    "edition": "transcribed and edited by Denis Stevens and Stephen Tuttle",
+    "edition": "Transcribed by Denis Stevens and Stephen Tuttle",
     "work_key": "fantasia a 6::com thomas tomkins"
   },
   {
@@ -50867,7 +51115,7 @@
     "standardized_work_name": "Missa Carminum, Kyrie and Gloria",
     "composer_name": "Heinrich Isaac",
     "composer_id": "COM:Heinrich_Isaac",
-    "edition": "Chorwerk 7 (Heyden)",
+    "edition": "EDN:Isaac_1930",
     "work_key": "missa carminum kyrie and gloria::com heinrich isaac"
   },
   {
@@ -50878,7 +51126,6 @@
     "standardized_work_name": "Innsbruck, ich muss dich lassen",
     "composer_name": "Heinrich Isaac",
     "composer_id": "COM:Heinrich_Isaac",
-    "edition": "Chorwerk 7 (Heyden)",
     "work_key": "innsbruck ich muss dich lassen::com heinrich isaac"
   },
   {
@@ -51057,7 +51304,7 @@
     "composer_name": "Antonio de Cabezon",
     "composer_id": "COM:Antonio_de_Cabezon",
     "source_id": "Diferencias",
-    "edition": "Harvard Anthology of Music I (Davison & Apel)",
+    "edition": "EDN:Davison_1946",
     "work_key": "diferencias sobre el canto de caballero::com antonio de cabezon"
   },
   {

@@ -46,6 +46,31 @@ async function main() {
     assert.equal(typeof results[method], "function", `Missing ${method}`);
   }
   const database = await DB.loadData();
+  for (const edition of analysis.ranking(database, database.concerts, "editions")) {
+    const filters = edition.id ? { edition: edition.id } : { editionText: edition.name };
+    const concerts = results.authorityConcerts(database, filters);
+    assert.equal(concerts.length, edition.count, `Edition count matches analysis: ${edition.name}`);
+    assert.ok(results.selectionLabel(filters, database));
+    concerts.forEach((concert) => {
+      const hits = results.hits(concert, filters, database).programs;
+      assert.ok(hits.length);
+      assert.ok(hits.every((program) => results.editionMatches(program, filters)));
+    });
+  }
+  assert.ok(!results.editionMatches({ edition: "EDN:Example_1" }, { edition: "EDN:Example" }), "Match complete edition IDs");
+  assert.ok(results.editionMatches({ edition: "EDN:Other; BIB:Example" }, { edition: "BIB:Example" }), "Match a second edition reference");
+  assert.equal(results.authorityConcerts(database, { edition: "EDN:Does_not_exist" }).length, 0);
+  const aubryConcerts = database.concerts.filter((concert) => concert.programs.some((program) => program.edition_ids.some((id) => {
+    const edition = database.editionsById.get(id);
+    return [edition?.author, edition?.editor].some((name) => name?.includes("Aubry"));
+  })));
+  const aubrySearch = results.chronologyConcerts(database, { query: "Aubry" });
+  assert.ok(aubrySearch.length >= aubryConcerts.length && aubryConcerts.length > 0);
+  aubryConcerts.forEach((concert) => {
+    assert.ok(aubrySearch.includes(concert), "Free-text search includes edition editors");
+    assert.ok(results.hits(concert, { query: "Aubry" }, database).programs.some((program) => program.editionSearchText.includes("Aubry")),
+      "Edition editor searches expose the corresponding program entries");
+  });
   const josquin = "COM:Josquin_des_Prez";
   const gurlitt = "PER:Wilibald_Gurlitt";
   const source = "SRC:Bamberg_115";

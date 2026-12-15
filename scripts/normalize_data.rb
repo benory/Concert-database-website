@@ -313,6 +313,7 @@ def normalize_editions(records)
       "volume" => temporal(record["Volume"] || record["volume"]),
       "edition" => temporal(record["Edition"] || record["edition"]),
       "series" => clean(record["Series"] || record["series"]),
+      "series_volume" => temporal(record["Series Volume"] || record["series_volume"]),
       "location" => clean(record["Location"] || record["location"]),
       "publisher" => clean(record["Publisher"] || record["publisher"]),
       "publication_year" => temporal(record["Publication Year"] || record["publication_year"]),

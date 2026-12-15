@@ -306,6 +306,12 @@
       program.canonical_composer = program.canonical_composers.join("; ");
       program.composer_credits = composerCredits(program, composersById);
       program.source_ids = String(program.source_id || "").match(/\bSRC:[\p{L}\p{N}_.-]+/gu) || [];
+      program.edition_ids = [...new Set(String(program.edition || "").match(/\b(?:EDN|BIB):[\p{L}\p{N}_.-]+/gu) || [])];
+      program.editionSearchText = [program.edition, ...program.edition_ids.flatMap((identifier) => {
+        const edition = editionsById.get(identifier);
+        return edition ? [edition.author, edition.editor, edition.article_title, edition.container_title,
+          edition.series, edition.volume, edition.series_volume, edition.publication_year] : [];
+      })].filter(Boolean).join(" ").replace(/<\/?i>/gi, "");
       program.work_key = program.work_key || `${normalize(program.standardized_work_name || program.work_name)}::${normalize(program.composer_id || program.canonical_composer || program.composer_name)}`;
       if (!programsByConcert.has(program.concert_id)) programsByConcert.set(program.concert_id, []);
       programsByConcert.get(program.concert_id).push(program);
@@ -374,7 +380,7 @@
             composerPerformances: 0,
           });
           const person = people.get(key);
-          person.roles.add(entry.role || ({ introduction: "Introduction", direction: "Direction", performers: "Performer" }[group]));
+          person.roles.add(entry.role || ({ introduction: "Introduction", direction: "Director", performers: "Performer" }[group]));
           person.concertIds.add(concert.id);
         });
       });
@@ -388,7 +394,7 @@
             return [entry.id, entry.name, entry.role, ...(person?.aliases || [])];
           }),
         ...concert.programs.flatMap((program) => [
-          program.work_name, program.standardized_work_name, program.composer_name,
+          program.work_name, program.standardized_work_name, program.composer_name, program.editionSearchText,
           program.canonical_composer, ...program.canonical_composers,
           program.composer_id, ...program.composer_ids, program.source_id,
           ...program.source_ids.flatMap((identifier) => {

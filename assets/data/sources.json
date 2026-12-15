@@ -115,6 +115,11 @@
     "diamm_url": "https://www.diamm.ac.uk/sources/863/"
   },
   {
+    "id": "SRC:Darmstadt_3471",
+    "sigla": "D-DS 3471",
+    "diamm_url": "https://www.diamm.ac.uk/sources/30/"
+  },
+  {
     "id": "SRC:Leipzig_1494",
     "sigla": "D-LEu MS 1494",
     "alias": "Apel Codex",
@@ -199,6 +204,11 @@
     "rism_url": "https://rism.online/sources/990018825"
   },
   {
+    "id": "SRC:Marenzio_1594a",
+    "sigla": "Di Luca Marenzio... Madrigali a sei voci (Antwerp: Pierre Phalèse & Jean Bellère, 1594)",
+    "rism_url": "https://rism.online/sources/990039265"
+  },
+  {
     "id": "SRC:Attaingnant_1530a",
     "sigla": "Dixhuit basses dances garnies de (Paris: Pierre Attaingnant, 1530)",
     "rism_url": "https://rism.online/sources/993104040"
@@ -270,6 +280,10 @@
   {
     "id": "SRC:Paris_5198",
     "sigla": "F-Pa Ms-5198 réserve"
+  },
+  {
+    "id": "SRC:Paris_12483",
+    "sigla": "F-Pnm Français 12483"
   },
   {
     "id": "SRC:Paris_146",
@@ -417,6 +431,11 @@
     "diamm_url": "https://www.diamm.ac.uk/sources/918/"
   },
   {
+    "id": "SRC:London_978",
+    "sigla": "GB-Lbl Harley 978",
+    "diamm_url": "https://www.diamm.ac.uk/sources/434/"
+  },
+  {
     "id": "SRC:London_1591",
     "sigla": "GB-Lbl MS Mus. 1591",
     "alias": "My Ladye Nevells Booke"
@@ -435,6 +454,31 @@
     "id": "SRC:Hofhaimer_1539a",
     "sigla": "Harmoniae poeticae (Nuremberg: Johann Petreius, 1539)",
     "rism_url": "https://rism.online/sources/993104250"
+  },
+  {
+    "id": "SRC:Petrucci_1501a",
+    "sigla": "Harmonice musices Odhecaton A (Venice: Ottaviano Petrucci, 1501)",
+    "rism_url": "https://rism.online/sources/993103756"
+  },
+  {
+    "id": "SRC:Petrucci_1503a",
+    "sigla": "Harmonice musices Odhecaton A (Venice: Ottaviano Petrucci, 1503)",
+    "rism_url": "https://rism.online/sources/993103773"
+  },
+  {
+    "id": "SRC:Susato_1551c",
+    "sigla": "Het derde musyck boexken (Antwerp: Tylman Susato, 1551)",
+    "rism_url": "https://rism.online/sources/991003882"
+  },
+  {
+    "id": "SRC:Susato_1551a",
+    "sigla": "Het ierste musyck boexken (Antwerp: Tylman Susato, 1551)",
+    "rism_url": "https://rism.online/sources/993120009"
+  },
+  {
+    "id": "SRC:Phalese_1552a",
+    "sigla": "Hortus musarum (Leuven: Pierre Phalèse, 1552)",
+    "rism_url": "https://rism.online/sources/993120042"
   },
   {
     "id": "SRC:Ott_1544a",
@@ -557,7 +601,7 @@
   },
   {
     "id": "SRC:Lasso_1555a",
-    "sigla": "Il primo libro dovesi contengono madrigali, vilanesche, canzoni francesi, e motetti a quattro voci (Antwerp: Tielman Susato, 1555)",
+    "sigla": "Il primo libro dovesi contengono madrigali, vilanesche, canzoni francesi, e motetti a quattro voci (Antwerp: Tylman Susato, 1555)",
     "rism_url": "https://rism.online/sources/990036543"
   },
   {
@@ -569,6 +613,11 @@
     "id": "SRC:Rore_1574a",
     "sigla": "Il quinto libro di madrigali a cinque voci (Venice: Antonio Gardano, 1574)",
     "rism_url": "https://rism.online/sources/993120601"
+  },
+  {
+    "id": "SRC:Rore_1557a",
+    "sigla": "Il secondo libro de madregali a quatro voci (Venice: Antonio Gardano, 1557)",
+    "rism_url": "https://rism.online/sources/993120193"
   },
   {
     "id": "SRC:Monteverdi_1590a",
@@ -630,9 +679,29 @@
     "alias": "Tablature of the Monestary of the Holy Spirit, Kraków"
   },
   {
+    "id": "SRC:Susato_1549a",
+    "sigla": "L'unziesme Livre Contenant Vingt & Neuf Chansons (Antwerp: Tylman Susato, 1549)",
+    "rism_url": "https://rism.online/sources/993104592"
+  },
+  {
     "id": "SRC:Petrucci_1508a",
     "sigla": "Laude libro secondo (Venice: Ottaviano Petrucci, 1508)",
     "rism_url": "https://rism.online/sources/993103819"
+  },
+  {
+    "id": "SRC:Susato_1545a",
+    "sigla": "Le Dixiesme Livre Contenant ... (Antwerp: Tylman Susato, 1545)",
+    "rism_url": "https://rism.online/sources/993104436"
+  },
+  {
+    "id": "SRC:Manchicourt_1545a",
+    "sigla": "Le Neufiesme Livre Des Chansons a quatre parties (Antwerp: Tylman Susato, 1545)",
+    "rism_url": "https://rism.online/sources/990039027"
+  },
+  {
+    "id": "SRC:Crecquillon_1544a",
+    "sigla": "Le Tiers Livre de Chansons a Quatre Parties Composees par Maistre Thomas Cricquillon (Antwerp: Tylman Susato, 1544)",
+    "rism_url": "https://rism.online/sources/993104391"
   },
   {
     "id": "SRC:Cifra_1615a",
@@ -648,6 +717,16 @@
     "id": "SRC:Lasso_1581a",
     "sigla": "Libro de villanelle, moresche, et altre canzoni (Paris: Adrian Le Roy & Robert Ballard, 1581)",
     "rism_url": "https://rism.online/sources/990036716"
+  },
+  {
+    "id": "SRC:Sweelinck_1621a",
+    "sigla": "Livre quatriesme et conclusionnal des pseaumes de David, nouvellement mis en musique, à 4, 5, 6, 7, 8 parties (Haarlem: David van Horenbeeck, 1621)",
+    "rism_url": "https://rism.online/sources/990063520"
+  },
+  {
+    "id": "SRC:Sweelinck_1613a",
+    "sigla": "Livre second des pseaumes de David ... à 4, 5, 6, 7, 8 parties (Amsterdam: Hendrik Barentsen, 1613)",
+    "rism_url": "https://rism.online/sources/990063515"
   },
   {
     "id": "SRC:Hassler_1601a",
@@ -685,6 +764,11 @@
     "sigla": "Melismata (London: William Stansby and Thomas Adams, 1611)"
   },
   {
+    "id": "SRC:Gomolka_1580a",
+    "sigla": "Melodiae ná psałterz polski (Krakow: Lazarus, 1580)",
+    "rism_url": "https://rism.online/sources/990022100"
+  },
+  {
     "id": "SRC:Monteverdi_1650a",
     "sigla": "Messa et salmi concertati (Venice: Alessandro Vincenti, 1650)",
     "rism_url": "https://rism.online/sources/990042044"
@@ -703,6 +787,16 @@
     "id": "SRC:La_Rue_1503a",
     "sigla": "Misse Petri de La Rue (Venice: Ottaviano Petrucci, 1503)",
     "rism_url": "https://rism.online/sources/990036505"
+  },
+  {
+    "id": "SRC:Gardano_1551a",
+    "sigla": "Motetta trium vocum (Venice: Antonio Gardano, 1551)",
+    "rism_url": "https://rism.online/sources/993104657"
+  },
+  {
+    "id": "SRC:East_1588a",
+    "sigla": "Musica Transalpina (London: Thomas East, 1588)",
+    "rism_url": "https://rism.online/sources/993120855"
   },
   {
     "id": "SRC:Franck_1608a",
@@ -755,9 +849,9 @@
     "rism_url": "https://rism.online/sources/990007799"
   },
   {
-    "id": "SRC:Petrucci_1501a",
-    "sigla": "Odhecaton (Venice: Ottaviano Petrucci, 1501)",
-    "rism_url": "https://rism.online/sources/993103756"
+    "id": "SRC:Zielenski_1611a",
+    "sigla": "Offertoria toitus anni (Venice: Giacomo Vincenti, 1611)",
+    "rism_url": "https://rism.online/sources/990069886"
   },
   {
     "id": "SRC:Bendusi_1553a",
@@ -797,6 +891,11 @@
   {
     "id": "SRC:Byrd_1611a",
     "sigla": "Psalmes, songs and sonnets (London: Thomas Snodham, 1611)"
+  },
+  {
+    "id": "SRC:Berg_1554a",
+    "sigla": "Psalmorum selectorum, tomus 4 (Nuremberg: Johann Berg and Ulrich Neuber, 1554)",
+    "rism_url": "https://rism.online/sources/993120091"
   },
   {
     "id": "SRC:Snodham_1611a",
@@ -842,6 +941,11 @@
   {
     "id": "SRC:Finck_1536a",
     "sigla": "Schöne auszerlesne Lieder (Nuremberg: Hieronymus Formschneider, 1536)"
+  },
+  {
+    "id": "SRC:Bertrand_1578a",
+    "sigla": "Second livre des amours de P. de Ronsard (Paris: Adrian Le Roy & Robert Ballard, 1578)",
+    "rism_url": "https://rism.online/sources/990005197"
   },
   {
     "id": "SRC:Rhau_1545b",
@@ -909,6 +1013,11 @@
     "id": "SRC:Short_1603a",
     "sigla": "The Third and Last Booke of Songs or Aires (London: Peter Short and Thomas Adams, 1603)",
     "rism_url": "https://rism.online/sources/990015238"
+  },
+  {
+    "id": "SRC:Morley_1601a",
+    "sigla": "The Triumphes of Oriana (London: Thomas East, 1601)",
+    "rism_url": "https://rism.online/sources/993121110"
   },
   {
     "id": "SRC:Besard_1603a",

@@ -2198,6 +2198,11 @@
     "viaf_url": "http://viaf.org/viaf/100241877"
   },
   {
+    "id": "PER:Gregor_Bockeler",
+    "name": "Gregor Bockeler",
+    "aliases": []
+  },
+  {
     "id": "PER:Grete_Heukeshoven",
     "name": "Grete Heukeshoven",
     "aliases": []
@@ -2335,6 +2340,11 @@
   {
     "id": "PER:Hans_Brenner",
     "name": "Hans Brenner",
+    "aliases": []
+  },
+  {
+    "id": "PER:Hans_Curjel",
+    "name": "Hans Curjel",
     "aliases": []
   },
   {

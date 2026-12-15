@@ -10,7 +10,6 @@
   const rankingChart = document.getElementById("analysis-ranking-chart");
   const placeTable = document.getElementById("analysis-place-table");
   const summary = document.getElementById("analysis-summary");
-  const groupSelect = document.getElementById("analysis-group");
   const placeSelect = document.getElementById("analysis-place-filter");
   const countrySelect = document.getElementById("analysis-country-filter");
   const rankingMore = document.getElementById("analysis-ranking-more");
@@ -23,20 +22,34 @@
   const dateReset = document.getElementById("analysis-date-reset");
   const placeVisibleCount = document.getElementById("analysis-place-visible-count");
   const INITIAL_RANKING_LIMIT = 20;
-  const INITIAL_PLACE_LIMIT = 15;
+  const INITIAL_PERFORMER_LIMIT = 12;
+  const INITIAL_EDITION_LIMIT = 10;
+  const INITIAL_PLACE_LIMIT = 17;
   let database;
   const expandedRankings = new Set();
   let showAllPlaces = false;
 
   function chronologyLabel(state) {
     const first = state.start === Analysis.EARLY_YEAR ? "≤1915" : state.start;
-    return state.end === Analysis.EARLY_YEAR ? "≤1915" : `${first}–${state.end}`;
+    return state.start === state.end ? String(first) : `${first}–${state.end}`;
+  }
+
+  function selectionSuffix(state) {
+    const location = state.place || state.country;
+    const geography = location ? ` in ${location}` : "";
+    const { min, max } = Analysis.bounds(database);
+    if (state.start === min && state.end === max) return geography;
+    const sameCentury = Math.floor(state.start / 100) === Math.floor(state.end / 100);
+    const dates = state.start !== state.end && state.start > Analysis.EARLY_YEAR && sameCentury
+      ? `${state.start}–${String(state.end).slice(-2)}` : chronologyLabel(state);
+    return `${geography}, ${dates}`;
   }
 
   function initialState() {
     const params = new URLSearchParams(window.location.search);
     return {
       metric: params.get("metric") === "performances" ? "performances" : "programs",
+      editionCount: params.get("edition_count") === "pieces" ? "pieces" : "concerts",
       group: params.get("group") === "decade" ? "decade" : "year",
       place: params.get("place") || "",
       country: params.get("country") || "",
@@ -49,7 +62,8 @@
   function currentState() {
     return {
       metric: document.querySelector("[data-analysis-metric][aria-pressed=true]")?.dataset.analysisMetric || "programs",
-      group: groupSelect?.value || "year",
+      editionCount: document.querySelector("[data-analysis-edition-count][aria-pressed=true]")?.dataset.analysisEditionCount || "concerts",
+      group: document.querySelector("[data-analysis-group][aria-pressed=true]")?.dataset.analysisGroup || "year",
       place: placeSelect?.value || "",
       country: countrySelect?.value || "",
       ranking: document.querySelector("[data-analysis-ranking][aria-pressed=true]")?.dataset.analysisRanking || "composers",
@@ -61,6 +75,7 @@
   function persist(state) {
     const params = new URLSearchParams();
     if (state.metric !== "programs") params.set("metric", state.metric);
+    if (state.editionCount === "pieces") params.set("edition_count", "pieces");
     if (state.group !== "year") params.set("group", state.group);
     if (state.place) params.set("place", state.place);
     if (state.country) params.set("country", state.country);
@@ -123,7 +138,9 @@
       const labelX = (x + barWidth / 2).toFixed(2);
       const showTick = index === 0 || index === lastPoint || index % labelEvery === 0 && (lastPoint - index) * slot >= 55.25;
       const tick = DB.escapeHtml(label);
-      const marks = `<rect class="chart-bar-mark${outside ? " is-outside-range" : ""}" x="${x.toFixed(2)}" y="${y.toFixed(2)}" width="${barWidth.toFixed(2)}" height="${barHeight.toFixed(2)}"><title>${DB.escapeHtml(label)}: ${value}</title></rect>`;
+      const intensity = value / maximum;
+      const color = `rgb(${[[185, 36], [212, 91], [194, 69]].map(([light, dark]) => Math.round(light + (dark - light) * intensity)).join(", ")})`;
+      const marks = `<rect class="chart-bar-mark${outside ? " is-outside-range" : ""}" x="${x.toFixed(2)}" y="${y.toFixed(2)}" width="${barWidth.toFixed(2)}" height="${barHeight.toFixed(2)}" style="fill:${color}"><title>${DB.escapeHtml(label)}: ${value}</title></rect>`;
       return `<g>${marks}${showTick ? `<text class="chart-axis-label" x="${labelX}" y="${height - 15.3}" text-anchor="middle">${tick}</text>` : ""}</g>`;
     }).join("");
     const guideValues = [0, Math.ceil(maximum / 2), maximum];
@@ -160,9 +177,19 @@
     return `${parsed.pathname}${parsed.search}`;
   }
 
+  function editionCitation(edition) {
+    const bibliography = window.ConcertBibliography;
+    const citation = bibliography.note({ ...edition, series: "", series_volume: "", publisher: "", location: "" });
+    const titles = bibliography.titles(edition).sort((a, b) => b.length - a.length);
+    if (!titles.length) return DB.escapeHtml(citation);
+    const pattern = new RegExp(`(${titles.map((title) => title.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})`, "g");
+    return citation.split(pattern).map((part) => titles.includes(part)
+      ? `<cite>${DB.escapeHtml(part)}</cite>` : DB.escapeHtml(part)).join("");
+  }
+
   function rankLabel(row, state) {
     const escape = DB.escapeHtml;
-    const link = (url, label) => `<a href="${escape(resultUrl(url, state))}">${label}</a>`;
+    const link = (url, label, className = "") => `<a${className ? ` class="${escape(className)}"` : ""} href="${escape(resultUrl(url, state))}">${label}</a>`;
     let label = escape(row.name);
     let detail = row.detail || "";
     if (state.ranking === "composers") {
@@ -182,16 +209,19 @@
       if (printTitle) label = `<i>${escape(printTitle)}</i>${escape(row.name.slice(printTitle.length))}`;
       label = link(url, label);
     } else if (state.ranking === "editions") {
-      if (row.edition) label = `<span title="${escape(window.ConcertBibliography.note(row.edition))}">${label}</span>`;
+      if (row.edition) label = editionCitation(row.edition);
+      label = link(DB.url("/concerts/", row.id ? { edition: row.id } : { edition_text: row.name }), label, "edition-citation-link");
+      detail = "";
     } else if (state.ranking === "performers") {
       const person = { ...database.people.get(row.id || DB.normalize(row.name)), ...row.person, id: row.id, name: row.name };
-      label = DB.personLink(person, [...row.roles].join("; "));
+      const position = String(person.position || "").trim();
+      label = DB.personLink(person, position || [...row.roles].join("; "));
       label = label.replace(/href="[^"]*"/, `href="${escape(resultUrl(DB.personConcertsUrl(row), state))}"`);
       const dating = DB.lifeDating(person.birth_year, person.death_year);
       if (dating) {
         label += ` <span class="composer-dates">(${dating.prefix ? `${escape(dating.prefix)} ` : ""}${escape(dating.years)})</span>`;
       }
-      detail = [...row.roles].join(" · ");
+      detail = position || [...row.roles].join(" · ");
     }
     return `${label}${detail ? `<small class="rank-detail">${escape(detail)}</small>` : ""}`;
   }
@@ -200,23 +230,40 @@
     const chart = panel === "ranking" ? rankingChart : document.getElementById("analysis-performers-chart");
     if (!chart) return;
     const type = Analysis.types[state.ranking];
-    const allRanked = Analysis.ranking(database, concerts, state.ranking);
+    const editionsSelected = state.ranking === "editions";
+    const perPiece = editionsSelected && state.editionCount === "pieces";
+    const unit = perPiece ? "pieces" : type.unit;
+    const note = perPiece ? "Each edition counts once per performed piece." : type.note;
+    if (panel === "ranking") {
+      const countToggle = document.getElementById("analysis-edition-count");
+      if (countToggle) countToggle.hidden = !editionsSelected;
+      const headingUnit = document.getElementById("analysis-ranking-unit");
+      if (headingUnit) headingUnit.hidden = editionsSelected;
+      const editionUnit = document.getElementById("analysis-edition-unit");
+      if (editionUnit) {
+        editionUnit.hidden = !editionsSelected;
+        editionUnit.textContent = perPiece ? "Pieces" : "Concerts";
+      }
+    }
+    const allRanked = Analysis.ranking(database, concerts, state.ranking, state.editionCount);
     const expanded = expandedRankings.has(state.ranking);
-    const ranked = expanded ? allRanked : allRanked.slice(0, INITIAL_RANKING_LIMIT);
+    const initialLimit = state.ranking === "performers" ? INITIAL_PERFORMER_LIMIT
+      : state.ranking === "editions" ? INITIAL_EDITION_LIMIT : INITIAL_RANKING_LIMIT;
+    const ranked = expanded ? allRanked : allRanked.slice(0, initialLimit);
     const maximum = ranked[0]?.count || 1;
-    DB.setText(`#analysis-${panel}-title`, type.title);
-    DB.setText(`#analysis-${panel}-unit`, type.unit === "concerts" ? "Concerts" : "Performed items");
-    DB.setText(`#analysis-${panel}-note`, type.note);
+    DB.setText(`#analysis-${panel}-title`, `${type.title}${selectionSuffix(state)}`);
+    DB.setText(`#analysis-${panel}-unit`, unit === "concerts" ? "Concerts" : unit === "pieces" ? "Pieces" : "Performed items");
+    DB.setText(`#analysis-${panel}-note`, note);
     chart.setAttribute("role", ranked.length ? "list" : "status");
-    chart.setAttribute("aria-label", `${ranked.length} of ${allRanked.length} ${type.label} ranked by ${type.unit}.`);
-    chart.innerHTML = ranked.length ? ranked.map((row, index) => `<div class="ranked-bar" role="listitem"><span class="rank-number">${index + 1}</span><span class="rank-label">${rankLabel(row, state)}</span><span class="rank-track" aria-hidden="true"><span style="width:${(row.count / maximum * 100).toFixed(2)}%"></span></span><strong title="${row.count} ${type.unit}">${row.count.toLocaleString()}</strong></div>`).join("") : `<p class="chart-empty">No ${type.label} recorded for this selection.</p>`;
+    chart.setAttribute("aria-label", `${ranked.length} of ${allRanked.length} ${type.label} ranked by ${unit}.`);
+    chart.innerHTML = ranked.length ? ranked.map((row, index) => `<div class="ranked-bar" role="listitem"><span class="rank-number">${index + 1}</span><span class="rank-label">${rankLabel(row, state)}</span><span class="rank-track" aria-hidden="true"><span style="width:${(row.count / maximum * 100).toFixed(2)}%"></span></span><strong title="${row.count} ${unit}">${row.count.toLocaleString()}</strong></div>`).join("") : `<p class="chart-empty">No ${type.label} recorded for this selection.</p>`;
     updateExpansionControl(
       panel === "ranking" ? rankingMore : document.getElementById("analysis-performers-more"),
       panel === "ranking" ? rankingVisibleCount : document.getElementById("analysis-performers-visible-count"),
       ranked.length,
       allRanked.length,
       type.label,
-      INITIAL_RANKING_LIMIT,
+      initialLimit,
       expanded,
     );
   }
@@ -239,6 +286,7 @@
 
   function renderPlaceTable(concerts, state) {
     if (!placeTable) return;
+    DB.setText("#analysis-place-title", `Places${selectionSuffix(state)}`);
     const allTotals = placeTotals(concerts);
     const totals = showAllPlaces ? allTotals : allTotals.slice(0, INITIAL_PLACE_LIMIT);
     placeTable.innerHTML = totals.length ? totals.map((row) => `<tr><th scope="row"><a href="${DB.escapeHtml(resultUrl(DB.url("/concerts/", { place: row.place }), state))}">${DB.escapeHtml(row.place)}</a></th><td>${row.programs.toLocaleString()}</td><td>${row.performances.toLocaleString()}</td></tr>`).join("") : '<tr><td colspan="3" class="table-empty">No places match this selection.</td></tr>';
@@ -256,7 +304,8 @@
   function render() {
     const state = currentState();
     persist(state);
-    const activityTitle = `${state.metric === "performances" ? "Performed items" : "Programs"} by ${state.group === "decade" ? "Decade" : "Year"}`;
+    const metricTitle = state.metric === "performances" ? "Performed items" : "Programs";
+    const activityTitle = `${metricTitle}${selectionSuffix(state) || ` by ${state.group === "decade" ? "Decade" : "Year"}`}`;
     DB.setText("#analysis-activity-title", activityTitle);
     const concerts = selectedConcerts(state);
     const itemCount = concerts.reduce((total, concert) => total + concert.programs.length, 0);
@@ -317,6 +366,15 @@
         render();
       });
     });
+    document.querySelectorAll("[data-analysis-edition-count]").forEach((button) => {
+      button.setAttribute("aria-pressed", String(button.dataset.analysisEditionCount === state.editionCount));
+      button.addEventListener("click", () => {
+        document.querySelectorAll("[data-analysis-edition-count]").forEach((candidate) => {
+          candidate.setAttribute("aria-pressed", String(candidate === button));
+        });
+        render();
+      });
+    });
     document.querySelectorAll("[data-analysis-secondary]").forEach((button) => {
       button.setAttribute("aria-pressed", String(button.dataset.analysisSecondary === state.secondary));
       button.addEventListener("click", () => {
@@ -339,10 +397,15 @@
         render();
       });
     });
-    if (groupSelect) {
-      groupSelect.value = state.group;
-      groupSelect.addEventListener("change", render);
-    }
+    document.querySelectorAll("[data-analysis-group]").forEach((button) => {
+      button.setAttribute("aria-pressed", String(button.dataset.analysisGroup === state.group));
+      button.addEventListener("click", () => {
+        document.querySelectorAll("[data-analysis-group]").forEach((candidate) => {
+          candidate.setAttribute("aria-pressed", String(candidate === button));
+        });
+        render();
+      });
+    });
     if (countrySelect) {
       const programCounts = new Map();
       database.concerts.forEach((concert) => {

@@ -178,11 +178,15 @@
     setupMapToggle();
     const autocomplete = Autocomplete?.setup(search, database, {
       onChoose(suggestion) {
-        if (!["city", "country", "source"].includes(suggestion.kind)) return false;
+        if (!["city", "country", "source", "edition"].includes(suggestion.kind)) return false;
         const filters = currentFilters();
         filters.query = suggestion.name;
         const params = new URLSearchParams({ q: filters.query });
         if (suggestion.kind === "source") params.set("source", suggestion.id);
+        if (suggestion.kind === "edition") {
+          params.delete("q");
+          params.set("edition", suggestion.id);
+        }
         if (suggestion.kind === "city") params.set("city", suggestion.name);
         if (suggestion.kind === "country") params.set("country", suggestion.name);
         if (filters.from > MapUI.TIMELINE_MIN) params.set("from", filters.from);

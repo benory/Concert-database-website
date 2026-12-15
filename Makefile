@@ -6,13 +6,14 @@ PROGRAMS_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmW
 COMPOSERS_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmWzRzMWzJjjU9kShRd4KU/export?format=csv&gid=70240979&range=A:P
 PEOPLE_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmWzRzMWzJjjU9kShRd4KU/gviz/tq?tqx=out:json&gid=1536272733&range=A:N&headers=1
 SOURCES_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmWzRzMWzJjjU9kShRd4KU/gviz/tq?tqx=out:json&gid=1344935347&range=A:G&headers=1
-EARLY_EDITIONS_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmWzRzMWzJjjU9kShRd4KU/gviz/tq?tqx=out:json&gid=327907017&range=A:L&headers=1
+EARLY_EDITIONS_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmWzRzMWzJjjU9kShRd4KU/gviz/tq?tqx=out:json&gid=327907017&range=A:N&headers=1
 BIBLIOGRAPHY_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmWzRzMWzJjjU9kShRd4KU/gviz/tq?tqx=out:json&gid=1591477092&range=A:O&headers=1
 ARCHIVES_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmWzRzMWzJjjU9kShRd4KU/gviz/tq?tqx=out:json&gid=1929140918&range=A:I&headers=1
 
 RAW_DIR := .cache/data
 COMPOSERS_FEED := $(RAW_DIR)/composers.csv
 DATA_DIR := assets/data
+DATA_ZIP := assets/downloads/early-music-concerts-data.zip
 PROGRAM_BUILD_DIR ?= ../Concert-project-build
 PROGRAM_PYTHON ?= $(PROGRAM_BUILD_DIR)/.venv/bin/python
 PROGRAM_SOURCE_DIR ?= ../Documents/Concert-database-reference/New database/Concert Programs
@@ -24,7 +25,7 @@ PROGRAM_THUMBNAIL_QUALITY ?= 72
 CURL := curl --fail --location --compressed --retry 3 --retry-delay 2 --connect-timeout 20 --max-time 240
 PROGRAM_ASSETS = "$(PROGRAM_PYTHON)" "$(PROGRAM_BUILD_DIR)/tools/program_assets.py" --website "$(CURDIR)" --source-dir "$(PROGRAM_SOURCE_DIR)" --manifest "$(PROGRAM_PDF_MANIFEST)" --thumbnail-width "$(PROGRAM_THUMBNAIL_WIDTH)" --thumbnail-quality "$(PROGRAM_THUMBNAIL_QUALITY)"
 
-.PHONY: all data download normalize program-assets uploads assets-plan assets-audit previews build serve check clean clean-data
+.PHONY: all data data-zip download normalize program-assets uploads assets-plan assets-audit previews build serve check clean clean-data
 
 all: data
 	$(MAKE) program-assets
@@ -72,6 +73,10 @@ download:
 normalize:
 	@mkdir -p "$(DATA_DIR)"
 	@ruby scripts/normalize_data.rb "$(RAW_DIR)/concerts.json" "$(RAW_DIR)/programs.json" "$(or $(wildcard $(COMPOSERS_FEED)),$(RAW_DIR)/composers.json)" "$(RAW_DIR)/people.json" "$(RAW_DIR)/sources.json" "$(RAW_DIR)/editions.json" "$(RAW_DIR)/bibliography.json" "$(RAW_DIR)/archives.json" "$(DATA_DIR)"
+	$(MAKE) data-zip
+
+data-zip:
+	@python3 scripts/package_data.py --data-dir "$(DATA_DIR)" --output "$(DATA_ZIP)"
 
 program-assets:
 	$(PROGRAM_ASSETS)
@@ -87,13 +92,13 @@ assets-audit:
 previews:
 	$(PROGRAM_ASSETS) --previews-only
 
-build:
+build: data-zip
 	bundle exec jekyll build
 
-serve:
+serve: data-zip
 	bundle exec jekyll serve --livereload --port 7777
 
-check:
+check: data-zip
 	@ruby scripts/check_program_pages.rb "$(CURDIR)"
 	@ruby -rjson -e 'ARGV.each { |path| value = JSON.parse(File.read(path)); abort "#{path} is not an array" unless value.is_a?(Array); puts "#{path}: #{value.length} records" }' "$(DATA_DIR)/concerts.json" "$(DATA_DIR)/programs.json" "$(DATA_DIR)/composers.json" "$(DATA_DIR)/people.json" "$(DATA_DIR)/sources.json" "$(DATA_DIR)/editions.json" "$(DATA_DIR)/archives.json"
 	@ruby -rjson -e 'concerts = JSON.parse(File.read(ARGV.fetch(0))); errors = concerts.filter_map { |row| stem = row["id"]&.sub(/\ACON:/, "CON-"); expected = "https://programs.concertsdatabase.org/pdf/#{stem}.pdf" if row["image_permissions"] == "yes" && stem; actual = row["scan_url"]; protected = row["image_permissions"] == "yes" || !row.key?("image_url"); next if actual == expected && protected; "#{row["id"]}: permission=#{row["image_permissions"].inspect}, scan=#{actual.inspect}, expected=#{expected.inspect}" }; abort "Invalid program scan access:\n#{errors.join("\n")}" unless errors.empty?; puts "Program scan URLs respect image permissions"' "$(DATA_DIR)/concerts.json"
@@ -108,4 +113,4 @@ clean:
 	@rm -rf _site .jekyll-cache
 
 clean-data:
-	@rm -rf "$(RAW_DIR)" "$(DATA_DIR)/concerts.json" "$(DATA_DIR)/programs.json" "$(DATA_DIR)/composers.json" "$(DATA_DIR)/people.json" "$(DATA_DIR)/sources.json" "$(DATA_DIR)/editions.json" "$(DATA_DIR)/archives.json"
+	@rm -rf "$(DATA_ZIP)" "$(RAW_DIR)" "$(DATA_DIR)/concerts.json" "$(DATA_DIR)/programs.json" "$(DATA_DIR)/composers.json" "$(DATA_DIR)/people.json" "$(DATA_DIR)/sources.json" "$(DATA_DIR)/editions.json" "$(DATA_DIR)/archives.json"

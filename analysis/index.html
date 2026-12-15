@@ -20,19 +20,20 @@ description: Analyze patterns in the Early Music Concerts dataset across time, c
       <figcaption class="analysis-activity-heading">
         <div class="analysis-activity-primary">
           <strong id="analysis-activity-title">Programs by Year</strong>
-          <fieldset class="metric-switcher">
-            <legend>Activity chart count</legend>
-            <button type="button" data-analysis-metric="programs" aria-pressed="true">Programs</button>
-            <button type="button" data-analysis-metric="performances" aria-pressed="false">Performed items</button>
-          </fieldset>
+          <div class="analysis-view-controls">
+            <fieldset class="metric-switcher">
+              <legend>Activity chart count</legend>
+              <button type="button" data-analysis-metric="programs" aria-pressed="true">Programs</button>
+              <button type="button" data-analysis-metric="performances" aria-pressed="false">Performed items</button>
+            </fieldset>
+            <fieldset id="analysis-group" class="metric-switcher">
+              <legend>Group years</legend>
+              <button type="button" data-analysis-group="year" aria-pressed="true">Year</button>
+              <button type="button" data-analysis-group="decade" aria-pressed="false">Decade</button>
+            </fieldset>
+          </div>
         </div>
-        <div class="analysis-controls" role="group" aria-label="Chart controls">
-          <label>Group by
-            <select id="analysis-group">
-              <option value="year">Year</option>
-              <option value="decade">Decade</option>
-            </select>
-          </label>
+        <div class="analysis-controls" role="group" aria-label="Filter concerts">
           <label>Modern country
             <select id="analysis-country-filter">
               <option value="">All countries</option>
@@ -45,16 +46,12 @@ description: Analyze patterns in the Early Music Concerts dataset across time, c
       </figcaption>
       <div id="analysis-year-chart" class="chart year-chart" role="img" aria-label="Programs by Year"></div>
       <div class="analysis-date-range">
-        <div class="analysis-range-heading">
-          <span>Limit chronology</span>
-          <output id="analysis-date-output" for="analysis-start analysis-end" aria-live="polite"></output>
-          <button id="analysis-date-reset" class="analysis-reset-button" type="button" hidden>Reset dates</button>
-        </div>
+        <output id="analysis-date-output" class="sr-only" for="analysis-start analysis-end" aria-live="polite"></output>
         <div id="analysis-date-track" class="dual-range" style="--range-start:0%;--range-end:100%">
           <input id="analysis-start" type="range" step="1" aria-label="First year">
           <input id="analysis-end" type="range" step="1" aria-label="Last year">
         </div>
-        <div class="timeline-endpoints"><span id="analysis-first-year"></span><span id="analysis-last-year"></span></div>
+        <div class="timeline-endpoints"><span id="analysis-first-year"></span><button id="analysis-date-reset" class="analysis-reset-button" type="button" hidden>Reset dates</button><span id="analysis-last-year"></span></div>
       </div>
     </figure>
 
@@ -69,7 +66,15 @@ description: Analyze patterns in the Early Music Concerts dataset across time, c
         <h2 id="analysis-ranking-title">Most frequently programmed composers</h2>
         <span id="analysis-ranking-unit">Performed items</span>
       </header>
+      <div id="analysis-edition-count" class="analysis-edition-count" hidden>
+        <fieldset class="metric-switcher">
+          <legend>Count edition use</legend>
+          <button type="button" data-analysis-edition-count="concerts" aria-pressed="true">Per concert</button>
+          <button type="button" data-analysis-edition-count="pieces" aria-pressed="false">Per piece</button>
+        </fieldset>
+      </div>
       <p id="analysis-ranking-note" class="analysis-ranking-note"></p>
+      <span id="analysis-edition-unit" class="analysis-edition-unit" hidden>Concerts</span>
       <div id="analysis-ranking-chart" class="chart ranked-chart" role="list" aria-label="Most frequently programmed composers"></div>
       <div class="analysis-card-actions">
         <span id="analysis-ranking-visible-count" role="status" aria-live="polite">Loading ranking…</span>
