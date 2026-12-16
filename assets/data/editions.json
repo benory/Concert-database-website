@@ -73,6 +73,17 @@
     "publication_year": "1949"
   },
   {
+    "id": "EDN:Bertrand_1927",
+    "author": "Antoine de Bertrand",
+    "container_title": "Second livre des Amours de Pierre de Ronsard",
+    "editor": "Henry Expert",
+    "series": "Monuments de la musique française au temps de la Renaissance",
+    "series_volume": "6",
+    "location": "Paris",
+    "publisher": "Mauirce Senart",
+    "publication_year": "1927"
+  },
+  {
     "id": "EDN:Davison_1946",
     "author": "Archibald T. Davison and Willi Apel",
     "container_title": "Historical Anthology of Music",
@@ -99,6 +110,16 @@
     "publication_year": "1882"
   },
   {
+    "id": "BIB:Ory_2025",
+    "author": "Benjamin Ory",
+    "article_title": "Edward Lowinsky and the Divisive Politics of the New Josquin Edition",
+    "container_title": "Journal of the American Musicological Society",
+    "volume": "78",
+    "publication_year": "2025",
+    "pages": "477–515",
+    "doi": "https://doi.org/10.1525/jams.2025.78.2.477"
+  },
+  {
     "id": "EDN:Ventadorn_1915",
     "author": "Bernart von Ventadorn",
     "container_title": "Seine Lieder mit Einleitung und Glossar",
@@ -110,7 +131,7 @@
   {
     "id": "BIB:Gordon_2011",
     "author": "Bonnie Gordon",
-    "article_title": "The Secret of the Secret Chromatic Art",
+    "article_title": "The Secret of the <i>Secret Chromatic Art</i>",
     "container_title": "Journal of Musicology",
     "volume": "28",
     "publication_year": "2011",
@@ -146,7 +167,7 @@
     "author": "Claude Goudimel",
     "container_title": "1er Fasc. des 150 Psaumes (Éd. de 1580)",
     "editor": "Henry Expert",
-    "series": "Les Maîtres Musiciens de la Renaissance Française",
+    "series": "Les Maîtres musiciens de la Renaissance française",
     "series_volume": "2",
     "location": "Paris",
     "publisher": "Alphonse Leduc",
@@ -157,7 +178,7 @@
     "author": "Clément Janequin",
     "container_title": "Chansons (Attaingnant 1529(?))",
     "editor": "Henry Expert",
-    "series": "Les Maîtres Musiciens de la Renaissance Française",
+    "series": "Les Maîtres musiciens de la Renaissance française",
     "series_volume": "7",
     "location": "Paris",
     "publisher": "Alphonse Leduc",
@@ -404,6 +425,15 @@
     "publication_year": "1988"
   },
   {
+    "id": "EDN:Besseler_1927",
+    "author": "Heinrich Besseler",
+    "article_title": "Studien zur Musik des Mittelalters: II. Die Motette von Franko von Köln bis Philipp von Vitry",
+    "container_title": "Archiv für Musikwissenschaft",
+    "volume": "8",
+    "publication_year": "1927",
+    "pages": "137–258"
+  },
+  {
     "id": "EDN:Finck_1932",
     "author": "Heinrich Finck",
     "container_title": "Missa In summis",
@@ -464,10 +494,17 @@
     "pages": "433"
   },
   {
+    "id": "EDN:Lammers_1908",
+    "container_title": "Collection de musique ancienne: Premier recueil de musique vocale",
+    "editor": "Henri Lammers",
+    "location": "Paris",
+    "publisher": "Henry Lemoine"
+  },
+  {
     "id": "EDN:Expert_1897",
     "container_title": "Trente et une Chansons musicales (Attaingnant 1529)",
     "editor": "Henry Expert",
-    "series": "Les Maîtres Musiciens de la Renaissance Française",
+    "series": "Les Maîtres musiciens de la Renaissance française",
     "series_volume": "5",
     "location": "Paris",
     "publisher": "Alphonse Leduc",
@@ -477,7 +514,7 @@
     "id": "EDN:Expert_1899",
     "container_title": "Liber Quindecim missarum",
     "editor": "Henry Expert",
-    "series": "Les Maîtres Musiciens de la Renaissance Française",
+    "series": "Les Maîtres musiciens de la Renaissance française",
     "series_volume": "9",
     "location": "Paris",
     "publisher": "Alphonse Leduc",
@@ -728,7 +765,7 @@
     "author": "Orlando di Lasso",
     "container_title": "Premier Fascicule des Mélanges",
     "editor": "Henry Expert",
-    "series": "Les Maîtres Musiciens de la Renaissance Française",
+    "series": "Les Maîtres musiciens de la Renaissance française",
     "series_volume": "1",
     "location": "Paris",
     "publisher": "Alphonse Leduc",
@@ -835,6 +872,15 @@
     "publication_year": "1924"
   },
   {
+    "id": "BIB:Flatt_1981",
+    "author": "Robyn Baker Flatt",
+    "article_title": "Juana de Laban: A Brief Biography",
+    "container_title": "Dance Research Journal",
+    "volume": "13",
+    "publication_year": "1981",
+    "pages": "4–11"
+  },
+  {
     "id": "EDN:Ficker_Orel_1920",
     "container_title": "Sechs Trienter Codices: Geistliche und Weltliche Kompositionen des XV. Jhrs., 4. Auswahl",
     "editor": "Rudolf Ficker and Alfred Orel",
@@ -883,6 +929,14 @@
     "location": "Brussels",
     "publisher": "F. van Buggenhoudt",
     "publication_year": "1938"
+  },
+  {
+    "id": "BIB:Klein_1990",
+    "article_title": "In Memorium: Maynard Klein",
+    "container_title": "The Choral Journal",
+    "volume": "31",
+    "publication_year": "1990",
+    "pages": "32"
   },
   {
     "id": "BIB:Wohnhaas_1971",
@@ -1063,5 +1117,14 @@
     "location": "London",
     "publisher": "Stainer & Bell",
     "publication_year": "1922"
+  },
+  {
+    "id": "BIB:Unger_2002",
+    "author": "Wolfgang Unger",
+    "article_title": "Ein Mann des Aufbruchs: Gedenken an F. Rabenschlag",
+    "container_title": "Journal der Universität Leipzig",
+    "volume": "4",
+    "publication_year": "2002",
+    "pages": "35"
   }
 ]

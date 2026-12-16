@@ -184,7 +184,29 @@
   {
     "id": "COM:Adriano_Banchieri",
     "name": "Adriano Banchieri",
-    "aliases": []
+    "aliases": [
+      "Adriano da Bologna",
+      "Attabalibba dal Perù",
+      "Bianchieri, Adriano",
+      "Fibbia Pungentini",
+      "Griffagno degli Impacci",
+      "Pungentini, Fibbia",
+      "Scaligeri Della Fratta, Scaligeri dalla Fratta, Camillo",
+      "Scaligero, Camillo",
+      "Scaligri, Adriano",
+      "Banchieri, Tommaso"
+    ],
+    "birth_date": "1568-9-3",
+    "cya_start": "1596",
+    "cya_end": "1634",
+    "death_date": "1634",
+    "places_active": "Lucca, Siena, Bosco, Gubbio, Venice, Verona, Milan",
+    "rism_id": "people/30004905",
+    "rism_url": "https://rism.online/people/30004905",
+    "gnd_id": "118506374",
+    "gnd_url": "https://explore.gnd.network/gnd/118506374",
+    "viaf_id": "32034546",
+    "viaf_url": "http://viaf.org/viaf/32034546"
   },
   {
     "id": "COM:Alexander_Agricola",
@@ -279,7 +301,18 @@
   {
     "id": "COM:Annibale_Zoilo",
     "name": "Annibale Zoilo",
-    "aliases": []
+    "aliases": [],
+    "cya_start": "1558",
+    "cya_end": "1592",
+    "death_date": "1592",
+    "places_active": "Rome",
+    "rism_id": "people/30004666",
+    "rism_url": "https://rism.online/people/30004666",
+    "diamm_url": "https://www.diamm.ac.uk/people/1321/",
+    "gnd_id": "143047183",
+    "gnd_url": "https://explore.gnd.network/gnd/143047183",
+    "viaf_id": "15040018",
+    "viaf_url": "http://viaf.org/viaf/15040018"
   },
   {
     "id": "COM:Anonymous",
@@ -413,7 +446,29 @@
   {
     "id": "COM:Antoine_de_Longueval",
     "name": "Antoine de Longueval",
-    "aliases": []
+    "aliases": [
+      "Jo a la Venture",
+      "Jo a la Venture",
+      "Longaval, Anthoine de",
+      "Longaval, Antoine de",
+      "Longeval, Anthoine",
+      "Longeval, Antoine de",
+      "Longheval, Antoine de",
+      "Ongeval, Anthoine de",
+      "Ongeval, Antoine de",
+      "Van Ongeval, Anthoine de",
+      "Van Ongeval, Antoine de"
+    ],
+    "cya_start": "1498",
+    "cya_end": "1525",
+    "places_active": "France, Savoy, Ferrara, Bourges, Paris",
+    "rism_id": "people/30008093",
+    "rism_url": "https://rism.online/people/30008093",
+    "diamm_url": "https://www.diamm.ac.uk/people/221/",
+    "gnd_id": "132617412",
+    "gnd_url": "https://explore.gnd.network/gnd/132617412",
+    "viaf_id": "32260560",
+    "viaf_url": "http://viaf.org/viaf/32260560"
   },
   {
     "id": "COM:Antonio_Cifra",
@@ -459,7 +514,15 @@
   {
     "id": "COM:Antonio_de_Ribera",
     "name": "Antonio de Ribera",
-    "aliases": []
+    "aliases": [],
+    "cya_start": "1520",
+    "cya_end": "1526",
+    "places_active": "Rome",
+    "diamm_url": "https://www.diamm.ac.uk/people/572/",
+    "gnd_id": "101387529X",
+    "gnd_url": "https://explore.gnd.network/gnd/101387529X",
+    "viaf_id": "4790830",
+    "viaf_url": "http://viaf.org/viaf/4790830"
   },
   {
     "id": "COM:Antonio_Scandello",
@@ -805,7 +868,25 @@
   {
     "id": "COM:Benedictus_Appenzeller",
     "name": "Benedictus Appenzeller",
-    "aliases": []
+    "aliases": [
+      "Appelschelders, Benedictus",
+      "Appenselder, Benedictus",
+      "Appenzelder, Benedictus",
+      "Appenzelders, Benedictus",
+      "Appescelders, Benedictus",
+      "Appezelders, Benedictus",
+      "Benedictus Abbatiscellanus, Benedictus"
+    ],
+    "cya_start": "1518",
+    "cya_end": "1558",
+    "places_active": "Bruges, Brussels",
+    "rism_id": "people/30009742",
+    "rism_url": "https://rism.online/people/30009742",
+    "diamm_url": "https://www.diamm.ac.uk/people/639/",
+    "gnd_id": "119368714",
+    "gnd_url": "https://explore.gnd.network/gnd/119368714",
+    "viaf_id": "222418083",
+    "viaf_url": "http://viaf.org/viaf/222418083"
   },
   {
     "id": "COM:Benedictus_Ducis",
@@ -949,17 +1030,62 @@
   {
     "id": "COM:Charles_Tessier",
     "name": "Charles Tessier",
-    "aliases": []
+    "aliases": [
+      "St. Charles Tessier",
+      "Tessier, Carles",
+      "Tessiery, Charles",
+      "Thessier, Charles",
+      "Tixier, Charles"
+    ],
+    "cya_start": "1597",
+    "cya_end": "1611",
+    "places_active": "England",
+    "rism_id": "people/30010288",
+    "rism_url": "https://rism.online/people/30010288",
+    "gnd_id": "172029767",
+    "gnd_url": "https://explore.gnd.network/gnd/172029767",
+    "viaf_id": "49491682",
+    "viaf_url": "http://viaf.org/viaf/49491682"
   },
   {
     "id": "COM:Chastelain_de_Couci",
     "name": "Chastelain de Couci",
-    "aliases": []
+    "aliases": [
+      "Châtelein de Coucy",
+      "Châtelein de Coucy",
+      "Coucy, Raoul de",
+      "Coucy, Sire de",
+      "Gui IV., Chastelain de",
+      "Gui de Ponceaux",
+      "Gui de Ponceaux",
+      "Gui de Torot",
+      "Gui de Torot",
+      "Guy de Coucy",
+      "Guy de Coucy",
+      "Kastellan von Couci",
+      "Kastellan von Couci"
+    ],
+    "cya_start": "1186",
+    "cya_end": "1202",
+    "death_date": "1203",
+    "places_active": "France",
+    "rism_id": "people/30017992",
+    "rism_url": "https://rism.online/people/30017992",
+    "gnd_id": "134869931",
+    "gnd_url": "https://explore.gnd.network/gnd/134869931",
+    "viaf_id": "79200727",
+    "viaf_url": "http://viaf.org/viaf/79200727"
   },
   {
     "id": "COM:Christoforus_de_Monte",
     "name": "Christoforus de Monte",
-    "aliases": []
+    "aliases": [],
+    "cya_start": "1406",
+    "cya_end": "1437",
+    "places_active": "Belluno, Udine",
+    "diamm_url": "https://www.diamm.ac.uk/people/1472/",
+    "viaf_id": "80692248",
+    "viaf_url": "http://viaf.org/viaf/80692248"
   },
   {
     "id": "COM:Christoph_Demantius",
@@ -1000,7 +1126,17 @@
   {
     "id": "COM:Christopher_Tye",
     "name": "Christopher Tye",
-    "aliases": []
+    "aliases": [],
+    "cya_start": "1537",
+    "cya_end": "1571",
+    "places_active": "Ely, Doddington-cum-Marche",
+    "rism_id": "people/30006475",
+    "rism_url": "https://rism.online/people/30006475",
+    "diamm_url": "https://www.diamm.ac.uk/people/921/",
+    "gnd_id": "124524273",
+    "gnd_url": "https://explore.gnd.network/gnd/124524273",
+    "viaf_id": "29719592",
+    "viaf_url": "http://viaf.org/viaf/29719592"
   },
   {
     "id": "COM:Cipriano_de_Rore",
@@ -1205,7 +1341,14 @@
   {
     "id": "COM:Colin_Muset",
     "name": "Colin Muset",
-    "aliases": []
+    "aliases": [],
+    "cya_start": "ca. 1200",
+    "cya_end": "ca. 1250",
+    "places_active": "Champagne, Lorraine",
+    "gnd_id": "100956572",
+    "gnd_url": "https://explore.gnd.network/gnd/100956572",
+    "viaf_id": "79087313",
+    "viaf_url": "http://viaf.org/viaf/79087313"
   },
   {
     "id": "COM:Conrad_Paumann",
@@ -1380,7 +1523,23 @@
   {
     "id": "COM:Emilio_de_Cavalieri",
     "name": "Emilio de Cavalieri",
-    "aliases": []
+    "aliases": [
+      "Cavaliere, Emilio del",
+      "De Cavalieri, Emilio",
+      "De' Cavalieri, Emilio",
+      "Dei Cavalieri, Emilio",
+      "Del Cavaliere, Emilio"
+    ],
+    "cya_start": "1578",
+    "cya_end": "1602",
+    "death_date": "1602-3-11",
+    "places_active": "Rome, Florence",
+    "rism_id": "people/30010588",
+    "rism_url": "https://rism.online/people/30010588",
+    "gnd_id": "122737512",
+    "gnd_url": "https://explore.gnd.network/gnd/122737512",
+    "viaf_id": "42024945",
+    "viaf_url": "http://viaf.org/viaf/42024945"
   },
   {
     "id": "COM:Ephrem_Syrus",
@@ -1575,7 +1734,18 @@
   {
     "id": "COM:F_Andrieu",
     "name": "F Andrieu",
-    "aliases": []
+    "aliases": [
+      "Andrieu, Franciscus",
+      "Andrieu, François"
+    ],
+    "cya_start": "ca. 1377",
+    "cya_end": "ca. 1377",
+    "places_active": "France",
+    "rism_id": "people/30073968",
+    "rism_url": "https://rism.online/people/30073968",
+    "diamm_url": "https://www.diamm.ac.uk/people/34/",
+    "viaf_id": "24789289",
+    "viaf_url": "http://viaf.org/viaf/24789289"
   },
   {
     "id": "COM:Fabritio_Caroso",
@@ -1925,17 +2095,51 @@
   {
     "id": "COM:Gallus_Dressler",
     "name": "Gallus Dressler",
-    "aliases": []
+    "aliases": [
+      "Dresler, Gallus",
+      "Dresseler, Gallus",
+      "Dresselerus, Gallus",
+      "Dreszlerus, Gallus",
+      "Dreßler, Gallus",
+      "Dreßlerus, Gallus"
+    ],
+    "birth_date": "1533-10-16",
+    "cya_start": "1558",
+    "cya_end": "1575",
+    "places_active": "Magdeburg, Zerbst",
+    "rism_id": "people/30000884",
+    "rism_url": "https://rism.online/people/30000884",
+    "diamm_url": "https://www.diamm.ac.uk/people/809/",
+    "gnd_id": "122155742",
+    "gnd_url": "https://explore.gnd.network/gnd/122155742",
+    "viaf_id": "268123114",
+    "viaf_url": "http://viaf.org/viaf/268123114"
   },
   {
     "id": "COM:Garcimunos",
     "name": "Garcimuñós",
-    "aliases": []
+    "aliases": [],
+    "gnd_id": "1057388270",
+    "gnd_url": "https://explore.gnd.network/gnd/1057388270",
+    "viaf_id": "42030950",
+    "viaf_url": "http://viaf.org/viaf/42030950"
   },
   {
     "id": "COM:Gaucelm_Faidit",
     "name": "Gaucelm Faidit",
-    "aliases": []
+    "aliases": [
+      "Faidit",
+      "Faydit, Gaucelm"
+    ],
+    "cya_start": "ca. 1200",
+    "cya_end": "ca. 1200",
+    "places_active": "France",
+    "rism_id": "people/30017993",
+    "rism_url": "https://rism.online/people/30017993",
+    "gnd_id": "100967442",
+    "gnd_url": "https://explore.gnd.network/gnd/100967442",
+    "viaf_id": "22212422",
+    "viaf_url": "http://viaf.org/viaf/22212422"
   },
   {
     "id": "COM:Gautier_de_Coincy",
@@ -2022,7 +2226,21 @@
   {
     "id": "COM:George_Kirbye",
     "name": "George Kirbye",
-    "aliases": []
+    "aliases": [
+      "Kirbie, Georg",
+      "Kirby, George"
+    ],
+    "cya_start": "1592",
+    "cya_end": "1634",
+    "death_date": "1634",
+    "places_active": "Rushbrooke Hall, Bury St Edmunds",
+    "rism_id": "people/30005882",
+    "rism_url": "https://rism.online/people/30005882",
+    "diamm_url": "https://www.diamm.ac.uk/people/1672/",
+    "gnd_id": "129855677",
+    "gnd_url": "https://explore.gnd.network/gnd/129855677",
+    "viaf_id": "25694803",
+    "viaf_url": "http://viaf.org/viaf/25694803"
   },
   {
     "id": "COM:Gherardello_da_Firenze",
@@ -2114,7 +2332,34 @@
   {
     "id": "COM:Giammateo_Asola",
     "name": "Giammateo Asola",
-    "aliases": []
+    "aliases": [
+      "Asola, Giammateo",
+      "Asola, Gio. Matteo",
+      "Asola, Giovanni M.",
+      "Asola, John Matthew",
+      "Asola, M.",
+      "Asola, Matteo",
+      "Asula, Giovanni Matteo",
+      "Asula, Io. Matthaeo",
+      "Asula, Ioan. Matthaeo",
+      "Asula, Ioan. Mattheo",
+      "Asula, Matthaeo",
+      "Asula, Mattheus",
+      "Asulae, Matteo",
+      "Asulus, Giovanni Matteo",
+      "Asvla, Io. Matthaeo"
+    ],
+    "cya_start": "1571",
+    "cya_end": "1609",
+    "death_date": "1609-10-1",
+    "places_active": "Verona, Treviso, Vicenza, Venice",
+    "rism_id": "people/20000387",
+    "rism_url": "https://rism.online/people/20000387",
+    "diamm_url": "https://www.diamm.ac.uk/people/657/",
+    "gnd_id": "101374054",
+    "gnd_url": "https://explore.gnd.network/gnd/101374054",
+    "viaf_id": "100249909",
+    "viaf_url": "http://viaf.org/viaf/100249909"
   },
   {
     "id": "COM:Giles_Farnaby",
@@ -2265,7 +2510,26 @@
   {
     "id": "COM:Giovanni_Croce",
     "name": "Giovanni Croce",
-    "aliases": []
+    "aliases": [
+      "Chiozzotto, Zuanne",
+      "Croci, Giovanni",
+      "Dalla Croce, Giovanni",
+      "Giovanni della Croce",
+      "Il Chiozzotto",
+      "Joanne a Cruce Clodiensis",
+      "Joannes a Croce"
+    ],
+    "cya_start": "1585",
+    "cya_end": "1609",
+    "death_date": "1609-5-15",
+    "places_active": "Venice",
+    "rism_id": "people/30000764",
+    "rism_url": "https://rism.online/people/30000764",
+    "diamm_url": "https://www.diamm.ac.uk/people/673/",
+    "gnd_id": "118522787",
+    "gnd_url": "https://explore.gnd.network/gnd/118522787",
+    "viaf_id": "88075512",
+    "viaf_url": "http://viaf.org/viaf/88075512"
   },
   {
     "id": "COM:Giovanni_da_Cascia",
@@ -2359,7 +2623,21 @@
   {
     "id": "COM:Giovanni_Maria_Nanino",
     "name": "Giovanni Maria Nanino",
-    "aliases": []
+    "aliases": [
+      "Nanini, Giovanni Maria",
+      "Naninus, Ioannes Maria"
+    ],
+    "cya_start": "1569",
+    "cya_end": "1607",
+    "death_date": "1607-3-11",
+    "places_active": "Rome",
+    "rism_id": "people/30004639",
+    "rism_url": "https://rism.online/people/30004639",
+    "diamm_url": "https://www.diamm.ac.uk/people/1173/",
+    "gnd_id": "124137954",
+    "gnd_url": "https://explore.gnd.network/gnd/124137954",
+    "viaf_id": "19945945",
+    "viaf_url": "http://viaf.org/viaf/19945945"
   },
   {
     "id": "COM:Giovanni_Pierluigi_da_Palestrina",
@@ -2449,7 +2727,27 @@
   {
     "id": "COM:Giovanni_Spataro",
     "name": "Giovanni Spataro",
-    "aliases": []
+    "aliases": [
+      "Spadario, Giovanni",
+      "Spadarius, Giovanni",
+      "Spadaro, Giovanni",
+      "Spartarius, Giovanni",
+      "Spatario, Zoanne",
+      "Spatarius, Joannes",
+      "Spatarus, Giovanni"
+    ],
+    "birth_date": "1458",
+    "cya_start": "1505",
+    "cya_end": "1541",
+    "death_date": "1541-1-17",
+    "places_active": "Bologna",
+    "rism_id": "people/30102057",
+    "rism_url": "https://rism.online/people/30102057",
+    "diamm_url": "https://www.diamm.ac.uk/people/269/",
+    "gnd_id": "119157934",
+    "gnd_url": "https://explore.gnd.network/gnd/119157934",
+    "viaf_id": "93395704",
+    "viaf_url": "http://viaf.org/viaf/93395704"
   },
   {
     "id": "COM:Giraut_de_Bornelh",
@@ -2578,7 +2876,15 @@
   {
     "id": "COM:Guilielmus_Monachus",
     "name": "Guilielmus Monachus",
-    "aliases": []
+    "aliases": [],
+    "cya_start": "ca. 1475",
+    "cya_end": "ca. 1475",
+    "places_active": "Italy",
+    "diamm_url": "https://www.diamm.ac.uk/people/2046/",
+    "gnd_id": "104108827",
+    "gnd_url": "https://explore.gnd.network/gnd/104108827",
+    "viaf_id": "204149196560674792655",
+    "viaf_url": "http://viaf.org/viaf/204149196560674792655"
   },
   {
     "id": "COM:Guillaume_Costeley",
@@ -3515,7 +3821,30 @@
   {
     "id": "COM:Jakub_Reys",
     "name": "Jakub Reys",
-    "aliases": []
+    "aliases": [
+      "Augustanus",
+      "De Rais",
+      "De Reiz",
+      "De Restz",
+      "De Retz",
+      "Du Retz",
+      "Jacopo il Polonese",
+      "Jacques le Polonois",
+      "Jakub Polak",
+      "Polak, Jakub",
+      "Rais Augustanus",
+      "Reis",
+      "Reys"
+    ],
+    "cya_start": "1574",
+    "cya_end": "1605",
+    "places_active": "France",
+    "rism_id": "people/30020615",
+    "rism_url": "https://rism.online/people/30020615",
+    "gnd_id": "131510495",
+    "gnd_url": "https://explore.gnd.network/gnd/131510495",
+    "viaf_id": "4197505",
+    "viaf_url": "http://viaf.org/viaf/4197505"
   },
   {
     "id": "COM:Jan_Belle",
@@ -3726,7 +4055,28 @@
   {
     "id": "COM:Jean_Lheritier",
     "name": "Jean Lhéritier",
-    "aliases": []
+    "aliases": [
+      "Heritier, Jean",
+      "Héritier, Jean",
+      "L'Héritier, Jean",
+      "Leretier, Jean",
+      "Lerithier, Jean",
+      "Lheretier, Jean",
+      "Lherithier, Jean",
+      "Lhiretier, Jean",
+      "Lirithier, Jean",
+      "Liritier, Jean"
+    ],
+    "cya_start": "1506",
+    "cya_end": "1552",
+    "places_active": "Ferrara, Rome, Mantua, Verona",
+    "rism_id": "people/30012541",
+    "rism_url": "https://rism.online/people/30012541",
+    "diamm_url": "https://www.diamm.ac.uk/people/219/",
+    "gnd_id": "1013283368",
+    "gnd_url": "https://explore.gnd.network/gnd/1013283368",
+    "viaf_id": "54333035",
+    "viaf_url": "http://viaf.org/viaf/54333035"
   },
   {
     "id": "COM:Jean_Mouton",
@@ -3825,7 +4175,20 @@
   {
     "id": "COM:Joan_Brudieu",
     "name": "Joan Brudieu",
-    "aliases": []
+    "aliases": [
+      "Brudieu, Jean",
+      "Brudieu, Joan"
+    ],
+    "cya_start": "1538",
+    "cya_end": "1591",
+    "death_date": "1591",
+    "places_active": "La Seu d'Urgell, Barcelona",
+    "rism_id": "people/30018346",
+    "rism_url": "https://rism.online/people/30018346",
+    "gnd_id": "140086536",
+    "gnd_url": "https://explore.gnd.network/gnd/140086536",
+    "viaf_id": "64199109",
+    "viaf_url": "http://viaf.org/viaf/64199109"
   },
   {
     "id": "COM:Joannes_Tollius",
@@ -4215,7 +4578,19 @@
   {
     "id": "COM:Johannes_Legrant",
     "name": "Johannes Legrant",
-    "aliases": []
+    "aliases": [
+      "Le Grant, Johannes"
+    ],
+    "cya_start": "ca. 1420",
+    "cya_end": "ca. 1440",
+    "places_active": "France",
+    "rism_id": "people/40212226",
+    "rism_url": "https://rism.online/people/40212226",
+    "diamm_url": "https://www.diamm.ac.uk/people/151/",
+    "gnd_id": "134442113",
+    "gnd_url": "https://explore.gnd.network/gnd/134442113",
+    "viaf_id": "14364780",
+    "viaf_url": "http://viaf.org/viaf/14364780"
   },
   {
     "id": "COM:Johannes_Mangon",
@@ -4409,7 +4784,11 @@
   {
     "id": "COM:John_Angus",
     "name": "John Angus",
-    "aliases": []
+    "aliases": [],
+    "cya_start": "1543",
+    "cya_end": "1595",
+    "places_active": "Carberry, Crieff",
+    "diamm_url": "https://www.diamm.ac.uk/people/1623/"
   },
   {
     "id": "COM:John_Bartlet",
@@ -4504,7 +4883,51 @@
   {
     "id": "COM:John_Damascene",
     "name": "John Damascene",
-    "aliases": []
+    "aliases": [
+      "Arela, Johannes",
+      "Damascenus [Chrysoroa]",
+      "Damascenus [Chrysoroas]",
+      "Damascenus, Johannes",
+      "Damaskenos, Johannes",
+      "Damaskin, Ioann",
+      "Dimasqi, Yuhanna ad-",
+      "Giovanni [Damasceno]",
+      "Ianus [Damascenus]",
+      "Ioann [Damaskin]",
+      "Ioannes [Damaskenos]",
+      "Ioannes [ho Damaskenos]",
+      "Iohannes [Damascenus]",
+      "Janus [Damascenus]",
+      "Jean [Damascène]",
+      "Jean [de Damas]",
+      "Joannes [Damascenus]",
+      "Joannes [a Matre Dei]",
+      "Johannes [Arela]",
+      "Johannes [Chrysorrhoas]",
+      "Johannes [Damascensus]",
+      "Johannes [Damaskenos]",
+      "Johannes [Mansur]",
+      "Johannes [Sancti Sabbae]",
+      "Johannes [Sanctus]",
+      "Johannes [a Sancta Maria Magdalena]",
+      "Johannes [a Sancto Savo]",
+      "Johannes [von Damaskos]",
+      "Johannes aus Damaskus",
+      "John [Damascene]",
+      "John [Saint]",
+      "John [of Damascus]",
+      "Mesuë [der Ältere]",
+      "Yuhanna ad-Dimasqi"
+    ],
+    "cya_start": "ca. 690",
+    "cya_end": "ca. 749",
+    "places_active": "Syria, St. Sabas",
+    "rism_id": "people/30107484",
+    "rism_url": "https://rism.online/people/30107484",
+    "gnd_id": "118557971",
+    "gnd_url": "https://explore.gnd.network/gnd/118557971",
+    "viaf_id": "44435485",
+    "viaf_url": "http://viaf.org/viaf/44435485"
   },
   {
     "id": "COM:John_Danyel",
@@ -4634,7 +5057,18 @@
   {
     "id": "COM:John_Redford",
     "name": "John Redford",
-    "aliases": []
+    "aliases": [],
+    "cya_start": "1534",
+    "cya_end": "1547",
+    "death_date": "1547",
+    "places_active": "London",
+    "rism_id": "people/30004055",
+    "rism_url": "https://rism.online/people/30004055",
+    "diamm_url": "https://www.diamm.ac.uk/people/957/",
+    "gnd_id": "12365758X",
+    "gnd_url": "https://explore.gnd.network/gnd/12365758X",
+    "viaf_id": "66835384",
+    "viaf_url": "http://viaf.org/viaf/66835384"
   },
   {
     "id": "COM:John_Taverner",
@@ -4831,12 +5265,37 @@
   {
     "id": "COM:Juan_Ponce",
     "name": "Juan Ponce",
-    "aliases": []
+    "aliases": [],
+    "cya_start": "ca. 1496",
+    "cya_end": "ca. 1520",
+    "places_active": "Spain",
+    "rism_id": "people/40214476",
+    "rism_url": "https://rism.online/people/40214476",
+    "diamm_url": "https://www.diamm.ac.uk/people/596/",
+    "gnd_id": "134486978",
+    "gnd_url": "https://explore.gnd.network/gnd/134486978",
+    "viaf_id": "232867988",
+    "viaf_url": "http://viaf.org/viaf/232867988"
   },
   {
     "id": "COM:Juan_Vasquez",
     "name": "Juan Vásquez",
-    "aliases": []
+    "aliases": [
+      "Vasquez, Juan",
+      "Vazquez, Iuan",
+      "Vázguez, Joan",
+      "Vázquez, Juan"
+    ],
+    "cya_start": "1511",
+    "cya_end": "1552",
+    "places_active": "Plasencia, Badajoz, Palencia, Madrid, Seville",
+    "rism_id": "people/41011630",
+    "rism_url": "https://rism.online/people/41011630",
+    "diamm_url": "https://www.diamm.ac.uk/people/1864/",
+    "gnd_id": "134794052",
+    "gnd_url": "https://explore.gnd.network/gnd/134794052",
+    "viaf_id": "100210515",
+    "viaf_url": "http://viaf.org/viaf/100210515"
   },
   {
     "id": "COM:Konrad_Hagius",
@@ -5077,12 +5536,37 @@
   {
     "id": "COM:Louis_IX",
     "name": "Louis IX",
-    "aliases": []
+    "aliases": [],
+    "birth_date": "1214-4-25",
+    "cya_start": "1226",
+    "cya_end": "1270",
+    "death_date": "1270-8-25",
+    "places_active": "France",
+    "gnd_id": "118729411",
+    "gnd_url": "https://explore.gnd.network/gnd/118729411",
+    "viaf_id": "89182909",
+    "viaf_url": "http://viaf.org/viaf/89182909"
   },
   {
     "id": "COM:Loys_Bourgeois",
     "name": "Loys Bourgeois",
-    "aliases": []
+    "aliases": [
+      "Bourgeois, Louis",
+      "Bourgeois, Loïs",
+      "Bourgeoy, Loys",
+      "Bourgeoys, Loys",
+      "Bourgoys, Loys",
+      "Bourjois, Loys"
+    ],
+    "cya_start": "1545",
+    "cya_end": "1560",
+    "places_active": "Geneva, Lyon, Paris",
+    "rism_id": "people/30013022",
+    "rism_url": "https://rism.online/people/30013022",
+    "gnd_id": "11888588X",
+    "gnd_url": "https://explore.gnd.network/gnd/11888588X",
+    "viaf_id": "305070562",
+    "viaf_url": "http://viaf.org/viaf/305070562"
   },
   {
     "id": "COM:Loyset_Compere",
@@ -5140,7 +5624,17 @@
   {
     "id": "COM:Ludovicus_Episcopius",
     "name": "Ludovicus Episcopus",
-    "aliases": []
+    "aliases": [
+      "De Bisschop, Ludovicus",
+      "Episcopus, Ludovicus",
+      "Ludovicus de Bisschop, Ludovicus"
+    ],
+    "rism_id": "people/30025532",
+    "rism_url": "https://rism.online/people/30025532",
+    "gnd_id": "10012352X",
+    "gnd_url": "https://explore.gnd.network/gnd/10012352X",
+    "viaf_id": "66806631",
+    "viaf_url": "http://viaf.org/viaf/66806631"
   },
   {
     "id": "COM:Ludwig_Senfl",
@@ -5315,7 +5809,28 @@
   {
     "id": "COM:Marcin_Leopolita",
     "name": "Marcin Leopolita",
-    "aliases": []
+    "aliases": [
+      "Leopoliensis",
+      "Leopolita, Marcin",
+      "Leopolitanus",
+      "Lwowczyk",
+      "Marcin Leopolity",
+      "Marcin ze Lwowa",
+      "Martin de Leopol",
+      "Martinus",
+      "Martinus Lwow"
+    ],
+    "cya_start": "1560",
+    "cya_end": "1589",
+    "death_date": "1589",
+    "places_active": "Poland",
+    "rism_id": "people/30104331",
+    "rism_url": "https://rism.online/people/30104331",
+    "diamm_url": "https://www.diamm.ac.uk/people/2036/",
+    "gnd_id": "13151671X",
+    "gnd_url": "https://explore.gnd.network/gnd/13151671X",
+    "viaf_id": "117421354",
+    "viaf_url": "http://viaf.org/viaf/117421354"
   },
   {
     "id": "COM:Marco_Antonio_Cavazzoni",
@@ -5620,7 +6135,39 @@
   {
     "id": "COM:Matthias_Werrecore",
     "name": "Matthias Werrecore",
-    "aliases": []
+    "aliases": [
+      "Hermann, Matthias",
+      "Mathias Fiamengo, Hermann Matthias",
+      "Mathias [Fiamengo]",
+      "Mathias [Le Flamand]",
+      "Mathias, Herman",
+      "Matthias, Herman Verrecorensis",
+      "Matthias, Hermann Werrecorensis",
+      "Vercore, Hermann Matthias",
+      "Vercore, Mathias Hermann",
+      "Vercore, Matthias Hermann",
+      "Verecore, Mathias Hermann",
+      "Verecore, Matthias Hermann",
+      "Verecoren, Hermann Matthias",
+      "Verecorensis, Hermann Matthias",
+      "Verrecore, Mathias Hermann",
+      "Verrecore, Matthias Werrecore, Hermann Matthias",
+      "Werrecore, Mathias Fiamengo",
+      "Werrecore, Mathias Hermann",
+      "Werrecore, Matthias Hermann",
+      "Werrecorren, Hermann Matthias",
+      "Werrekoren, Hermann M."
+    ],
+    "cya_start": "1522",
+    "cya_end": "1574",
+    "places_active": "Milan",
+    "rism_id": "people/30011821",
+    "rism_url": "https://rism.online/people/30011821",
+    "diamm_url": "https://www.diamm.ac.uk/people/638/",
+    "gnd_id": "103848436",
+    "gnd_url": "https://explore.gnd.network/gnd/103848436",
+    "viaf_id": "44567135",
+    "viaf_url": "http://viaf.org/viaf/44567135"
   },
   {
     "id": "COM:Meister_Rumelant",
@@ -5783,17 +6330,60 @@
   {
     "id": "COM:Mikolaj_Gomolka",
     "name": "Mikołaj Gomółka",
-    "aliases": []
+    "aliases": [
+      "Gomolka, Mikołaj",
+      "Gomulka, Mikołaj",
+      "Gomółka, Mikołaj"
+    ],
+    "cya_start": "1555",
+    "cya_end": "1591",
+    "places_active": "Krakow, Vilnius",
+    "rism_id": "people/30013343",
+    "rism_url": "https://rism.online/people/30013343",
+    "gnd_id": "10284190X",
+    "gnd_url": "https://explore.gnd.network/gnd/10284190X",
+    "viaf_id": "59275849",
+    "viaf_url": "http://viaf.org/viaf/59275849"
   },
   {
     "id": "COM:Mikolaj_z_Krakowa",
     "name": "Mikołaj z Krakowa",
-    "aliases": []
+    "aliases": [
+      "Crac., Nicolai",
+      "N. C.",
+      "N. Z.",
+      "Nicola di Cracovia",
+      "Nicolaus Cracoviensis"
+    ],
+    "cya_start": "ca. 1500",
+    "cya_end": "ca. 1550",
+    "places_active": "Poland",
+    "rism_id": "people/30020618",
+    "rism_url": "https://rism.online/people/30020618",
+    "gnd_id": "13406920X",
+    "gnd_url": "https://explore.gnd.network/gnd/13406920X",
+    "viaf_id": "54412666",
+    "viaf_url": "http://viaf.org/viaf/54412666"
   },
   {
     "id": "COM:Mikolaj_Zielenski",
     "name": "Mikołaj Zieleński",
-    "aliases": []
+    "aliases": [
+      "Zelenscius, Mikołaj",
+      "Zielenski, Mikolaij (Zelenscius) (Nicolas)",
+      "Zielenski, Mikolaij Zelenscius Nicolas",
+      "Zielenski, Mikolaj (Zelenscius) (Nicolas)",
+      "Zielenski, Mikolaj Zelenscius Nicolas"
+    ],
+    "cya_start": "ca. 1611",
+    "cya_end": "ca. 1611",
+    "places_active": "Łowicz, Poland",
+    "rism_id": "people/30013481",
+    "rism_url": "https://rism.online/people/30013481",
+    "gnd_id": "134633725",
+    "gnd_url": "https://explore.gnd.network/gnd/134633725",
+    "viaf_id": "39570485",
+    "viaf_url": "http://viaf.org/viaf/39570485"
   },
   {
     "id": "COM:Moniot_dArras",
@@ -6130,7 +6720,16 @@
   {
     "id": "COM:Ottavio_Durante",
     "name": "Ottavio Durante",
-    "aliases": []
+    "aliases": [],
+    "cya_start": "1608",
+    "cya_end": "1618",
+    "places_active": "Rome, Viterbo",
+    "rism_id": "people/30004989",
+    "rism_url": "https://rism.online/people/30004989",
+    "gnd_id": "132371359",
+    "gnd_url": "https://explore.gnd.network/gnd/132371359",
+    "viaf_id": "33353458",
+    "viaf_url": "http://viaf.org/viaf/33353458"
   },
   {
     "id": "COM:Paolo_da_Firenze",
@@ -6564,7 +7163,22 @@
   {
     "id": "COM:Pierre_Certon",
     "name": "Pierre Certon",
-    "aliases": []
+    "aliases": [
+      "Certon, Petro",
+      "Certon, Petrus",
+      "Panurge, Pierre"
+    ],
+    "cya_start": "1527",
+    "cya_end": "1572",
+    "death_date": "1572-2-23",
+    "places_active": "Melun, Paris",
+    "rism_id": "people/30006023",
+    "rism_url": "https://rism.online/people/30006023",
+    "diamm_url": "https://www.diamm.ac.uk/people/720/",
+    "gnd_id": "123165415",
+    "gnd_url": "https://explore.gnd.network/gnd/123165415",
+    "viaf_id": "32182767",
+    "viaf_url": "http://viaf.org/viaf/32182767"
   },
   {
     "id": "COM:Pierre_de_La_Rue",
@@ -6600,7 +7214,22 @@
   {
     "id": "COM:Pierre_de_Manchicourt",
     "name": "Pierre de Manchicourt",
-    "aliases": []
+    "aliases": [
+      "Manchic., Petrus",
+      "Manchicourt, Petrus de",
+      "Mancicourt, Pierre de",
+      "Manciurt, Pierre de"
+    ],
+    "cya_start": "1539",
+    "cya_end": "1564",
+    "places_active": "Tours, Tournai, Arras, Spain",
+    "rism_id": "people/30005468",
+    "rism_url": "https://rism.online/people/30005468",
+    "diamm_url": "https://www.diamm.ac.uk/people/2577/",
+    "gnd_id": "120577690",
+    "gnd_url": "https://explore.gnd.network/gnd/120577690",
+    "viaf_id": "34652147",
+    "viaf_url": "http://viaf.org/viaf/34652147"
   },
   {
     "id": "COM:Pierre_Passereau",
@@ -6662,7 +7291,13 @@
   {
     "id": "COM:Raffaello_Rontani",
     "name": "Raffaelo Rontani",
-    "aliases": []
+    "aliases": [
+      "Rontani, Rafaello"
+    ],
+    "rism_id": "people/30004650",
+    "rism_url": "https://rism.online/people/30004650",
+    "viaf_id": "173316807",
+    "viaf_url": "http://viaf.org/viaf/173316807"
   },
   {
     "id": "COM:Rainieri",
@@ -6686,7 +7321,24 @@
   {
     "id": "COM:Richard_Allison",
     "name": "Richard Allison",
-    "aliases": []
+    "aliases": [
+      "Alison, Richard",
+      "Allinsonne, Richard",
+      "Allysonn, Richard",
+      "Aloisson, M.",
+      "Aloyson, M.",
+      "Aloyson, Richard"
+    ],
+    "cya_start": "1588",
+    "cya_end": "1606",
+    "places_active": "England",
+    "rism_id": "people/30014014",
+    "rism_url": "https://rism.online/people/30014014",
+    "diamm_url": "https://www.diamm.ac.uk/people/4435/",
+    "gnd_id": "171948696",
+    "gnd_url": "https://explore.gnd.network/gnd/171948696",
+    "viaf_id": "66650956",
+    "viaf_url": "http://viaf.org/viaf/66650956"
   },
   {
     "id": "COM:Richard_Davy",
@@ -6887,12 +7539,42 @@
   {
     "id": "COM:Robert_Parsons",
     "name": "Robert Parsons",
-    "aliases": []
+    "aliases": [
+      "Parsons, Robert (I.)",
+      "Persons, Robert"
+    ],
+    "cya_start": "1563",
+    "cya_end": "1572",
+    "death_date": "1572-1-25",
+    "places_active": "England",
+    "rism_id": "people/30020344",
+    "rism_url": "https://rism.online/people/30020344",
+    "diamm_url": "https://www.diamm.ac.uk/people/85/",
+    "gnd_id": "119340976",
+    "gnd_url": "https://explore.gnd.network/gnd/119340976",
+    "viaf_id": "92467999",
+    "viaf_url": "http://viaf.org/viaf/92467999"
   },
   {
     "id": "COM:Robert_White",
     "name": "Robert White",
-    "aliases": []
+    "aliases": [
+      "Whygt, Robert",
+      "Whyte, Robert",
+      "Whytte, Robert",
+      "Wight, Robert",
+      "Wighte, Robert"
+    ],
+    "cya_start": "1553",
+    "cya_end": "1574",
+    "places_active": "London",
+    "rism_id": "people/30008163",
+    "rism_url": "https://rism.online/people/30008163",
+    "diamm_url": "https://www.diamm.ac.uk/people/902/",
+    "gnd_id": "123166802",
+    "gnd_url": "https://explore.gnd.network/gnd/123166802",
+    "viaf_id": "14959940",
+    "viaf_url": "http://viaf.org/viaf/14959940"
   },
   {
     "id": "COM:Roy_Henry",
@@ -6982,7 +7664,25 @@
   {
     "id": "COM:Sebastian_Aguilera_de_Heredia",
     "name": "Sebastián Aguilera de Heredia",
-    "aliases": []
+    "aliases": [
+      "Aguilera de Heredia, S.",
+      "Aguilera, Sebastián",
+      "Heredia, S. Aguilera de",
+      "Heredia, Sebastián",
+      "Heredia, Sebastián Aguilera de"
+    ],
+    "birth_date": "1561",
+    "cya_start": "1585",
+    "cya_end": "1620",
+    "death_date": "1627-12-16",
+    "places_active": "Zaragoza, Huesca",
+    "rism_id": "people/30000046",
+    "rism_url": "https://rism.online/people/30000046",
+    "diamm_url": "https://www.diamm.ac.uk/people/1586/",
+    "gnd_id": "134311566",
+    "gnd_url": "https://explore.gnd.network/gnd/134311566",
+    "viaf_id": "12490663",
+    "viaf_url": "http://viaf.org/viaf/12490663"
   },
   {
     "id": "COM:Sebastian_Forster",
@@ -7020,7 +7720,25 @@
   {
     "id": "COM:Sebastian_z_Felsztyna",
     "name": "Sebastian z Felsztyna",
-    "aliases": []
+    "aliases": [
+      "De Felsztyn, Sebastian",
+      "Felstin, Sebastian",
+      "Felstinensis, Sebastianus",
+      "Felsztynski, Sebastian",
+      "Fulsztyn, Sebastian",
+      "Roxolanus z Felsztyna",
+      "Sebastianus de Felstin",
+      "z Felsztyna, Sebastian"
+    ],
+    "cya_start": "1528",
+    "cya_end": "1543",
+    "places_active": "Krakow, Felsztyn, Sanok",
+    "rism_id": "people/30096436",
+    "rism_url": "https://rism.online/people/30096436",
+    "gnd_id": "119255472",
+    "gnd_url": "https://explore.gnd.network/gnd/119255472",
+    "viaf_id": "52495005",
+    "viaf_url": "http://viaf.org/viaf/52495005"
   },
   {
     "id": "COM:Sedulius",
@@ -7045,7 +7763,21 @@
   {
     "id": "COM:Sigismondo_dIndia",
     "name": "Sigismondo d'India",
-    "aliases": []
+    "aliases": [
+      "India, Sigismondo",
+      "Sigismondo d'India",
+      "d'India, Sigismondo"
+    ],
+    "cya_start": "1609",
+    "cya_end": "1629",
+    "death_date": "1629",
+    "places_active": "Naples, Florence, Parma, Piacenza",
+    "rism_id": "people/30006369",
+    "rism_url": "https://rism.online/people/30006369",
+    "gnd_id": "119343959",
+    "gnd_url": "https://explore.gnd.network/gnd/119343959",
+    "viaf_id": "56796512",
+    "viaf_url": "http://viaf.org/viaf/56796512"
   },
   {
     "id": "COM:Simon_Gintzler",
@@ -7226,7 +7958,22 @@
   {
     "id": "COM:Thomas_Ford",
     "name": "Thomas Ford",
-    "aliases": []
+    "aliases": [
+      "Ffoorde, Thomas",
+      "Foord, Thomas",
+      "Forde, Thomas"
+    ],
+    "cya_start": "1611",
+    "cya_end": "1648",
+    "death_date": "1648-11",
+    "places_active": "London",
+    "rism_id": "people/30004573",
+    "rism_url": "https://rism.online/people/30004573",
+    "diamm_url": "https://www.diamm.ac.uk/people/1001/",
+    "gnd_id": "118966065",
+    "gnd_url": "https://explore.gnd.network/gnd/118966065",
+    "viaf_id": "262353347",
+    "viaf_url": "http://viaf.org/viaf/262353347"
   },
   {
     "id": "COM:Thomas_Greaves",
@@ -7284,7 +8031,20 @@
   {
     "id": "COM:Thomas_Phelyppis",
     "name": "Thomas Phelyppis",
-    "aliases": []
+    "aliases": [
+      "Phelyppes, Thomas",
+      "Philips, Thomas",
+      "Phillipps, Thomas",
+      "Phillips, Thomas"
+    ],
+    "cya_start": "ca. 1450",
+    "cya_end": "ca. 1450",
+    "places_active": "England",
+    "rism_id": "people/30025333",
+    "rism_url": "https://rism.online/people/30025333",
+    "diamm_url": "https://www.diamm.ac.uk/people/1519/",
+    "viaf_id": "91174410787308501288",
+    "viaf_url": "http://viaf.org/viaf/91174410787308501288"
   },
   {
     "id": "COM:Thomas_Ravenscroft",
@@ -7352,7 +8112,23 @@
   {
     "id": "COM:Thomas_Tallis",
     "name": "Thomas Tallis",
-    "aliases": []
+    "aliases": [
+      "Talis, Thomas",
+      "Talles, Thomas",
+      "Tallys, Thomas",
+      "Talys, Thomas"
+    ],
+    "cya_start": "1530",
+    "cya_end": "1577",
+    "death_date": "1585-11",
+    "places_active": "London, Essex, Canterbury, Greenwich",
+    "rism_id": "people/30004082",
+    "rism_url": "https://rism.online/people/30004082",
+    "diamm_url": "https://www.diamm.ac.uk/people/194/",
+    "gnd_id": "118801252",
+    "gnd_url": "https://explore.gnd.network/gnd/118801252",
+    "viaf_id": "27253373",
+    "viaf_url": "http://viaf.org/viaf/27253373"
   },
   {
     "id": "COM:Thomas_Tomkins",
@@ -7460,7 +8236,19 @@
   {
     "id": "COM:Tomas_de_Santa_Maria",
     "name": "Tomás de Santa María",
-    "aliases": []
+    "aliases": [
+      "Sancta Maria, Thomas de",
+      "Santa Maria, Tomás de"
+    ],
+    "cya_start": "1536",
+    "cya_end": "1570",
+    "places_active": "Castilla",
+    "rism_id": "people/30014408",
+    "rism_url": "https://rism.online/people/30014408",
+    "gnd_id": "11908399X",
+    "gnd_url": "https://explore.gnd.network/gnd/11908399X",
+    "viaf_id": "74038846",
+    "viaf_url": "http://viaf.org/viaf/74038846"
   },
   {
     "id": "COM:Tomas_Luis_de_Victoria",
@@ -7490,7 +8278,23 @@
   {
     "id": "COM:Tomasz_Szadek",
     "name": "Tomasz Szadek",
-    "aliases": []
+    "aliases": [
+      "Sądecz, Tomasz",
+      "Sądek, Tomasz",
+      "Sądesz, Tomasz",
+      "Thoma a Szadek"
+    ],
+    "cya_start": "1569",
+    "cya_end": "1612",
+    "death_date": "1612",
+    "places_active": "Krakow",
+    "rism_id": "people/30020506",
+    "rism_url": "https://rism.online/people/30020506",
+    "diamm_url": "https://www.diamm.ac.uk/people/1729/",
+    "gnd_id": "1032092033",
+    "gnd_url": "https://explore.gnd.network/gnd/1032092033",
+    "viaf_id": "49650951",
+    "viaf_url": "http://viaf.org/viaf/49650951"
   },
   {
     "id": "COM:Tylman_Susato",
@@ -7529,7 +8333,33 @@
   {
     "id": "COM:Valentin_Bakfark",
     "name": "Valentin Bakfark",
-    "aliases": []
+    "aliases": [
+      "Bacfarc, Bálint",
+      "Bacfart, Bálint",
+      "Bacfart, Joannes",
+      "Bachfarrt, Bálint",
+      "Backfarekh, Bálint",
+      "Backfarkh, Bálint",
+      "Backvart, Bálint",
+      "Bakfarc, Bálint",
+      "Bakfare, Bálint",
+      "Bakfark Greff, Bálint",
+      "Bekwark, Bálint",
+      "Bocfart, Bálint",
+      "Graevius, Bálint",
+      "Graew, Bálint",
+      "Greff Bakfark, Bálint"
+    ],
+    "cya_start": "1536",
+    "cya_end": "1576",
+    "death_date": "1576-8-22",
+    "places_active": "Hungary, France, Poland, Vilnius, Vienna, Padua",
+    "rism_id": "people/30014548",
+    "rism_url": "https://rism.online/people/30014548",
+    "gnd_id": "118652028",
+    "gnd_url": "https://explore.gnd.network/gnd/118652028",
+    "viaf_id": "97643885",
+    "viaf_url": "http://viaf.org/viaf/97643885"
   },
   {
     "id": "COM:Valentin_Haussmann",
@@ -7607,7 +8437,25 @@
   {
     "id": "COM:Waclaw_z_Szamotul",
     "name": "Wacław z Szamotuł",
-    "aliases": []
+    "aliases": [
+      "Samotulinus",
+      "Schamotulinus",
+      "Schamotulinus, Vence",
+      "Shamotulinus",
+      "Szamotulczyk",
+      "Szamotulski",
+      "Wenzel von Samter"
+    ],
+    "cya_start": "1545",
+    "cya_end": "1560",
+    "places_active": "Troki, Poland",
+    "rism_id": "people/30014770",
+    "rism_url": "https://rism.online/people/30014770",
+    "diamm_url": "https://www.diamm.ac.uk/people/1026/",
+    "gnd_id": "103959114",
+    "gnd_url": "https://explore.gnd.network/gnd/103959114",
+    "viaf_id": "2125151778208018130003",
+    "viaf_url": "http://viaf.org/viaf/2125151778208018130003"
   },
   {
     "id": "COM:Walter_Frye",
@@ -7689,7 +8537,24 @@
   {
     "id": "COM:William_Cobbold",
     "name": "William Cobbold",
-    "aliases": []
+    "aliases": [
+      "Cobhold, William",
+      "Cobold, William",
+      "W. C. (William Cobbold), William",
+      "W. C., William",
+      "W. C., William"
+    ],
+    "cya_start": "1594",
+    "cya_end": "1620",
+    "death_date": "1639-11-7",
+    "places_active": "Norwich",
+    "rism_id": "people/30006817",
+    "rism_url": "https://rism.online/people/30006817",
+    "diamm_url": "https://www.diamm.ac.uk/people/1953/",
+    "gnd_id": "103817514",
+    "gnd_url": "https://explore.gnd.network/gnd/103817514",
+    "viaf_id": "61738075",
+    "viaf_url": "http://viaf.org/viaf/61738075"
   },
   {
     "id": "COM:William_Cornysh_Junior",
@@ -7748,7 +8613,20 @@
   {
     "id": "COM:Wojciech_Dlugoraj",
     "name": "Wojciech Długoraj",
-    "aliases": []
+    "aliases": [
+      "Długoraj, Albertus",
+      "Wojtaszek-bandurzysta, Wojciech",
+      "Wojtaszekbandurzysta, Wojciech"
+    ],
+    "cya_start": "1579",
+    "cya_end": "1619",
+    "places_active": "Krakow, Germany",
+    "rism_id": "people/30020614",
+    "rism_url": "https://rism.online/people/30020614",
+    "gnd_id": "134359984",
+    "gnd_url": "https://explore.gnd.network/gnd/134359984",
+    "viaf_id": "35880979",
+    "viaf_url": "http://viaf.org/viaf/35880979"
   },
   {
     "id": "COM:Wolff_Heintz",

@@ -274,6 +274,10 @@ def normalize_people(records)
       "position" => clean(record["Position"] || record["position"]),
       "education" => clean(record["Education"] || record["education"]),
       "narrative_description" => clean(record["Narrative Description"] || record["narrative_description"]),
+      "information_source" => clean(record["Information Source"] || record["information_source"]),
+      "literature" => clean(record["Literature"] || record["literature"]),
+      "pages" => temporal(record["Pages"] || record["pages"]),
+      "source_url" => web_url(record["Link"] || record["source_url"]),
       "bmlo_id" => clean(record["BMLO ID"] || record["bmlo_id"]),
       "bmlo_url" => web_url(record["BMLO Link"] || record["BMLO URL"] || record["bmlo_url"]),
       "gnd_id" => clean(record["GND ID"] || record["gnd_id"]),
@@ -318,6 +322,7 @@ def normalize_editions(records)
       "publisher" => clean(record["Publisher"] || record["publisher"]),
       "publication_year" => temporal(record["Publication Year"] || record["publication_year"]),
       "pages" => clean(record["Pages"] || record["pages"]),
+      "doi" => clean(record["DOI"] || record["doi"]),
       "rights" => clean(record["Rights"] || record["License"] || record["rights"]),
       "rights_url" => web_url(record["Rights URL"] || record["License URL"] || record["rights_url"]),
       "url" => web_url(record["URL"] || record["url"])

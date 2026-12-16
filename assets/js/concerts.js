@@ -28,6 +28,7 @@
   const composerPerformanceCounts = document.getElementById("composer-performance-counts");
   const authorityContextLinks = document.getElementById("authority-context-links");
   const authorityContextDetails = document.getElementById("authority-context-details");
+  const personReferences = document.getElementById("person-references");
   const composerProfile = document.getElementById("composer-profile");
   const concertsToolbar = document.querySelector(".concerts-toolbar");
   const composerWorks = document.getElementById("composer-works");
@@ -514,6 +515,47 @@
       <p class="composer-work-axis-title">Number of concerts</p>`;
   }
 
+  function renderPersonReferences(person) {
+    if (!personReferences) return false;
+    personReferences.replaceChildren();
+    if (person && authorityContextDetails) authorityContextDetails.after(personReferences);
+    if (person) {
+      const groups = [
+        ["Source:", person.information_source, "", person.source_url],
+        ["Literature:", person.literature, person.pages, ""],
+      ];
+      for (const [label, value, pages, sourceUrl] of groups) {
+        const entries = window.ConcertBibliography.references(value, database.editionsById, pages);
+        if (!entries.length) continue;
+        const row = document.createElement("div");
+        row.className = "person-reference-group";
+        const heading = document.createElement("strong");
+        heading.textContent = label;
+        const citations = document.createElement("div");
+        row.append(heading, citations);
+        entries.forEach((entry) => {
+          let url;
+          try {
+            const candidate = new URL(entry.bibliographic ? "" : (sourceUrl || entry.url));
+            if (["http:", "https:"].includes(candidate.protocol) && !candidate.username && !candidate.password) url = candidate.href;
+          } catch (_) { /* References without a public URL remain plain citations. */ }
+          const citation = document.createElement(url ? "a" : "span");
+          citation.className = entry.bibliographic ? "bibliography-entry" : "person-reference-entry";
+          if (url) {
+            citation.href = url;
+            citation.target = "_blank";
+            citation.rel = "noopener";
+          }
+          window.ConcertProgramDetails.appendWithCitations(citation, entry.text, entry.titles);
+          citations.append(citation);
+        });
+        personReferences.append(row);
+      }
+    }
+    personReferences.hidden = !personReferences.childElementCount;
+    return !personReferences.hidden;
+  }
+
   function updateAuthorityContext(filters) {
     const composerSelected = !filters.piece && Boolean(filters.composer || filters.composerName);
     const composer = composerSelected ? database.composersById.get(filters.composer) : null;
@@ -535,6 +577,7 @@
     browser?.classList.toggle("is-authority-view", hasAuthorityLayout);
     renderSourceLinks(source);
     renderAuthorityLinks(authorityContextLinks, composer || person);
+    const hasPersonReferences = renderPersonReferences(person);
 
     let section = "Concert programs";
     let name = "All concerts";
@@ -579,7 +622,7 @@
     }
     if (authorityContext) {
       const hasLinks = authorityContextLinks && !authorityContextLinks.hidden;
-      authorityContext.hidden = person ? !details : !composerSelected && !identity && !dating && !details && !hasLinks;
+      authorityContext.hidden = person ? !details && !hasPersonReferences : !composerSelected && !identity && !dating && !details && !hasLinks;
     }
     if (eyebrow) {
       eyebrow.textContent = section;

@@ -75,7 +75,7 @@
       if (label) {
         const bibliography = reference.id.startsWith("BIB:");
         const name = document.createElement(bibliography ? "span" : "strong");
-        name.className = bibliography ? "archive-source-bibliography" : "archive-source-name";
+        name.className = bibliography ? "archive-source-bibliography bibliography-entry" : "archive-source-name";
         appendWithCitations(name, label, citeTitles);
         row.append(name);
       }

@@ -23,7 +23,7 @@
   const placeVisibleCount = document.getElementById("analysis-place-visible-count");
   const INITIAL_RANKING_LIMIT = 20;
   const INITIAL_PERFORMER_LIMIT = 12;
-  const INITIAL_EDITION_LIMIT = 10;
+  const INITIAL_EDITION_LIMIT = 12;
   const INITIAL_PLACE_LIMIT = 17;
   let database;
   const expandedRankings = new Set();
@@ -177,14 +177,25 @@
     return `${parsed.pathname}${parsed.search}`;
   }
 
-  function editionCitation(edition) {
-    const bibliography = window.ConcertBibliography;
-    const citation = bibliography.note({ ...edition, series: "", series_volume: "", publisher: "", location: "" });
-    const titles = bibliography.titles(edition).sort((a, b) => b.length - a.length);
-    if (!titles.length) return DB.escapeHtml(citation);
-    const pattern = new RegExp(`(${titles.map((title) => title.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})`, "g");
-    return citation.split(pattern).map((part) => titles.includes(part)
-      ? `<cite>${DB.escapeHtml(part)}</cite>` : DB.escapeHtml(part)).join("");
+  function editionLabel(edition, fallback) {
+    const shortTitles = {
+      "EDN:Aubry_1908": "Cent motets du XIIIe Siècle",
+    };
+    const title = shortTitles[edition.id] ||
+      String(edition.article_title || edition.container_title || fallback).split(":")[0].trim();
+    const words = title.split(/\s+/);
+    const shortTitle = title.length > 75 && words.length > 8
+      ? words.slice(0, 8).join(" ") + "…"
+      : title;
+    const editor = edition.editor;
+    const editorRole = /\s(?:and|und|&)\s|;/.test(editor || "") ? "eds." : "ed.";
+    const credit = edition.author || (editor ? `${editor}, ${editorRole}` : "");
+    const year = edition.publication_year;
+    const citation = [credit, `<cite>${DB.escapeHtml(shortTitle)}</cite>`,
+      edition.author && editor ? `ed. ${editor}` : ""].filter(Boolean);
+    if (credit) citation[0] = DB.escapeHtml(credit);
+    if (edition.author && editor) citation[2] = DB.escapeHtml(citation[2]);
+    return citation.join(", ") + (year ? ` (${DB.escapeHtml(year)})` : "");
   }
 
   function rankLabel(row, state) {
@@ -209,7 +220,7 @@
       if (printTitle) label = `<i>${escape(printTitle)}</i>${escape(row.name.slice(printTitle.length))}`;
       label = link(url, label);
     } else if (state.ranking === "editions") {
-      if (row.edition) label = editionCitation(row.edition);
+      if (row.edition) label = editionLabel(row.edition, row.name);
       label = link(DB.url("/concerts/", row.id ? { edition: row.id } : { edition_text: row.name }), label, "edition-citation-link");
       detail = "";
     } else if (state.ranking === "performers") {
@@ -231,6 +242,7 @@
     if (!chart) return;
     const type = Analysis.types[state.ranking];
     const editionsSelected = state.ranking === "editions";
+    chart.classList.toggle("edition-ranking-chart", editionsSelected);
     const perPiece = editionsSelected && state.editionCount === "pieces";
     const unit = perPiece ? "pieces" : type.unit;
     const note = perPiece ? "Each edition counts once per performed piece." : type.note;

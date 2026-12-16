@@ -54,6 +54,25 @@
 
   function appendWithCitations(container, text, titles = []) {
     const candidates = [...new Set(titles.filter(Boolean))].sort((a, b) => b.length - a.length);
+    function appendText(value) {
+      if (container.closest("a")) {
+        container.append(document.createTextNode(value));
+        return;
+      }
+      let offset = 0;
+      for (const match of value.matchAll(/https:\/\/doi\.org\/[^\s<>]+/g)) {
+        const url = match[0].replace(/[.,;]+$/, "");
+        if (match.index > offset) container.append(document.createTextNode(value.slice(offset, match.index)));
+        const link = document.createElement("a");
+        link.href = url;
+        link.textContent = url;
+        link.target = "_blank";
+        link.rel = "noopener";
+        container.append(link);
+        offset = match.index + url.length;
+      }
+      if (offset < value.length) container.append(document.createTextNode(value.slice(offset)));
+    }
     let remainder = text;
     while (remainder) {
       const matches = candidates
@@ -62,10 +81,10 @@
         .sort((a, b) => a.index - b.index || b.title.length - a.title.length);
       const match = matches[0];
       if (!match) {
-        container.append(document.createTextNode(remainder));
+        appendText(remainder);
         return;
       }
-      if (match.index) container.append(document.createTextNode(remainder.slice(0, match.index)));
+      if (match.index) appendText(remainder.slice(0, match.index));
       const citation = document.createElement("cite");
       citation.textContent = match.title;
       container.append(citation);
@@ -89,15 +108,17 @@
   }
 
   function appendReference(container, label, descriptions, options = {}) {
-    const { scanUrl = "", citeTitles = [], links = [], linkLabels = [] } = options;
+    const { scanUrl = "", citeTitles = [], links = [], linkLabels = [], bibliography = false } = options;
     if (!descriptions.length && !scanUrl) return;
     const line = document.createElement("span");
-    line.className = "program-item-reference";
+    line.className = `program-item-reference${bibliography ? " has-bibliography" : ""}`;
     const heading = document.createElement("strong");
     heading.textContent = label;
     line.append(heading);
+    const citations = bibliography ? document.createElement("span") : line;
+    if (bibliography) line.append(citations);
     descriptions.forEach((description, index) => {
-      line.append(document.createTextNode(index ? "; " : " "));
+      if (!bibliography) line.append(document.createTextNode(index ? "; " : " "));
       if (links[index]) {
         const link = document.createElement("a");
         link.className = "program-item-source-link";
@@ -106,6 +127,11 @@
         appendWithCitations(link, linkedText, citeTitles);
         line.append(link);
         if (linkLabels[index]) appendWithCitations(line, description.slice(linkedText.length), citeTitles);
+      } else if (bibliography) {
+        const citation = document.createElement("span");
+        citation.className = "bibliography-entry";
+        appendWithCitations(citation, description, citeTitles);
+        citations.append(citation);
       } else {
         appendWithCitations(line, description, citeTitles);
       }
@@ -117,7 +143,7 @@
       scan.target = "_blank";
       scan.rel = "noopener";
       scan.textContent = descriptions.length ? " View edition scan ↗" : "View edition scan ↗";
-      line.append(scan);
+      citations.append(scan);
     }
     container.append(line);
   }
@@ -139,6 +165,7 @@
       descriptionsWithLocations(program.edition, program.edition_pages, (identifier, pages) => editionDescription(identifier, database, pages), /\b(?:EDN|BIB):/u,
         " — ", (reference) => database.editionsById.has(reference.match(/\b(?:EDN|BIB):[\p{L}\p{N}_.-]+/u)?.[0])),
       {
+        bibliography: true,
         scanUrl: program.work_edition_scan,
         citeTitles: editionTitles(program.edition, database),
       },

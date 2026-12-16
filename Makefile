@@ -4,10 +4,10 @@ SHELL := /bin/bash
 CONCERTS_URL ?= https://script.googleusercontent.com/macros/echo?user_content_key=AUkAhnQhVKjy3vPIyx00-6bhYf5M0U16rcSpt68Bgyq3-T2eZ1l39KJSshgc2MbGHGTBgijHi9JcxEDRfapsFWwCpmYQ8cqMAIABWxowTAKKclnWC1uMQaiF2-AEpzRPcRHdTZlcIW7hW_lTCgt3uQR9ybV8BUpMsnz-XtCx9V5QDEtXsaEFoT5JoubOWwXUnJ0ETi9UknWxAF_oK1fMjFcfeTxjfWWLh3gL0X09Vt1VZG2QsgCSgSx9sQhRId_Z0HzFz7NX8F8JpRmZ26ChXR6t87tXRfoTcg&lib=MTzKYCYrnbC3PO_wkIY5IRwnFwFTz1JXk
 PROGRAMS_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmWzRzMWzJjjU9kShRd4KU/gviz/tq?tqx=out:json&gid=546871662&range=A:L&headers=1
 COMPOSERS_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmWzRzMWzJjjU9kShRd4KU/export?format=csv&gid=70240979&range=A:P
-PEOPLE_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmWzRzMWzJjjU9kShRd4KU/gviz/tq?tqx=out:json&gid=1536272733&range=A:N&headers=1
+PEOPLE_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmWzRzMWzJjjU9kShRd4KU/gviz/tq?tqx=out:json&gid=1536272733&range=A:R&headers=1
 SOURCES_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmWzRzMWzJjjU9kShRd4KU/gviz/tq?tqx=out:json&gid=1344935347&range=A:G&headers=1
 EARLY_EDITIONS_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmWzRzMWzJjjU9kShRd4KU/gviz/tq?tqx=out:json&gid=327907017&range=A:N&headers=1
-BIBLIOGRAPHY_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmWzRzMWzJjjU9kShRd4KU/gviz/tq?tqx=out:json&gid=1591477092&range=A:O&headers=1
+BIBLIOGRAPHY_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmWzRzMWzJjjU9kShRd4KU/gviz/tq?tqx=out:json&gid=1591477092&range=A:P&headers=1
 ARCHIVES_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmWzRzMWzJjjU9kShRd4KU/gviz/tq?tqx=out:json&gid=1929140918&range=A:I&headers=1
 
 RAW_DIR := .cache/data

@@ -1,6 +1,12 @@
 (function () {
   "use strict";
 
+  function doiUrl(value) {
+    const identifier = String(value || "").trim().replace(/^doi:\s*/i, "")
+      .replace(/^https?:\/\/(?:dx\.)?doi\.org\//i, "");
+    return /^10\.\d{4,9}\/[^\s<>"]+$/i.test(identifier) ? `https://doi.org/${identifier}` : "";
+  }
+
   // Full Chicago notes, not bibliography entries. Preserve supplied names and
   // publishing evidence; concert/item page references override general ranges.
   // https://www.chicagomanualofstyle.org/tools_citationguide/citation-guide-1.html
@@ -49,6 +55,8 @@
       if (imprint) citation += `${citation ? " " : ""}(${imprint})`;
       if (pages) citation += `${citation ? ", " : ""}${pages}`;
     }
+    const doi = doiUrl(edition.doi);
+    if (doi) return [citation.replace(/\.$/, ""), doi].filter(Boolean).join(". ");
     // An article without publication data still needs a clean final stop.
     citation = citation.replace(/,”$/, ".”");
     citation = citation.replace(/([^.!?])”$/, "$1.”");
@@ -64,5 +72,28 @@
     return [...new Set([title, ...marked].filter(Boolean))];
   }
 
-  window.ConcertBibliography = { note, titles };
+  // Resolve authority references while keeping supplied page ranges with their entry.
+  function references(value, editionsById, pages) {
+    const statements = String(value || "").split(/\s*;\s*/).map((part) => part.trim()).filter(Boolean);
+    const locations = String(pages || "").split(/\s*;\s*/).map((part) => part.trim());
+    return statements.map((statement, index) => {
+      const match = statement.match(/^((?:BIB|EDN):[\p{L}\p{N}_.-]+)(.*)$/u);
+      const edition = match && editionsById.get(match[1]);
+      const pairedPages = locations.length === statements.length ? locations[index] : "";
+      const inlinePages = match ? match[2].replace(/^[\s,;:—–-]+/, "") : "";
+      if (edition) return {
+        bibliographic: true,
+        text: note(edition, inlinePages || pairedPages),
+        titles: titles(edition),
+        url: doiUrl(edition.doi) || edition.url || "",
+      };
+      return {
+        text: [statement.replace(/<\/?i>/gi, ""), pairedPages].filter(Boolean).join(", "),
+        titles: [...statement.matchAll(/<i>([\s\S]*?)<\/i>/gi)].map((part) => part[1]),
+        url: "",
+      };
+    });
+  }
+
+  window.ConcertBibliography = { note, titles, references, doiUrl };
 }());

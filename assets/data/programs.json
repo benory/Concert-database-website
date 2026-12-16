@@ -1754,7 +1754,7 @@
     "composer_name": "Leoninus und Perotinus Magnus",
     "composer_id": "COM:Leonin; COM:Perotin",
     "source_id": "SRC:Wolfenbuttel_628; SRC:Wolfenbuttel_1099; SRC:Florence_29",
-    "edition": "Kopien von Prof. Dr. Fr. Ludwig (Göttingen)",
+    "edition": "Transcribed by Friedrich Ludwig",
     "work_key": "graduale haec dies::com leonin com perotin"
   },
   {
@@ -1780,7 +1780,7 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Munich_4775",
     "folios": "fol. 7r",
-    "edition": "Kopie von Prof. Dr. Fr. Ludwig (Göttingen)",
+    "edition": "Transcribed by Friedrich Ludwig",
     "work_key": "maniere esgarder::com anonymous"
   },
   {
@@ -1793,7 +1793,7 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Wolfenbuttel_1099",
     "folios": "fol. 216",
-    "edition": "Kopie von Dr. H. Besseler (Göttingen)",
+    "edition": "Transcribed by Heinrich Besseler",
     "work_key": "a la clarte qi tout enlumina::com anonymous"
   },
   {
@@ -1806,7 +1806,7 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Wolfenbuttel_1099",
     "folios": "fols. 220, 241r",
-    "edition": "Kopie von Dr. H. Besseler (Göttingen)",
+    "edition": "Transcribed by Heinrich Besseler",
     "work_key": "quant voi la rose espanir::com anonymous"
   },
   {
@@ -1939,7 +1939,7 @@
     "composer_name": "Gratiosus de Padua",
     "composer_id": "COM:Grazioso_da_Padua",
     "source_id": "SRC:Padua_684",
-    "edition": "Kopie von Prof. Dr. R. v. Ficker (Innsbruck)",
+    "edition": "Transcribed by Rudolf von Ficker",
     "work_key": "et in terra pax::com grazioso da padua"
   },
   {
@@ -1965,7 +1965,7 @@
     "composer_id": "COM:Guillaume_de_Machaut",
     "source_id": "SRC:Paris_22545-46",
     "folios": "fols. 122v–123r",
-    "edition": "Kopie des musikwissenschaftlichen Seminars der Universität Freiburg i. Br.",
+    "edition": "Score from the musicology seminar at the University of Freiburg",
     "work_key": "veni creator spiritus::com guillaume de machaut"
   },
   {
@@ -1991,7 +1991,7 @@
     "composer_id": "COM:John_Dunstaple",
     "source_id": "SRC:Bologna_Q15; SRC:Trent_1379; SRC:Bologna_2216",
     "folios": "fol. 284r; fols. 110r–11v; fols. 42r–43r",
-    "edition": "H. E. Wooldridge, Early English Harmony; G. Adler und O. Koller, Denkmäler der Tonkunst in Österreich, Jahrgang 7 (Vienna, 1900)",
+    "edition": "EDN:Wooldridge_1897; EDN:Adler_Koller_1900",
     "edition_pages": "Tafel 59 bis 60; S. 190 f.",
     "work_key": "quam pulchra es::com john dunstaple"
   },
@@ -2005,7 +2005,7 @@
     "composer_id": "COM:Guillaume_Du_Fay",
     "source_id": "SRC:Bologna_2216",
     "folios": "fol. 5r",
-    "edition": "Kopie des musikwissenschaftlichen Seminars der Universität Freiburg i. Br.",
+    "edition": "Score from the musicology seminar at the University of Freiburg",
     "work_key": "kyrie::com guillaume du fay"
   },
   {
@@ -2018,7 +2018,7 @@
     "composer_id": "COM:Guillaume_Du_Fay",
     "source_id": "SRC:Trent_1379",
     "folios": "fol. 120v",
-    "edition": "Kopie von Prof. Dr. R. v. Ficker (Innsbruck)",
+    "edition": "Transcribed by Rudolf von Ficker",
     "work_key": "et in terra::com guillaume du fay"
   },
   {
@@ -2045,7 +2045,7 @@
     "composer_id": "COM:Guillaume_Du_Fay",
     "source_id": "SRC:Bologna_Q15; SRC:Bologna_2216; SRC:Oxford_213",
     "folios": "; fols. 35v–36r; fols. 133v–134r",
-    "edition": "G. Lisio, Una stanza del Petrarca musicata dal Dufay (Bologna, 1893); Kopie des musikwissenschaftlichen Seminars der Universität Freiburg i. Br.",
+    "edition": "EDN:Lisio_1893; Kopie des musikwissenschaftlichen Seminars der Universität Freiburg i. Br.",
     "work_key": "vergine bella che di sol vestita::com guillaume du fay"
   },
   {
@@ -2058,7 +2058,7 @@
     "composer_id": "COM:Bernart_de_Ventadorn",
     "source_id": "SRC:Paris_22543",
     "folios": "fol. 58r",
-    "edition": "Kopie von Prof. Dr. Fr. Ludwig; C. Appel, Bernart de Ventadorn (1915)",
+    "edition": "Transcribed by Friedrich Ludwig; C. Appel, Bernart de Ventadorn (1915)",
     "edition_pages": "Tafel 16",
     "work_key": "lancan folhon bosc e jarric::com bernart de ventadorn"
   },
@@ -2096,7 +2096,7 @@
     "composer_id": "COM:Thibaut_de_Navarre",
     "source_id": "SRC:Paris_5198",
     "folios": "p. 49",
-    "edition": "Kopie von Prof. Dr. Fr. Ludwig",
+    "edition": "Transcribed by Friedrich Ludwig",
     "work_key": "de bone amour mit contrafactum vivre touz temps::com thibaut de navarre"
   },
   {
@@ -2185,7 +2185,7 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Vienna_2856",
     "folios": "fol. 248v",
-    "edition": "Die Mondsee-Wiener Liederhandschrift (Berlin, 1896); Otto Ursprung, Archiv für Musikwissenschaft, Jahrgang 5 (Leipzig, 1923)",
+    "edition": "EDN:Mayer_Rietsch_1896; EDN:Ursprung_1923",
     "edition_pages": "Nr. 83; S. 30",
     "work_key": "ich hat czu bannt gelocket mir::com anonymous"
   },
@@ -2199,7 +2199,7 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Vienna_2856",
     "folios": "fols. 188v–189r",
-    "edition": "Die Mondsee-Wiener Liederhandschrift (Berlin, 1896)",
+    "edition": "EDN:Mayer_Rietsch_1896",
     "edition_pages": "Nr. 15",
     "work_key": "hor libste frau mich deinen knecht::com anonymous"
   },
@@ -2297,7 +2297,7 @@
     "composer_id": "COM:Guillaume_de_Machaut",
     "source_id": "SRC:Paris_22545-46; SRC:Paris_6771",
     "folios": "fol. 144; fol. 72r",
-    "edition": "Kopien des musikwissenschaftlichen Seminars der Universität Freiburg i. Br.; The Oxford History of Music, Vol. II (1905)",
+    "edition": "Score from the musicology seminar at the University of Freiburg; EDN:Wooldridge_1905",
     "edition_pages": "S. 33 ff.",
     "work_key": "de toutes flours n avoit et de tous fruis::com guillaume de machaut"
   },
@@ -2311,7 +2311,7 @@
     "composer_id": "COM:Guillaume_de_Machaut",
     "source_id": "SRC:Paris_22545-46; SRC:Paris_6771",
     "folios": "fol. 147v; fol. 65r",
-    "edition": "Kopien des musikwissenschaftlichen Seminars der Universität Freiburg i. Br.",
+    "edition": "Score from the musicology seminar at the University of Freiburg",
     "work_key": "gais et iolis liez chantants::com guillaume de machaut"
   },
   {
@@ -2324,7 +2324,7 @@
     "composer_id": "COM:Gilles_Binchois",
     "source_id": "SRC:Escorial_VIII24; SRC:Oxford_213; SRC:Trent_1374; SRC:Bologna_2216",
     "folios": "fol. 15v; fol. 79v; fol. 166v; fol. 10r",
-    "edition": "Kopien des musikwissenschaftlichen Seminars der Universität Freiburg i. Br.",
+    "edition": "Score from the musicology seminar at the University of Freiburg",
     "work_key": "liesse m a mande salut::com gilles binchois"
   },
   {
@@ -2351,7 +2351,7 @@
     "composer_id": "COM:Gilles_Binchois",
     "source_id": "Handschriften Escorial; SRC:Oxford_213; SRC:Vatican_1411; SRC:Escorial_IVa24",
     "folios": "fol. 27v; fol. 56v; no. 3; fol. 5v",
-    "edition": "Kopien des musikwissenschaftlichen Seminars der Universität Freiburg i. Br.; Stainer, Dufay and his contemporaries (London, 1898)",
+    "edition": "Score from the musicology seminar at the University of Freiburg; EDN:Stainer_1898",
     "edition_pages": "S. 44 ff.",
     "work_key": "adieu adieu mon joileux souvenir::com gilles binchois"
   },
@@ -2365,7 +2365,7 @@
     "composer_id": "COM:Gilles_Binchois",
     "source_id": "SRC:Escorial_VIII24; Bamberg lat. Nr. 16; SRC:Munich_902",
     "folios": "fol. 52v; fol. VIIr",
-    "edition": "Kopie des musikwissenschaftlichen Seminars der Universität Freiburg i. Br.; Joh. Wolf, Geschichte der Mensural-Notation",
+    "edition": "Score from the musicology seminar at the University of Freiburg; Joh. Wolf, Geschichte der Mensural-Notation",
     "edition_pages": "Nr. 37",
     "work_key": "margarite fleur de valeur::com gilles binchois"
   },
@@ -2379,7 +2379,7 @@
     "composer_id": "COM:Gilles_Binchois",
     "source_id": "SRC:Oxford_213; SRC:Paris_4379",
     "folios": "fol. 86v; fol. 59r",
-    "edition": "Kopien des musikwissenschaftlichen Seminars der Universität Freiburg i. Br.",
+    "edition": "Score from the musicology seminar at the University of Freiburg",
     "work_key": "adieu m amour et ma maitresse::com gilles binchois"
   },
   {
@@ -2392,7 +2392,7 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Escorial_VIII24",
     "folios": "fol. 30v",
-    "edition": "Kopie des musikwissenschaftlichen Seminars der Universität Freiburg i. Br.",
+    "edition": "Score from the musicology seminar at the University of Freiburg",
     "work_key": "al eerbaerheit weinsch ic vort an::com anonymous"
   },
   {
@@ -2405,7 +2405,7 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Escorial_VIII24",
     "folios": "fol. 54v",
-    "edition": "Kopie des musikwissenschaftlichen Seminars der Universität Freiburg i. Br.",
+    "edition": "Score from the musicology seminar at the University of Freiburg",
     "work_key": "ope es in minnen groot ghenuecht::com anonymous"
   },
   {
@@ -2682,7 +2682,7 @@
     "composer_name": "Leoninus und Perotinus Magnus",
     "composer_id": "COM:Leonin; COM:Perotin",
     "source_id": "Magnus Liber Organi (ca. 1150–1200)",
-    "edition": "Zeitschrift für Musikwissenschaft, Jahrgang V (Leipzig, 1923)",
+    "edition": "EDN:Ludwig_1923b",
     "edition_pages": "S. 447 ff.",
     "work_key": "alleluja pascha nostrum::com leonin com perotin"
   },
@@ -2695,7 +2695,7 @@
     "composer_name": "Leoninus und Perotinus Magnus",
     "composer_id": "COM:Leonin; COM:Perotin",
     "source_id": "Magnus Liber Organi (ca. 1150–1200)",
-    "edition": "Zeitschrift für Musikwissenschaft, Jahrgang V (Leipzig, 1923)",
+    "edition": "EDN:Ludwig_1923b",
     "edition_pages": "S. 447 ff.",
     "work_key": "gaudeat devotio fidelium::com leonin com perotin"
   },
@@ -2708,7 +2708,7 @@
     "composer_name": "Leoninus und Perotinus Magnus",
     "composer_id": "COM:Leonin; COM:Perotin",
     "source_id": "Magnus Liber Organi (ca. 1150–1200)",
-    "edition": "Zeitschrift für Musikwissenschaft, Jahrgang V (Leipzig, 1923)",
+    "edition": "EDN:Ludwig_1923b",
     "edition_pages": "S. 447 ff.",
     "work_key": "radix venie::com leonin com perotin"
   },
@@ -2747,7 +2747,7 @@
     "composer_name": "Guillaume Dufay",
     "composer_id": "COM:Guillaume_Du_Fay",
     "source_id": "SRC:Trent_1379",
-    "edition": "Kopie von Prof. Dr. v. Ficker, Innsbruck",
+    "edition": "Transcribed by Rudolf von Ficker",
     "work_key": "et in terra pax::com guillaume du fay"
   },
   {
@@ -2770,7 +2770,7 @@
     "standardized_work_name": "Vergine bella, che di sol vestita",
     "composer_name": "Guillaume Dufay",
     "composer_id": "COM:Guillaume_Du_Fay",
-    "edition": "G. Lisiv, Una stanza del Petrarca musicata dal Dufay (Bologna, 1893)",
+    "edition": "EDN:Lisio_1893",
     "work_key": "vergine bella che di sol vestita::com guillaume du fay"
   },
   {
@@ -3359,7 +3359,7 @@
     "composer_name": "Magister Leoninus",
     "composer_id": "COM:Leonin",
     "source_id": "SRC:Wolfenbuttel_628",
-    "edition": "Zeitschrift für Musikwissenschaft, V",
+    "edition": "EDN:Ludwig_1923b",
     "edition_pages": "448 ff.",
     "work_key": "organum alleluya pascha nostrum::com leonin"
   },
@@ -3468,7 +3468,7 @@
     "composer_id": "COM:Gilles_Binchois",
     "source_id": "SRC:Escorial_VIII24; SRC:Trent_1375",
     "folios": "fol. 36v–38r",
-    "edition": "Denkmäler der Tonkunst in Österreich, VII",
+    "edition": "EDN:Adler_Koller_1900",
     "edition_pages": "242 ff.",
     "work_key": "deul angoisseux::com gilles binchois"
   },
@@ -3494,7 +3494,7 @@
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Trent_1375",
-    "edition": "Denkmäler der Tonkunst in Österreich, VII",
+    "edition": "EDN:Adler_Koller_1900",
     "edition_pages": "264 f.",
     "work_key": "der tag der ist so freudenreich::com anonymous"
   },
@@ -3508,7 +3508,7 @@
     "composer_id": "COM:John_Dunstaple",
     "source_id": "SRC:Trent_1374; SRC:Modena_X111",
     "folios": "fol. 91r",
-    "edition": "Denkmäler der Tonkunst in Österreich, VII",
+    "edition": "EDN:Adler_Koller_1900",
     "edition_pages": "94 ff.",
     "work_key": "beata mater::com john dunstaple"
   },
@@ -3534,7 +3534,7 @@
     "composer_id": "COM:Guillaume_Du_Fay",
     "source_id": "SRC:Trent_1376; SRC:Munich_3154",
     "folios": "fol. 86b;",
-    "edition": "Denkmäler der Tonkunst in Österreich, VII",
+    "edition": "EDN:Adler_Koller_1900",
     "edition_pages": "178 ff.",
     "work_key": "salve regina::com guillaume du fay"
   },
@@ -3740,7 +3740,7 @@
     "composer_name": "Magister Leoninus",
     "composer_id": "COM:Leonin",
     "source_id": "SRC:Wolfenbuttel_628",
-    "edition": "Ludwig, Zeitschrift für Musikwissenschaft V, 448ff.",
+    "edition": "EDN:Ludwig_1923b",
     "work_key": "alleluya pascha::com leonin"
   },
   {
@@ -3823,7 +3823,7 @@
     "composer_name": "John Dunstaple",
     "composer_id": "COM:John_Dunstaple",
     "source_id": "Trent Codices",
-    "edition": "Early English Harmony",
+    "edition": "EDN:Wooldridge_1897",
     "work_key": "sancta maria::com john dunstaple"
   },
   {
@@ -3835,7 +3835,7 @@
     "composer_name": "Guillaume Dufay",
     "composer_id": "COM:Guillaume_Du_Fay",
     "source_id": "Trent Codices; SRC:Munich_3154",
-    "edition": "Early English Harmony",
+    "edition": "EDN:Wooldridge_1897",
     "work_key": "salve regina::com guillaume du fay"
   },
   {
@@ -3847,7 +3847,7 @@
     "composer_name": "Gilles Binchois",
     "composer_id": "COM:Gilles_Binchois",
     "source_id": "Trent Codices; SRC:Escorial_VIII24",
-    "edition": "Early English Harmony",
+    "edition": "EDN:Wooldridge_1897",
     "work_key": "deul angoisseux::com gilles binchois"
   },
   {
@@ -3907,7 +3907,7 @@
     "composer_name": "Jacob Obrecht",
     "composer_id": "COM:Jacob_Obrecht",
     "source_id": "SRC:Florence_107bis",
-    "edition": "Wolf, Gesamtausgabe Obrechts",
+    "edition": "EDN:Obrecht_1921",
     "work_key": "o vos omnes::com jacob obrecht"
   },
   {
@@ -4388,7 +4388,7 @@
     "composer_name": "Magister Leoninus",
     "composer_id": "COM:Leonin",
     "source_id": "SRC:Wolfenbuttel_628",
-    "edition": "Ludwig Zeitschrift für Musikwissenschaft V",
+    "edition": "EDN:Ludwig_1923b",
     "edition_pages": "448ff",
     "work_key": "alleluya pascha::com leonin"
   },
@@ -4473,7 +4473,7 @@
     "composer_name": "Pfabinschswantz von Augsburg",
     "composer_id": "COM:Pfabinschswantz_von_Augsburg",
     "source_id": "Trent Codices",
-    "edition": "Dennerlein Zeitschrift für Musik VIII",
+    "edition": "EDN:Dennerlein_1926",
     "edition_pages": "1",
     "work_key": "maria zart::com pfabinschswantz von augsburg"
   },
@@ -4486,7 +4486,7 @@
     "composer_name": "Anonymer deutscher Meister",
     "composer_id": "COM:Anonymous",
     "source_id": "Trent Codices",
-    "edition": "Denkmälern der Tonkunst VII, Trent",
+    "edition": "EDN:Adler_Koller_1900",
     "work_key": "crist ist erstanden::com anonymous"
   },
   {
@@ -4498,7 +4498,7 @@
     "composer_name": "John Dunstaple",
     "composer_id": "COM:John_Dunstaple",
     "source_id": "Trent Codices",
-    "edition": "Denkmälern der Tonkunst VII, Trent",
+    "edition": "EDN:Adler_Koller_1900",
     "work_key": "sancta maria::com john dunstaple"
   },
   {
@@ -4510,7 +4510,7 @@
     "composer_name": "Nachdufayscher Meister",
     "composer_id": "COM:Anonymous",
     "source_id": "s Hertogenbosch",
-    "edition": "Denkmälern der Tonkunst VII, Trent",
+    "edition": "EDN:Adler_Koller_1900",
     "work_key": "salve regina::com anonymous"
   },
   {
@@ -4753,7 +4753,7 @@
     "composer_name": "Pfabinschswantz von Augsburg",
     "composer_id": "COM:Pfabinschswantz_von_Augsburg",
     "source_id": "SRC:Wurzburg_7_11_II",
-    "edition": "H. Dennerlein, Zeitschrift für Musikwissenschaft",
+    "edition": "EDN:Dennerlein_1926",
     "edition_pages": "VIII, 1",
     "work_key": "maria zart::com pfabinschswantz von augsburg"
   },
@@ -4766,8 +4766,7 @@
     "composer_name": "Unbekannter Meister",
     "composer_id": "COM:Anonymous",
     "source_id": "Trent Codices",
-    "edition": "G. Adler und O. Koller, Denkmäler der Tonkunst in Österreich",
-    "edition_pages": "Jahrgang VII",
+    "edition": "EDN:Adler_Koller_1900",
     "work_key": "crist ist erstanden::com anonymous"
   },
   {
@@ -4779,8 +4778,7 @@
     "composer_name": "John Dunstaple",
     "composer_id": "COM:John_Dunstaple",
     "source_id": "Trent Codices",
-    "edition": "G. Adler und O. Koller, Denkmäler der Tonkunst in Österreich",
-    "edition_pages": "Jahrgang VII",
+    "edition": "EDN:Adler_Koller_1900",
     "work_key": "sancta maria::com john dunstaple"
   },
   {
@@ -4792,8 +4790,7 @@
     "composer_name": "Unbekannter Meister",
     "composer_id": "COM:Anonymous",
     "source_id": "Trent Codices",
-    "edition": "G. Adler und O. Koller, Denkmäler der Tonkunst in Österreich (unter Dufays Namen)",
-    "edition_pages": "Jahrgang VII",
+    "edition": "EDN:Adler_Koller_1900",
     "work_key": "salve regina::com anonymous"
   },
   {
@@ -5204,7 +5201,7 @@
     "standardized_work_name": "Psallat ecclesia",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "A. Schubiger, Die Sängerschule St. Gallens",
+    "edition": "EDN:Schubiger_1858",
     "work_key": "psallat ecclesia::com anonymous"
   },
   {
@@ -5216,7 +5213,7 @@
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Paris_1139",
-    "edition": "J. Handschin (Übertragung)",
+    "edition": "Transcribed by Jacques Handschin",
     "work_key": "jubilemus exultemus intonemus canticum::com anonymous"
   },
   {
@@ -5227,7 +5224,7 @@
     "standardized_work_name": "Sitot me sui a tart aperceubutz",
     "composer_name": "Folquet de Marseille",
     "composer_id": "COM:Folquet_de_Marseille",
-    "edition": "F. Gennrich, Zeitschrift für Musikwissenschaft VII",
+    "edition": "EDN:Gennrich_1925",
     "work_key": "sitot me sui a tart aperceubutz::com folquet de marseille"
   },
   {
@@ -5239,7 +5236,7 @@
     "composer_name": "Leonin (wahrscheinlich)",
     "composer_id": "COM:Leonin",
     "source_id": "SRC:Wolfenbuttel_628",
-    "edition": "J. Handschin (Übertragung)",
+    "edition": "BIB:Handschin_1928",
     "work_key": "judea et jerusalem::com leonin"
   },
   {
@@ -5251,7 +5248,7 @@
     "composer_name": "Perotin (möglicherweise)",
     "composer_id": "COM:Perotin",
     "source_id": "SRC:Wolfenbuttel_628; SRC:Florence_29",
-    "edition": "J. Handschin (Übertragung)",
+    "edition": "BIB:Handschin_1928",
     "work_key": "pater noster commiserans::com perotin"
   },
   {
@@ -5308,7 +5305,7 @@
     "standardized_work_name": "Gram piant' agl'occhi",
     "composer_name": "Francesco Landini",
     "composer_id": "COM:Francesco_Landini",
-    "edition": "F. Ludwig, Zeitschrift für Musikwissenschaft V",
+    "edition": "EDN:Ludwig_1923b",
     "work_key": "gram piant agl occhi::com francesco landini"
   },
   {
@@ -5331,7 +5328,7 @@
     "standardized_work_name": "Psallat ecclesia",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "P. Schubiger, Die Sängerschule St. Gallens",
+    "edition": "EDN:Schubiger_1858",
     "work_key": "psallat ecclesia::com anonymous"
   },
   {
@@ -5354,7 +5351,7 @@
     "standardized_work_name": "Sitot me sui",
     "composer_name": "Folquet de Marseille",
     "composer_id": "COM:Folquet_de_Marseille",
-    "edition": "F. Gennrich, SfM VII",
+    "edition": "EDN:Gennrich_1925",
     "edition_pages": "11 f.",
     "work_key": "sitot me sui::com folquet de marseille"
   },
@@ -5404,7 +5401,7 @@
     "standardized_work_name": "Zweistimmiges Tanzstück aus England",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "edition": "Wolf, AfMW, I",
+    "edition": "EDN:Wolf_1918",
     "edition_pages": "19",
     "work_key": "zweistimmiges tanzstuck aus england::com anonymous"
   },
@@ -5439,7 +5436,7 @@
     "standardized_work_name": "Gram piant' agli occhi",
     "composer_name": "Francesco Landini",
     "composer_id": "COM:Francesco_Landini",
-    "edition": "F. Ludwig, SfMW, V",
+    "edition": "EDN:Ludwig_1923b",
     "edition_pages": "459 f.",
     "work_key": "gram piant agli occhi::com francesco landini"
   },
@@ -5501,7 +5498,7 @@
     "standardized_work_name": "Sumer is icomen in",
     "composer_name": "John of Fornsete",
     "composer_id": "COM:John_of_Fornsete",
-    "edition": "Wooldridge, Early English Harmony",
+    "edition": "EDN:Wooldridge_1897",
     "work_key": "sumer is icomen in::com john of fornsete"
   },
   {
@@ -5577,7 +5574,7 @@
     "composer_id": "COM:Guillaume_Du_Fay",
     "source_id": "SRC:Trent_1376",
     "folios": "fol. 349b",
-    "edition": "Denkmäler der Tonkunst in Österreich",
+    "edition": "EDN:Adler_Koller_1900",
     "edition_pages": "VII/1, p. 178",
     "work_key": "salve regina::com guillaume du fay"
   },
@@ -6033,8 +6030,7 @@
     "standardized_work_name": "Tuba sacra / In arboris / Virgo sum",
     "composer_name": "Philippe de Vitry",
     "composer_id": "COM:Philippe_de_Vitry",
-    "edition": "Heinrich Besseler, Archiv für Musikwissenschaft",
-    "edition_pages": "January 1927",
+    "edition": "EDN:Besseler_1927",
     "work_key": "tuba sacra in arboris virgo sum::com philippe de vitry"
   },
   {
@@ -6082,8 +6078,7 @@
     "composer_name": "Anonym",
     "composer_id": "COM:Anonymous",
     "source_id": "Trent Codices",
-    "edition": "Guido Adler and Osw. Koller, Denkmäler d. Tonkunst in Österr.",
-    "edition_pages": "VII",
+    "edition": "EDN:Adler_Koller_1900",
     "work_key": "la doulce saison::com anonymous"
   },
   {
@@ -8413,7 +8408,7 @@
     "standardized_work_name": "Las, pauvre coeur",
     "composer_name": "Clement Jannequin",
     "composer_id": "COM:Clement_Janequin",
-    "edition": "Collection de musique ancienne, ed. Henri Lammers, Premier recueil de musique vocale",
+    "edition": "EDN:Lammers_1908",
     "edition_pages": "no. 8",
     "work_key": "las pauvre coeur::com clement janequin"
   },
@@ -8461,7 +8456,7 @@
     "composer_name": "Anthoine de Bertrand",
     "composer_id": "COM:Anthoine_de_Bertrand",
     "source_id": "SRC:Bertrand_1578a",
-    "edition": "Monuments de la Musique Française au temps de la Renaissance, ed. Henry Expert (Paris, 1927)",
+    "edition": "EDN:Bertrand_1927",
     "work_key": "je ne saurais aimer autre que vous::com anthoine de bertrand"
   },
   {
@@ -13462,7 +13457,6 @@
     "standardized_work_name": "A toi, mon Dieu, mon cœur monte",
     "composer_name": "Claude Goudimel",
     "composer_id": "COM:Claude_Goudimel",
-    "edition": "Editions Maurice Senart, 20, rue du Dragon - Paris",
     "work_key": "a toi mon dieu mon cœur monte::com claude goudimel"
   },
   {
@@ -13473,7 +13467,6 @@
     "standardized_work_name": "Hélas, Seigneur, je te prie, sauve moy",
     "composer_name": "Claude Le Jeune",
     "composer_id": "COM:Claude_Le_Jeune",
-    "edition": "Editions Maurice Senart, 20, rue du Dragon - Paris",
     "work_key": "helas seigneur je te prie sauve moy::com claude le jeune"
   },
   {
@@ -13495,7 +13488,6 @@
     "standardized_work_name": "Descende in hortum meum",
     "composer_name": "Antoine Fevin",
     "composer_id": "COM:Antoine_de_Fevin",
-    "edition": "Editions Maurice Senart, 20, rue du Dragon - Paris",
     "work_key": "descende in hortum meum::com antoine de fevin"
   },
   {
@@ -13506,7 +13498,6 @@
     "standardized_work_name": "En son temple sacré",
     "composer_name": "Jacques Mauduit",
     "composer_id": "COM:Jacques_Mauduit",
-    "edition": "Editions Maurice Senart, 20, rue du Dragon - Paris",
     "work_key": "en son temple sacre::com jacques mauduit"
   },
   {
@@ -13517,7 +13508,6 @@
     "standardized_work_name": "Au joly jeu",
     "composer_name": "Clément Janequin",
     "composer_id": "COM:Clement_Janequin",
-    "edition": "Editions Maurice Senart, 20, rue du Dragon - Paris",
     "work_key": "au joly jeu::com clement janequin"
   },
   {
@@ -13528,7 +13518,6 @@
     "standardized_work_name": "Mignonne, allons voir si la rose",
     "composer_name": "Guillaume Costeley",
     "composer_id": "COM:Guillaume_Costeley",
-    "edition": "Editions Maurice Senart, 20, rue du Dragon - Paris",
     "work_key": "mignonne allons voir si la rose::com guillaume costeley"
   },
   {
@@ -13539,7 +13528,6 @@
     "standardized_work_name": "Quand l'ennuy fâcheux vous prend",
     "composer_name": "Guillaume Costeley",
     "composer_id": "COM:Guillaume_Costeley",
-    "edition": "Editions Maurice Senart, 20, rue du Dragon - Paris",
     "work_key": "quand l ennuy facheux vous prend::com guillaume costeley"
   },
   {
@@ -13550,7 +13538,6 @@
     "standardized_work_name": "Adieu, ma Nymphette amiable",
     "composer_name": "Anthoine de Bertrand",
     "composer_id": "COM:Anthoine_de_Bertrand",
-    "edition": "Editions Maurice Senart, 20, rue du Dragon - Paris",
     "work_key": "adieu ma nymphette amiable::com anthoine de bertrand"
   },
   {
@@ -13561,7 +13548,6 @@
     "standardized_work_name": "Perdre le sens devant vous",
     "composer_name": "Claude Le Jeune",
     "composer_id": "COM:Claude_Le_Jeune",
-    "edition": "Editions Maurice Senart, 20, rue du Dragon - Paris",
     "work_key": "perdre le sens devant vous::com claude le jeune"
   },
   {
@@ -13572,7 +13558,6 @@
     "standardized_work_name": "Vous me tuez si doucement",
     "composer_name": "Jacques Mauduit",
     "composer_id": "COM:Jacques_Mauduit",
-    "edition": "Editions Maurice Senart, 20, rue du Dragon - Paris",
     "work_key": "vous me tuez si doucement::com jacques mauduit"
   },
   {
@@ -13583,7 +13568,6 @@
     "standardized_work_name": "Le Chant des oyseaux",
     "composer_name": "Clément Janequin",
     "composer_id": "COM:Clement_Janequin",
-    "edition": "Editions Maurice Senart, 20, rue du Dragon - Paris",
     "work_key": "le chant des oyseaux::com clement janequin"
   },
   {
@@ -15997,8 +15981,8 @@
     "standardized_work_name": "Bona condit cetera",
     "composer_name": "Philipp de Vitry",
     "composer_id": "COM:Philippe_de_Vitry",
-    "edition": "Heinrich Besseler, Archiv für Musikwissenschaft (1926)",
-    "edition_pages": "Jg. 8, p. 247",
+    "edition": "EDN:Besseler_1927",
+    "edition_pages": "p. 247",
     "work_key": "bona condit cetera::com philippe de vitry"
   },
   {

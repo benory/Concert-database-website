@@ -7,7 +7,7 @@
     composers: { label: "composers", title: "Most frequently programmed composers", unit: "performed items", note: "Each catalogued program entry counts once for each attributed composer." },
     pieces: { label: "pieces", title: "Most frequently programmed pieces", unit: "concerts", note: "Grouped provisionally by composer and transcribed title." },
     sources: { label: "sources", title: "Most frequently cited musical sources", unit: "concerts", note: "Musical sources cited in program entries, not the archives holding the concert programs. Each source counts once per concert." },
-    editions: { label: "editions", title: "Most frequently used editions", unit: "concerts", note: "Editions explicitly cited in program entries. Each edition counts once per concert, even when used for several pieces." },
+    editions: { label: "editions", title: "Most frequently cited editions", unit: "concerts", note: "Each edition counts once per concert, even when used for several pieces." },
     performers: { label: "performers", title: "Most frequent performers and directors", unit: "concerts", note: "Named performers and directors, counted once per concert across roles. Introductions alone and ensemble names are not included." },
   };
 
