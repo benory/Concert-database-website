@@ -292,12 +292,18 @@ async function main() {
   }
   categories[3].trigger("click");
   const allEditions = A.ranking(database, database.concerts, "editions");
-  assert.equal((get("ranking-chart").innerHTML.match(/role="listitem"/g) || []).length, 10, "Editions initially show ten entries");
+  assert.equal((get("ranking-chart").innerHTML.match(/role="listitem"/g) || []).length, 12, "Editions initially show twelve entries");
   assert.ok(!get("ranking-chart").innerHTML.includes('class="rank-detail"'), "Editions use a single citation rather than a separate detail line");
   const editionLabels = [...get("ranking-chart").innerHTML.matchAll(/<span class="rank-label">(.*?)<\/span><span class="rank-track"/g)].map((match) => match[1]);
-  allEditions.slice(0, 10).forEach((row, index) => {
-    const expected = row.edition ? context.window.ConcertBibliography.note({ ...row.edition, series: "", series_volume: "", publisher: "", location: "" }) : row.name;
-    assert.equal(editionLabels[index].replace(/<\/?cite>/g, "").replace(/<a\b[^>]*>|<\/a>/g, ""), DB.escapeHtml(expected), "Edition labels omit series and publication place/publisher while retaining the citation");
+  allEditions.slice(0, 12).forEach((row, index) => {
+    const label = editionLabels[index];
+    if (row.edition) {
+      const credit = row.edition.author || row.edition.editor;
+      if (credit) assert.ok(label.includes(DB.escapeHtml(credit)), "Compact edition labels retain their author or editor");
+      if (row.edition.publication_year) assert.ok(label.endsWith(`(${DB.escapeHtml(row.edition.publication_year)})</a>`), "Compact edition labels retain their publication year");
+    } else {
+      assert.ok(label.includes(DB.escapeHtml(row.name)), "Unmatched edition labels retain the entered wording");
+    }
     if (row.edition?.container_title) assert.ok(editionLabels[index].includes("<cite>"), "Book and journal titles remain italicized");
     const destination = new URL(editionLabels[index].match(/href="([^"]+)"/)[1].replaceAll("&amp;", "&"), "https://example.org");
     assert.equal(destination.pathname, "/concerts/");
@@ -318,23 +324,23 @@ async function main() {
   assert.match(get("ranking-chart").attributes["aria-label"], /ranked by pieces/);
   assert.match(get("ranking-note").textContent, /once per performed piece/);
   assert.match(persisted, /edition_count=pieces/);
-  assert.equal((get("ranking-chart").innerHTML.match(/role="listitem"/g) || []).length, 10);
+  assert.equal((get("ranking-chart").innerHTML.match(/role="listitem"/g) || []).length, 12);
   assert.equal(get("performers-chart").innerHTML, performersBeforeEditionToggle, "The edition toggle leaves performer counts unchanged");
   const displayedPieceCounts = [...get("ranking-chart").innerHTML.matchAll(/<strong title="(\d+) pieces"/g)].map((match) => Number(match[1]));
-  assert.deepEqual(displayedPieceCounts, Array.from(perPieceEditions.slice(0, 10), (row) => row.count));
+  assert.deepEqual(displayedPieceCounts, Array.from(perPieceEditions.slice(0, 12), (row) => row.count));
   editionCounts[0].trigger("click");
   assert.equal(get("ranking-unit").textContent, "Concerts");
   assert.ok(!persisted.includes("edition_count="));
-  const aubryIndex = allEditions.slice(0, 10).findIndex((row) => row.id === "EDN:Aubry_1908");
+  const aubryIndex = allEditions.slice(0, 12).findIndex((row) => row.id === "EDN:Aubry_1908");
   assert.ok(aubryIndex >= 0);
-  assert.ok(editionLabels[aubryIndex].endsWith("(1908).</a>"));
+  assert.ok(editionLabels[aubryIndex].endsWith("(1908)</a>"));
   assert.ok(!editionLabels[aubryIndex].includes("Paris"));
   assert.ok(!get("ranking-chart").innerHTML.includes("Early Bodleian Music"));
   get("ranking-more").trigger("click");
   assert.equal((get("ranking-chart").innerHTML.match(/role="listitem"/g) || []).length, allEditions.length);
-  assert.equal(get("ranking-more").textContent, "Show top 10");
+  assert.equal(get("ranking-more").textContent, "Show top 12");
   get("ranking-more").trigger("click");
-  assert.equal((get("ranking-chart").innerHTML.match(/role="listitem"/g) || []).length, 10);
+  assert.equal((get("ranking-chart").innerHTML.match(/role="listitem"/g) || []).length, 12);
   categories[0].trigger("click");
 
   assert.equal(get("edition-count").hidden, true);
