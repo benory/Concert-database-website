@@ -277,7 +277,7 @@
     });
   }
 
-  function prepare(concerts, programs, composers, authorityPeople, sources, editions, archives, programPreviews) {
+  function prepare(concerts, programs, composers, authorityPeople, sources, editions, archives, programPreviews, editionScans) {
     const concertsById = new Map();
     const programsByConcert = new Map();
     const people = new Map();
@@ -286,6 +286,7 @@
     const peopleAuthoritiesByReference = new Map();
     const sourcesById = new Map((sources || []).map((source) => [source.id, source]));
     const editionsById = new Map((editions || []).map((edition) => [edition.id, edition]));
+    const editionScansById = new Map((editionScans || []).map((scan) => [scan.id, scan]));
     const archivesById = new Map((archives || []).map((archive) => [archive.id, archive]));
     const programPreviewsById = new Map((programPreviews || []).map((preview) => [preview.id, preview]));
 
@@ -421,6 +422,8 @@
       authorityPeople: authorityPeople || [],
       sources: sources || [],
       editions: editions || [],
+      editionScans: editionScans || [],
+      editionScansById,
       archives: archives || [],
       programPreviews: programPreviews || [],
       concertsById,
@@ -449,8 +452,9 @@
         fetchJson("/assets/data/editions.json"),
         fetchJson("/assets/data/archives.json"),
         fetchJson("/assets/data/program-previews.json"),
-      ]).then(([concerts, programs, composers, people, sources, editions, archives, programPreviews]) => (
-        prepare(concerts, programs, composers, people, sources, editions, archives, programPreviews)
+        fetchJson("/assets/data/edition-scans.json"),
+      ]).then(([concerts, programs, composers, people, sources, editions, archives, programPreviews, editionScans]) => (
+        prepare(concerts, programs, composers, people, sources, editions, archives, programPreviews, editionScans)
       ));
     }
     return state.promise;

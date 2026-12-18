@@ -1,0 +1,502 @@
+[
+  {
+    "id": "SCN:Josquin_1923_35–40",
+    "edition_id": "EDN:Josquin_1923",
+    "composer_name": "Josquin des Prés",
+    "title": "O Domine Jesu Christe",
+    "printed_pages": "35–40",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Josquin_1923_35-40.pdf"
+  },
+  {
+    "id": "SCN:Adler_Koller_1900_160–61",
+    "edition_id": "EDN:Adler_Koller_1900",
+    "composer_name": "Guillaume Du Fay",
+    "title": "Christe redemptor",
+    "printed_pages": "160–61",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Adler_Koller_1900_160-61.pdf"
+  },
+  {
+    "id": "SCN:Adler_Koller_1900_178–83",
+    "edition_id": "EDN:Adler_Koller_1900",
+    "composer_name": "Guillaume Du Fay",
+    "title": "Salve regina",
+    "printed_pages": "178–83",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Adler_Koller_1900_178-83.pdf"
+  },
+  {
+    "id": "SCN:Adler_Koller_1900_190–91",
+    "edition_id": "EDN:Adler_Koller_1900",
+    "composer_name": "John Dunstaple",
+    "title": "Quam pulchra es",
+    "printed_pages": "190–91",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Adler_Koller_1900_190-91.pdf"
+  },
+  {
+    "id": "SCN:Adler_Koller_1900_197–98",
+    "edition_id": "EDN:Adler_Koller_1900",
+    "composer_name": "John Dunstaple",
+    "title": "Sancta Maria",
+    "printed_pages": "197–98",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Adler_Koller_1900_197-98.pdf"
+  },
+  {
+    "id": "SCN:Adler_Koller_1900_254",
+    "edition_id": "EDN:Adler_Koller_1900",
+    "composer_name": "John Dunstaple",
+    "title": "Puisque m'amour",
+    "printed_pages": "254",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Adler_Koller_1900_254.pdf"
+  },
+  {
+    "id": "SCN:Adler_Koller_1900_264–65",
+    "edition_id": "EDN:Adler_Koller_1900",
+    "composer_name": "Anonymous",
+    "title": "Der Tag der ist so freudenreich",
+    "printed_pages": "264–65",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Adler_Koller_1900_264-65.pdf"
+  },
+  {
+    "id": "SCN:Adler_Koller_1900_269–70",
+    "edition_id": "EDN:Adler_Koller_1900",
+    "composer_name": "Anonymous",
+    "title": "Sendliche Pein hat mich verwundt",
+    "printed_pages": "269–70",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Adler_Koller_1900_269-70.pdf"
+  },
+  {
+    "id": "SCN:Ambros_Kade_1882_118–24",
+    "edition_id": "EDN:Ambros_Kade_1882",
+    "composer_name": "Josquin des Prez",
+    "title": "Agnus Dei aus der Messe Pange lingua",
+    "printed_pages": "118–24",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Ambros_Kade_1882_118-24.pdf"
+  },
+  {
+    "id": "SCN:Arnold_1867_118–19",
+    "edition_id": "EDN:Arnold_1867",
+    "composer_name": "Anonymous",
+    "title": "Der walt hat sich entlawbet",
+    "printed_pages": "118–19",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Arnold_1867_118-19.pdf"
+  },
+  {
+    "id": "SCN:Arnold_1867_121",
+    "edition_id": "EDN:Arnold_1867",
+    "composer_name": "Anonymous",
+    "title": "Ein vrouleen edel von naturen",
+    "printed_pages": "121",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Arnold_1867_121.pdf"
+  },
+  {
+    "id": "SCN:Arnold_1867_146–47",
+    "edition_id": "EDN:Arnold_1867",
+    "composer_name": "Anonymous",
+    "title": "Mein trawt geselle vnd mein liebster hort",
+    "printed_pages": "147–48",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Arnold_1867_146-47.pdf"
+  },
+  {
+    "id": "SCN:Aubry_1907_15–17",
+    "edition_id": "EDN:Aubry_1907",
+    "composer_name": "Anonymous",
+    "title": "Danse; La prime estampie royal",
+    "printed_pages": "14–16",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Aubry_1907_15-17.pdf"
+  },
+  {
+    "id": "SCN:Aubry_1908_2_111–12",
+    "edition_id": "EDN:Aubry_1908",
+    "composer_name": "Anonymous",
+    "title": "Entre Copin / Je me cudoie / Bele Ysabelot",
+    "printed_pages": "vol. 2, pp. 111–12",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Aubry_1908_2_111-12.pdf"
+  },
+  {
+    "id": "SCN:Aubry_1908_2_19",
+    "edition_id": "EDN:Aubry_1908",
+    "composer_name": "Anonymous",
+    "title": "Styrps regia / Armonizans cantica / Amen",
+    "printed_pages": "vol. 2, p. 19",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Aubry_1908_2_19.pdf"
+  },
+  {
+    "id": "SCN:Aubry_1908_2_220",
+    "edition_id": "EDN:Aubry_1908",
+    "composer_name": "Anonymous",
+    "title": "Deus in adjutorium",
+    "printed_pages": "vol. 2, p. 220",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Aubry_1908_2_220.pdf"
+  },
+  {
+    "id": "SCN:Aubry_1908_2_63–65",
+    "edition_id": "EDN:Aubry_1908",
+    "composer_name": "Anonymous",
+    "title": "Or voi je/Eximium",
+    "printed_pages": "vol. 2, pp. 63–65",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Aubry_1908_2_63-65.pdf"
+  },
+  {
+    "id": "SCN:Byrd_1920_166–77",
+    "edition_id": "EDN:Byrd_1920",
+    "composer_name": "William Byrd",
+    "title": "Fantazia",
+    "printed_pages": "166–77",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Byrd_1920_166-77.pdf"
+  },
+  {
+    "id": "SCN:Byrd_1922_21–29",
+    "edition_id": "EDN:Byrd_1922",
+    "composer_name": "William Byrd",
+    "title": "Sanctus, Benedictus and Agnus Dei from Mass for Three Voices",
+    "printed_pages": "21–29",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Byrd_1922_21-29.pdf"
+  },
+  {
+    "id": "SCN:Dennerlein_1926_4–5",
+    "edition_id": "EDN:Dennerlein_1926",
+    "composer_name": "Pfabinschswantz von Augsburg",
+    "title": "Maria zart",
+    "printed_pages": "4–5",
+    "suppress": true
+  },
+  {
+    "id": "SCN:Dennerlein_1926_8–9",
+    "edition_id": "EDN:Dennerlein_1926",
+    "composer_name": "Anonymous",
+    "title": "Dich fraw von hymel rueff",
+    "printed_pages": "8–9",
+    "suppress": true
+  },
+  {
+    "id": "SCN:Einstein_1927_2–3",
+    "edition_id": "EDN:Einstein_1927",
+    "composer_name": "Giovanni da Cascia",
+    "title": "Io son un pellegrin",
+    "printed_pages": "2–3",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Einstein_1927_2-3.pdf"
+  },
+  {
+    "id": "SCN:Ficker_Orel_1920_19–20",
+    "edition_id": "EDN:Ficker_Orel_1920",
+    "composer_name": "Guillaume Du Fay",
+    "title": "Alma redemptoris mater",
+    "printed_pages": "19–20",
+    "suppress": true
+  },
+  {
+    "id": "SCN:Ficker_Orel_1920_25–28",
+    "edition_id": "EDN:Ficker_Orel_1920",
+    "composer_name": "Guillaume Du Fay",
+    "title": "Nuper rosarum flores",
+    "printed_pages": "25–28",
+    "suppress": true
+  },
+  {
+    "id": "SCN:Ficker_Orel_1920_82–83",
+    "edition_id": "EDN:Ficker_Orel_1920",
+    "composer_name": "Anonymous",
+    "title": "Christe redemptor",
+    "printed_pages": "82–83",
+    "suppress": true
+  },
+  {
+    "id": "SCN:Gennrich_1925_75–76",
+    "edition_id": "EDN:Gennrich_1925",
+    "composer_name": "Folquet de Marseille",
+    "title": "Sitot me sui",
+    "printed_pages": "75–76",
+    "suppress": true
+  },
+  {
+    "id": "SCN:Gerberto_1784_169–70",
+    "edition_id": "EDN:Gerberto_1784",
+    "composer_name": "Anonymous",
+    "title": "Rex caeli, domine maris undisoni",
+    "printed_pages": "169–70",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Gerberto_1784_169-70.pdf"
+  },
+  {
+    "id": "SCN:Hagen_1838_847",
+    "composer_name": "Neidhart",
+    "title": "Der Dornstein; Das Kränzlein",
+    "printed_pages": "847",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Hagen_1838_847.pdf"
+  },
+  {
+    "id": "SCN:Handschin_1928_13–14",
+    "edition_id": "BIB:Handschin_1928",
+    "composer_name": "Anonymous",
+    "title": "Jubilemus, exultemus",
+    "printed_pages": "13–14",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Handschin_1928_13-14.pdf"
+  },
+  {
+    "id": "SCN:Handschin_1928_15–19",
+    "edition_id": "BIB:Handschin_1928",
+    "composer_name": "Léonin",
+    "title": "Judea et Jerusalem",
+    "printed_pages": "15–19",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Handschin_1928_15-19.pdf"
+  },
+  {
+    "id": "SCN:Handschin_1928_19–22",
+    "edition_id": "BIB:Handschin_1928",
+    "composer_name": "Pérotin",
+    "title": "Pater noster commiserans",
+    "printed_pages": "19–22",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Handschin_1928_19-22.pdf"
+  },
+  {
+    "id": "SCN:Isaac_1907_104–5",
+    "edition_id": "EDN:Isaac_1907",
+    "composer_name": "Heinrich Isaac",
+    "title": "Si dormiero",
+    "printed_pages": "104–5",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Isaac_1907_104-5.pdf"
+  },
+  {
+    "id": "SCN:Josquin_1924_56–58",
+    "edition_id": "EDN:Josquin_1924",
+    "composer_name": "Josquin des Prez",
+    "title": "Nymphes des bois",
+    "printed_pages": "56–58",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Josquin_1924_56-58.pdf"
+  },
+  {
+    "id": "SCN:Ludwig_1923b_459–60",
+    "edition_id": "EDN:Ludwig_1923b",
+    "composer_name": "Francesco Landini",
+    "title": "Gram piant'agl'occhi",
+    "printed_pages": "459–60",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Ludwig_1923b_459-60.pdf"
+  },
+  {
+    "id": "SCN:Ludwig_1924b_232–33",
+    "edition_id": "EDN:Ludwig_1924b",
+    "composer_name": "Guillaume de Machaut",
+    "title": "Ne quir veoir – Quant Theseüs",
+    "printed_pages": "232–33",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Ludwig_1924b_232-33.pdf"
+  },
+  {
+    "id": "SCN:Machaut_1926_31",
+    "edition_id": "EDN:Machaut_1926",
+    "composer_name": "Guillaume de Machaut",
+    "title": "Je puis trop bien",
+    "printed_pages": "31",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Machaut_1926_31.pdf"
+  },
+  {
+    "id": "SCN:Mayer_Rietsch_1896_328–30",
+    "edition_id": "EDN:Mayer_Rietsch_1896",
+    "composer_name": "Anonymous",
+    "title": "Hör libste frau, mich, deinen knecht!",
+    "printed_pages": "328–30",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Mayer_Rietsch_1896_328-30.pdf"
+  },
+  {
+    "id": "SCN:Mayer_Rietsch_1896_374",
+    "edition_id": "EDN:Mayer_Rietsch_1896",
+    "composer_name": "Anonymous",
+    "title": "Ich hat czu bannt gelocket mir",
+    "printed_pages": "374",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Mayer_Rietsch_1896_374.pdf"
+  },
+  {
+    "id": "SCN:Molitor_1911_499",
+    "edition_id": "EDN:Molitor_1911",
+    "composer_name": "Walther von der Vogelweide",
+    "title": "Allererst lebe ich mir werde; Vil wolgelobter got",
+    "printed_pages": "499",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Molitor_1911_499.pdf"
+  },
+  {
+    "id": "SCN:Müller-Blattau_1923_no_3",
+    "edition_id": "EDN:Muller-Blattau_1923",
+    "composer_name": "Anonymous",
+    "title": "Riens ne puet plus doumagier",
+    "printed_pages": "Appendix, no. III",
+    "suppress": true
+  },
+  {
+    "id": "SCN:Niemann_1902_43–46",
+    "edition_id": "EDN:Niemann_1902",
+    "printed_pages": "43–46",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Niemann_1902_43-46.pdf"
+  },
+  {
+    "id": "SCN:Obrecht_1921_173–74",
+    "edition_id": "EDN:Obrecht_1921",
+    "composer_name": "Jacob Obrecht",
+    "title": "O vos omnes",
+    "printed_pages": "173–74",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Obrecht_1921_173-74.pdf"
+  },
+  {
+    "id": "SCN:Perotinus_1930",
+    "edition_id": "EDN:Ficker_1930",
+    "composer_name": "Pérotin",
+    "title": "Sederunt principes",
+    "printed_pages": "1–38",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Perotinus_1930.pdf"
+  },
+  {
+    "id": "SCN:Rietsch_1919_67",
+    "edition_id": "EDN:Rietsch_1919",
+    "composer_name": "Frauenlob",
+    "title": "Das ist vrouwinlobis in der grunen wyse",
+    "printed_pages": "67",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Rietsch_1919_67.pdf"
+  },
+  {
+    "id": "SCN:Schubiger_1858_31",
+    "edition_id": "EDN:Schubiger_1858",
+    "composer_name": "Anonymous",
+    "title": "Psallat ecclesia",
+    "printed_pages": "31",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Schubiger_1858_31.pdf"
+  },
+  {
+    "id": "SCN:Squire_1901b_378–79",
+    "edition_id": "EDN:Squire_1901b",
+    "composer_name": "Leonel Power",
+    "title": "Ave regina coelorum",
+    "printed_pages": "378–79",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Squire_1901b_378-79.pdf"
+  },
+  {
+    "id": "SCN:Stainer_1898_118–21",
+    "edition_id": "EDN:Stainer_1898",
+    "composer_name": "Guillaume Du Fay",
+    "title": "Mon cuer me fait",
+    "printed_pages": "118–21",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Stainer_1898_118-21.pdf"
+  },
+  {
+    "id": "SCN:Stainer_1898_134–37",
+    "edition_id": "EDN:Stainer_1898",
+    "composer_name": "Guillaume Du Fay",
+    "title": "Bon jour, bon mois",
+    "printed_pages": "134–37",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Stainer_1898_134-37.pdf"
+  },
+  {
+    "id": "SCN:Stainer_1898_140–42",
+    "edition_id": "EDN:Stainer_1898",
+    "composer_name": "Guillaume Du Fay",
+    "title": "Se la face ay pale",
+    "printed_pages": "140–42",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Stainer_1898_140-42.pdf"
+  },
+  {
+    "id": "SCN:Stainer_1898_74–76",
+    "edition_id": "EDN:Stainer_1898",
+    "composer_name": "Gilles Binchois",
+    "title": "Adieu, adieu, mon joyeux souvenir",
+    "printed_pages": "74–76",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Stainer_1898_74-76.pdf"
+  },
+  {
+    "id": "SCN:Stainer_1898_80–81",
+    "edition_id": "EDN:Stainer_1898",
+    "composer_name": "Gilles Binchois",
+    "title": "De plus en plus se renouvelle",
+    "printed_pages": "80–81",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Stainer_1898_80-81.pdf"
+  },
+  {
+    "id": "SCN:Terry_1924_54–55",
+    "edition_id": "EDN:Terry_1924",
+    "composer_name": "John Taverner",
+    "title": "Kyrie Leroy",
+    "printed_pages": "54–55",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Terry_1924_54-55.pdf"
+  },
+  {
+    "id": "SCN:Ventadorn_1915_plate_15",
+    "edition_id": "EDN:Ventadorn_1915",
+    "composer_name": "Bernart de Ventadorn",
+    "title": "Can vei la lauzeta mover",
+    "printed_pages": "plate 15",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Ventadorn_1915_plate_15.pdf"
+  },
+  {
+    "id": "SCN:Willaert_1915_23–26",
+    "edition_id": "EDN:Willaert_1915",
+    "composer_name": "Adrian Willaert",
+    "title": "Agnus Dei aus der Missa super \"Benedicta\"",
+    "printed_pages": "23–26",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Willaert_1915_23-26.pdf"
+  },
+  {
+    "id": "SCN:Wolf_1904_15–19",
+    "edition_id": "EDN:Wolf_1904",
+    "composer_name": "Anonymous",
+    "title": "Quasi non ministri / Trahunt in precipicia / Ve",
+    "printed_pages": "15–19",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Wolf_1904_15-19.pdf"
+  },
+  {
+    "id": "SCN:Wolf_1904_28–32",
+    "edition_id": "EDN:Wolf_1904",
+    "composer_name": "Guillaume de Machaut",
+    "title": "Quant en moy / Amour et biaute / Amara valde",
+    "printed_pages": "28–32",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Wolf_1904_28-32.pdf"
+  },
+  {
+    "id": "SCN:Wolf_1904_61–62",
+    "edition_id": "EDN:Wolf_1904",
+    "composer_name": "Guillaume de Machaut",
+    "title": "Rose, lis",
+    "printed_pages": "61–62",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Wolf_1904_61-62.pdf"
+  },
+  {
+    "id": "SCN:Wolf_1918_19",
+    "edition_id": "EDN:Wolf_1918",
+    "composer_name": "Anonymous",
+    "title": "Tanzstück aus England",
+    "printed_pages": "19",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Wolf_1918_19.pdf"
+  },
+  {
+    "id": "SCN:Wolf_1918_41",
+    "edition_id": "EDN:Wolf_1918",
+    "composer_name": "Anonymous",
+    "title": "Ductia \"Lamento di Tristano“ mit Rotta",
+    "printed_pages": "41",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Wolf_1918_41.pdf"
+  },
+  {
+    "id": "SCN:Wooldridge_1897_plates_59_and_60",
+    "edition_id": "EDN:Wooldridge_1897",
+    "composer_name": "John Dunstaple",
+    "title": "Quam pulchra es",
+    "printed_pages": "plates 59 and 60",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Wooldridge_1897_plates_59_and_60.pdf"
+  },
+  {
+    "id": "SCN:Wooldridge_1901_189–90",
+    "edition_id": "EDN:Wooldridge_1901",
+    "title": "Judea et Jerusalem",
+    "printed_pages": "189–90",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Wooldridge_1901_189-90.pdf"
+  },
+  {
+    "id": "SCN:Wooldridge_1901_253–71",
+    "edition_id": "EDN:Wooldridge_1901",
+    "composer_name": "Pérotin",
+    "title": "Pater noster commiserans",
+    "printed_pages": "253–71",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Wooldridge_1901_253-71.pdf"
+  },
+  {
+    "id": "SCN:Wooldridge_1905_33–36",
+    "edition_id": "EDN:Wooldridge_1905",
+    "composer_name": "Guillaume de Machaut",
+    "title": "De toutes flours",
+    "printed_pages": "33–36",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Wooldridge_1905_33-36.pdf"
+  }
+]

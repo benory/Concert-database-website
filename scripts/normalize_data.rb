@@ -6,9 +6,13 @@ require "fileutils"
 require "json"
 require "tempfile"
 
-abort "Usage: ruby scripts/normalize_data.rb RAW_CONCERTS RAW_PROGRAMS RAW_COMPOSERS RAW_PEOPLE RAW_SOURCES RAW_EDITIONS RAW_BIBLIOGRAPHY RAW_ARCHIVES OUTPUT_DIR" unless ARGV.length == 9
+abort "Usage: ruby scripts/normalize_data.rb RAW_CONCERTS RAW_PROGRAMS RAW_COMPOSERS RAW_PEOPLE RAW_SOURCES RAW_EDITIONS RAW_BIBLIOGRAPHY RAW_ARCHIVES [RAW_EDITION_SCANS] OUTPUT_DIR" unless [9, 10].include?(ARGV.length)
 
-concerts_path, programs_path, composers_path, people_path, sources_path, editions_path, bibliography_path, archives_path, output_dir = ARGV
+if ARGV.length == 10
+  concerts_path, programs_path, composers_path, people_path, sources_path, editions_path, bibliography_path, archives_path, edition_scans_path, output_dir = ARGV
+else
+  concerts_path, programs_path, composers_path, people_path, sources_path, editions_path, bibliography_path, archives_path, output_dir = ARGV
+end
 
 PROGRAM_SCAN_BASE_URL = ENV.fetch("PROGRAM_SCAN_BASE_URL", "https://programs.concertsdatabase.org/pdf").sub(%r{/+\z}, "").freeze
 
@@ -168,7 +172,7 @@ end
 PROGRAM_A_TO_L = [
   "Piece ID", "Concert ID", "Work Name in Program", "Composer Name in Program",
   "Program Composer ID", "", "Source ID", "Folios/No.",
-  "Edition of Work in Program", "Nos./pp.", "Work Edition Scan", ""
+  "Edition of Work in Program", "Nos./pp.", "Work Edition Scan", "Edition Scan", ""
 ].freeze
 
 def normalize_programs(records)
@@ -190,7 +194,7 @@ def normalize_programs(records)
       folios = clean(row["Folios/No."])
       edition = clean(row["Edition of Work in Program"])
       edition_pages = clean(row["Nos./pp."])
-      work_edition_scan = web_url(row["Work Edition Scan"])
+      work_edition_scan = clean(row["Edition Scan"] || row["Work Edition Scan"])
     else
       # Compatibility with the current Apps Script feed. It exposes only a small
       # record projection, so map it without importing arbitrary additional keys.
@@ -206,6 +210,8 @@ def normalize_programs(records)
 
     next unless concert_id && (work_name || composer_name)
 
+    edition_scan_ids = work_edition_scan.to_s.split(/\s*;\s*/).reject { |value| value.empty? || web_url(value) }
+    work_edition_scan = web_url(work_edition_scan)
     occurrence_counts[concert_id] += 1
     order ||= occurrence_counts[concert_id]
     piece_id ||= format("%s_p%02d", concert_id, order)
@@ -224,6 +230,7 @@ def normalize_programs(records)
       "edition" => edition,
       "edition_pages" => edition_pages,
       "work_edition_scan" => work_edition_scan,
+      "edition_scan_ids" => edition_scan_ids.empty? ? nil : edition_scan_ids,
       "work_key" => work_key
     }.compact
   end
@@ -348,6 +355,30 @@ def normalize_archives(records)
   end
 end
 
+def normalize_edition_scans(records)
+  keys = {}
+  records.filter_map do |record|
+    identifier = clean(record["Scan ID"] || record["id"])
+    next unless identifier
+
+    stem = identifier.sub(/\.pdf\z/i, "").unicode_normalize(:nfkd).gsub(/\p{Mn}/, "")
+                     .gsub(/[^A-Za-z0-9_.-]+/, "-").gsub(/-+/, "-")
+    abort "Invalid edition scan ID: #{identifier}" unless stem.match?(/\ASCN-[A-Za-z0-9][A-Za-z0-9_.-]*\z/)
+    abort "Duplicate edition scan filename: #{stem}" if keys[stem]
+    keys[stem] = true
+    suppress = (record["Suppress"] || record["suppress"]).to_s.strip.match?(/\A(?:yes|true)\z/i)
+    {
+      "id" => identifier,
+      "edition_id" => clean(record["Edition ID"] || record["edition_id"]),
+      "composer_name" => clean(record["Composer"] || record["composer_name"]),
+      "title" => clean(record["Selection title"] || record["title"]),
+      "printed_pages" => clean(record["Printed pages"] || record["printed_pages"]),
+      "suppress" => suppress ? true : nil,
+      "scan_url" => suppress ? nil : "#{ENV.fetch('EDITION_SCAN_BASE_URL', 'https://programs.concertsdatabase.org/edition-scans/pdf').sub(%r{/+\z}, '')}/#{stem}.pdf"
+    }.compact
+  end
+end
+
 def write_atomic(path, records)
   directory = File.dirname(path)
   FileUtils.mkdir_p(directory)
@@ -373,6 +404,7 @@ people = normalize_people(read_records(people_path))
 sources = normalize_sources(read_records(sources_path))
 editions = normalize_editions(read_records(editions_path)) + normalize_editions(read_records(bibliography_path))
 archives = normalize_archives(read_records(archives_path))
+edition_scans = edition_scans_path ? normalize_edition_scans(read_records(edition_scans_path)) : []
 
 concerts.sort_by! do |concert|
   decade = concert["date"].to_s.match(/\A(\d{3}0)s\z/i) unless concert["year"]
@@ -398,5 +430,6 @@ write_atomic(File.join(output_dir, "people.json"), people)
 write_atomic(File.join(output_dir, "sources.json"), sources)
 write_atomic(File.join(output_dir, "editions.json"), editions)
 write_atomic(File.join(output_dir, "archives.json"), archives)
+write_atomic(File.join(output_dir, "edition-scans.json"), edition_scans)
 
-puts "Normalized #{concerts.length} concerts, #{programs.length} program items, #{composers.length} composers, #{people.length} people, #{sources.length} sources, #{editions.length} edition/bibliography records, and #{archives.length} archives into #{output_dir}"
+puts "Normalized #{concerts.length} concerts, #{programs.length} program items, #{composers.length} composers, #{people.length} people, #{sources.length} sources, #{editions.length} edition/bibliography records, #{archives.length} archives, and #{edition_scans.length} edition scans into #{output_dir}"

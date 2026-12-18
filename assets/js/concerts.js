@@ -318,6 +318,7 @@
   }
 
   function showProgramPreview(concert) {
+    window.ConcertEditionScans?.restoreProgram({ focus: false });
     if (!programPreview || !mapView) return;
     window.cancelAnimationFrame(previewMapRestoreFrame);
     if (programPreview.hidden) previewMapView = maps?.captureView() || null;
@@ -363,6 +364,7 @@
   }
 
   function hideProgramPreview(options) {
+    window.ConcertEditionScans?.restoreProgram({ focus: false });
     const settings = options || {};
     if (!programPreview || programPreview.hidden) return;
     const restoreId = previewedId;
@@ -457,7 +459,15 @@
     if (!container) return;
     const piece = Results.pieceSelection(filters, database);
     if (!piece) {
-      container.textContent = label;
+      const source = database.sourcesById.get(filters.source);
+      const printTitle = source?.sigla?.match(/^(.+?)\s+\([^()]*\d{4}[^()]*\)$/)?.[1];
+      if (printTitle && label.startsWith(printTitle)) {
+        const title = document.createElement("em");
+        title.textContent = printTitle;
+        container.replaceChildren(title, document.createTextNode(label.slice(printTitle.length)));
+      } else {
+        container.textContent = label;
+      }
       return;
     }
     const title = document.createElement("em");

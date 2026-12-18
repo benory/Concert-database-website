@@ -4123,6 +4123,29 @@
     "source_sha256": "20c4420d2338c703dd83e5ab1c4090ef16b5436a1d56508beb503931a98e6d7f"
   },
   {
+    "id": "CON:1931_06_22a",
+    "preview_url": "/assets/images/program-previews/CON-1931_06_22a.webp?v=b6ac5356baff",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1931_06_22a.webp?v=b6ac5356baff",
+        "pixel_width": 1800,
+        "pixel_height": 2303
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1931_06_22a-thumb.webp?v=b6ac5356w320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1931_06_22a.pdf",
+    "page_count": 1,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 2303,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 410,
+    "source_sha256": "b6ac5356baff11905802b1131663f95ab9909ebd9035804da61f7954877b1673"
+  },
+  {
     "id": "CON:1931_10_04a",
     "preview_url": "/assets/images/program-previews/CON-1931_10_04a.webp?v=051a76b5e933",
     "pages": [
@@ -8465,6 +8488,47 @@
     "thumbnail_pixel_width": 320,
     "thumbnail_pixel_height": 393,
     "source_sha256": "9807b354505470cac39223cfc2d78fb1a0d709ab0499f647e23ee62841d172d6"
+  },
+  {
+    "id": "CON:1947_07_05a",
+    "preview_url": "/assets/images/program-previews/CON-1947_07_05a.webp?v=0d6e1ac1cfa0",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1947_07_05a.webp?v=0d6e1ac1cfa0",
+        "pixel_width": 1800,
+        "pixel_height": 2476
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/program-previews/pages/0d6e1ac1cfa02bd28b5b3f66b57acc58b13ef65996083bb8580be7f902e9a8d1-w1800q78/page-002.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2473
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/program-previews/pages/0d6e1ac1cfa02bd28b5b3f66b57acc58b13ef65996083bb8580be7f902e9a8d1-w1800q78/page-003.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2502
+      },
+      {
+        "page": 4,
+        "url": "/assets/images/program-previews/pages/0d6e1ac1cfa02bd28b5b3f66b57acc58b13ef65996083bb8580be7f902e9a8d1-w1800q78/page-004.webp",
+        "pixel_width": 1800,
+        "pixel_height": 2496
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1947_07_05a-thumb.webp?v=0d6e1ac1w320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1947_07_05a.pdf",
+    "page_count": 4,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 2476,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 441,
+    "source_sha256": "0d6e1ac1cfa02bd28b5b3f66b57acc58b13ef65996083bb8580be7f902e9a8d1"
   },
   {
     "id": "CON:1947_07_06a",
@@ -15780,6 +15844,376 @@
     "thumbnail_pixel_width": 320,
     "thumbnail_pixel_height": 403,
     "source_sha256": "d230510c8b938fc86a09a2aa581f362d3fc5c0e96e1db36d21f30b96ebeca668"
+  },
+  {
+    "id": "CON:1958_07_15a",
+    "preview_url": "/assets/images/program-previews/CON-1958_07_15a.webp?v=ed7e8bb7ad14",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1958_07_15a.webp?v=ed7e8bb7ad14",
+        "pixel_width": 1800,
+        "pixel_height": 1862
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-002.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1865
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-003.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1818
+      },
+      {
+        "page": 4,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-004.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1846
+      },
+      {
+        "page": 5,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-005.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1827
+      },
+      {
+        "page": 6,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-006.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1845
+      },
+      {
+        "page": 7,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-007.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1843
+      },
+      {
+        "page": 8,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-008.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1810
+      },
+      {
+        "page": 9,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-009.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1813
+      },
+      {
+        "page": 10,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-010.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1856
+      },
+      {
+        "page": 11,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-011.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1848
+      },
+      {
+        "page": 12,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-012.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1863
+      },
+      {
+        "page": 13,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-013.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1839
+      },
+      {
+        "page": 14,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-014.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1848
+      },
+      {
+        "page": 15,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-015.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1846
+      },
+      {
+        "page": 16,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-016.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1840
+      },
+      {
+        "page": 17,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-017.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1843
+      },
+      {
+        "page": 18,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-018.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1823
+      },
+      {
+        "page": 19,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-019.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1828
+      },
+      {
+        "page": 20,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-020.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1852
+      },
+      {
+        "page": 21,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-021.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1817
+      },
+      {
+        "page": 22,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-022.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1829
+      },
+      {
+        "page": 23,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-023.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1811
+      },
+      {
+        "page": 24,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-024.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1822
+      },
+      {
+        "page": 25,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-025.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1817
+      },
+      {
+        "page": 26,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-026.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1827
+      },
+      {
+        "page": 27,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-027.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1839
+      },
+      {
+        "page": 28,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-028.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1835
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1958_07_15a-thumb.webp?v=ed7e8bb7w320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1958_07_15a.pdf",
+    "page_count": 28,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 1862,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 332,
+    "source_sha256": "ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5"
+  },
+  {
+    "id": "CON:1958_07_20a",
+    "preview_url": "/assets/images/program-previews/CON-1958_07_20a.webp?v=ed7e8bb7ad14",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1958_07_20a.webp?v=ed7e8bb7ad14",
+        "pixel_width": 1800,
+        "pixel_height": 1862
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-002.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1865
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-003.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1818
+      },
+      {
+        "page": 4,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-004.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1846
+      },
+      {
+        "page": 5,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-005.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1827
+      },
+      {
+        "page": 6,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-006.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1845
+      },
+      {
+        "page": 7,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-007.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1843
+      },
+      {
+        "page": 8,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-008.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1810
+      },
+      {
+        "page": 9,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-009.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1813
+      },
+      {
+        "page": 10,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-010.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1856
+      },
+      {
+        "page": 11,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-011.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1848
+      },
+      {
+        "page": 12,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-012.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1863
+      },
+      {
+        "page": 13,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-013.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1839
+      },
+      {
+        "page": 14,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-014.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1848
+      },
+      {
+        "page": 15,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-015.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1846
+      },
+      {
+        "page": 16,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-016.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1840
+      },
+      {
+        "page": 17,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-017.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1843
+      },
+      {
+        "page": 18,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-018.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1823
+      },
+      {
+        "page": 19,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-019.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1828
+      },
+      {
+        "page": 20,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-020.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1852
+      },
+      {
+        "page": 21,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-021.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1817
+      },
+      {
+        "page": 22,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-022.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1829
+      },
+      {
+        "page": 23,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-023.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1811
+      },
+      {
+        "page": 24,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-024.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1822
+      },
+      {
+        "page": 25,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-025.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1817
+      },
+      {
+        "page": 26,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-026.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1827
+      },
+      {
+        "page": 27,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-027.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1839
+      },
+      {
+        "page": 28,
+        "url": "/assets/images/program-previews/pages/ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5-w1800q78/page-028.webp",
+        "pixel_width": 1800,
+        "pixel_height": 1835
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1958_07_20a-thumb.webp?v=ed7e8bb7w320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1958_07_20a.pdf",
+    "page_count": 28,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 1862,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 332,
+    "source_sha256": "ed7e8bb7ad14b9968101b886da5dd61439dcdc4e408d35f87f8508a7e30a01f5"
   },
   {
     "id": "CON:1958_08_03a",

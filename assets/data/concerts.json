@@ -533,12 +533,12 @@
       }
     ],
     "archive_ids": [
-      "BIB:Ludwig_1923"
+      "EDN:Ludwig_1923b"
     ],
     "signature": "pp. 434, 437–38",
     "program_notes": "Reconstructed from Ludwig's review, rather than from a printed program; order of pieces is unclear",
     "image_permissions": "yes",
-    "image_source": "BIB:Ludwig_1923",
+    "image_source": "EDN:Ludwig_1923b",
     "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1922_09_24a.pdf",
     "date_added": "2026-12-15"
   },
@@ -584,12 +584,12 @@
       }
     ],
     "archive_ids": [
-      "BIB:Ludwig_1923"
+      "EDN:Ludwig_1923b"
     ],
     "signature": "pp. 434, 437–42",
     "program_notes": "Reconstructed from Ludwig's review, rather than from a printed program; order of pieces is unclear. Spoken recitations omitted.",
     "image_permissions": "yes",
-    "image_source": "BIB:Ludwig_1923",
+    "image_source": "EDN:Ludwig_1923b",
     "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1922_09_25a.pdf",
     "date_added": "2026-12-15"
   },
@@ -626,12 +626,12 @@
       }
     ],
     "archive_ids": [
-      "BIB:Ludwig_1923"
+      "EDN:Ludwig_1923b"
     ],
     "signature": "pp. 434, 437, 442–47",
     "program_notes": "Reconstructed from Ludwig's review, rather than from a printed program; order of pieces is unclear. Spoken recitations omitted.",
     "image_permissions": "yes",
-    "image_source": "BIB:Ludwig_1923",
+    "image_source": "EDN:Ludwig_1923b",
     "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1922_09_26a.pdf",
     "date_added": "2026-12-15"
   },
@@ -3916,7 +3916,9 @@
       "ARC:DE_SA_Munchen"
     ],
     "signature": "DE-1992-KULA-0081",
-    "image_permissions": "no",
+    "image_permissions": "yes",
+    "image_source": "ARC:DE_SA_Munchen",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1931_06_22a.pdf",
     "date_added": "2025-1-23",
     "date_modified": "2025-1-29"
   },
@@ -13009,7 +13011,9 @@
       "ARC:DE_SA_Munchen"
     ],
     "signature": "DE-1992-ZS-0253-17 (Musik: Münchner Domchor)",
-    "image_permissions": "no",
+    "image_permissions": "yes",
+    "image_source": "ARC:DE_SA_Munchen",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1947_07_05a.pdf",
     "date_added": "2025-1-23"
   },
   {
@@ -23708,7 +23712,9 @@
       "ARC:DE_SA_Munchen"
     ],
     "signature": "DE-1992-ZS-0186-7 (Internationale Chorwoche, 1958)",
-    "image_permissions": "no",
+    "image_permissions": "yes",
+    "image_source": "ARC:DE_SA_Munchen",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1958_07_15a.pdf",
     "date_added": "2025-4-16"
   },
   {
@@ -23773,7 +23779,9 @@
       "ARC:DE_SA_Munchen"
     ],
     "signature": "DE-1992-ZS-0186-7 (Internationale Chorwoche, 1958)",
-    "image_permissions": "no",
+    "image_permissions": "yes",
+    "image_source": "ARC:DE_SA_Munchen",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1958_07_20a.pdf",
     "date_added": "2025-4-16"
   },
   {

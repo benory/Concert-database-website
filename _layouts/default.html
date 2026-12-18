@@ -28,6 +28,7 @@
       <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" defer></script>
     {% endif %}
     <script src="{{ '/assets/js/core.js' | relative_url }}" defer></script>
+    {% if page.section == 'program' or page.section == 'concerts' %}<script src="{{ '/assets/js/edition-scans.js' | relative_url }}" defer></script>{% endif %}
     <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
     <script src="{{ '/assets/js/contributions.js' | relative_url }}" defer></script>
     {% case page.section %}

@@ -504,16 +504,6 @@
     "piece_id": "CON:1914_12_13a_p01",
     "concert_id": "CON:1914_12_13a",
     "order": 1,
-    "work_name": "O bone Jesu",
-    "standardized_work_name": "O bone Jesu",
-    "composer_name": "Palestrina",
-    "composer_id": "COM:Giovanni_Pierluigi_da_Palestrina",
-    "work_key": "o bone jesu::com giovanni pierluigi da palestrina"
-  },
-  {
-    "piece_id": "CON:1914_12_13a_p01",
-    "concert_id": "CON:1914_12_13a",
-    "order": 1,
     "work_name": "Ave Maria",
     "standardized_work_name": "Ave Maria",
     "composer_name": "Arcadelt",
@@ -529,6 +519,16 @@
     "composer_name": "Ingegneri",
     "composer_id": "COM:MarcAntonio_Ingegneri",
     "work_key": "ecce quomodo moritur justus::com marcantonio ingegneri"
+  },
+  {
+    "piece_id": "CON:1914_12_13a_p01",
+    "concert_id": "CON:1914_12_13a",
+    "order": 1,
+    "work_name": "O bone Jesu",
+    "standardized_work_name": "O bone Jesu",
+    "composer_name": "Palestrina",
+    "composer_id": "COM:Giovanni_Pierluigi_da_Palestrina",
+    "work_key": "o bone jesu::com giovanni pierluigi da palestrina"
   },
   {
     "piece_id": "CON:1915_11_17a_p01",
@@ -983,7 +983,7 @@
     "standardized_work_name": "Hayduk",
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
-    "source_id": "Organ tablature of Jan of Lublin (1541)",
+    "source_id": "SRC:Krakow_1716",
     "edition": "oprac. Al. Poliński",
     "work_key": "hayduk::com anonymous"
   },
@@ -2349,7 +2349,7 @@
     "standardized_work_name": "Adieu, adieu, mon joileux souvenir",
     "composer_name": "Gilles Binchois",
     "composer_id": "COM:Gilles_Binchois",
-    "source_id": "Handschriften Escorial; SRC:Oxford_213; SRC:Vatican_1411; SRC:Escorial_IVa24",
+    "source_id": "SRC:Escorial_VIII24; SRC:Oxford_213; SRC:Vatican_1411; SRC:Escorial_IVa24",
     "folios": "fol. 27v; fol. 56v; no. 3; fol. 5v",
     "edition": "Score from the musicology seminar at the University of Freiburg; EDN:Stainer_1898",
     "edition_pages": "S. 44 ff.",
@@ -3054,7 +3054,10 @@
     "composer_name": "Jacob Obrecht",
     "composer_id": "COM:Jacob_Obrecht",
     "edition": "EDN:Obrecht_1921",
-    "edition_pages": "no. 19, pp. 173–74",
+    "edition_pages": "no. 18, pp. 173–74",
+    "edition_scan_ids": [
+      "SCN:Obrecht_1921_173–74"
+    ],
     "work_key": "o vos omnes::com jacob obrecht"
   },
   {
@@ -3067,6 +3070,9 @@
     "composer_id": "COM:Josquin_des_Prez",
     "edition": "EDN:Josquin_1923",
     "edition_pages": "no. 10, pp. 35–40",
+    "edition_scan_ids": [
+      "SCN:Josquin_1923_35–40"
+    ],
     "work_key": "o domine jesu christe::com josquin des prez"
   },
   {
@@ -3373,6 +3379,10 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
     "edition": "EDN:Aubry_1908",
+    "edition_pages": "no. 101, p. 2:220",
+    "edition_scan_ids": [
+      "SCN:Aubry_1908_2_220"
+    ],
     "work_key": "deus in adjutorium::com anonymous"
   },
   {
@@ -3397,6 +3407,10 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
     "edition": "EDN:Aubry_1908",
+    "edition_pages": "no. 52, pp. 2:111–12",
+    "edition_scan_ids": [
+      "SCN:Aubry_1908_2_111–12"
+    ],
     "work_key": "entre copin je me cuidoie bele ysabelot::com anonymous"
   },
   {
@@ -3753,6 +3767,10 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
     "edition": "EDN:Aubry_1908",
+    "edition_pages": "no. 101, p. 2:220",
+    "edition_scan_ids": [
+      "SCN:Aubry_1908_2_220"
+    ],
     "work_key": "deus in adjutorium::com anonymous"
   },
   {
@@ -3765,6 +3783,10 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
     "edition": "EDN:Aubry_1908",
+    "edition_pages": "no. 8, p. 2:19.",
+    "edition_scan_ids": [
+      "SCN:Aubry_1908_2_19"
+    ],
     "work_key": "styrps regia armonizans cantica amen::com anonymous"
   },
   {
@@ -3777,6 +3799,10 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
     "edition": "EDN:Aubry_1908",
+    "edition_pages": "no. 52, pp. 2:111–12",
+    "edition_scan_ids": [
+      "SCN:Aubry_1908_2_111–12"
+    ],
     "work_key": "entre copin je me cudoie bele ysabelot::com anonymous"
   },
   {
@@ -3908,6 +3934,10 @@
     "composer_id": "COM:Jacob_Obrecht",
     "source_id": "SRC:Florence_107bis",
     "edition": "EDN:Obrecht_1921",
+    "edition_pages": "no. 18, pp. 173–74",
+    "edition_scan_ids": [
+      "SCN:Obrecht_1921_173–74"
+    ],
     "work_key": "o vos omnes::com jacob obrecht"
   },
   {
@@ -3920,6 +3950,10 @@
     "composer_id": "COM:Adrian_Willaert",
     "source_id": "SRC:sHertogenbosch_153",
     "edition": "EDN:Willaert_1915",
+    "edition_pages": "pp. 23–26",
+    "edition_scan_ids": [
+      "SCN:Willaert_1915_23–26"
+    ],
     "work_key": "agnus dei aus der missa super benedicta::com adrian willaert"
   },
   {
@@ -3933,6 +3967,9 @@
     "source_id": "SRC:Bamberg_115",
     "edition": "EDN:Aubry_1908",
     "edition_pages": "no. 101, p. 2:220",
+    "edition_scan_ids": [
+      "SCN:Aubry_1908_2_220"
+    ],
     "work_key": "deus in adjutorium::com anonymous"
   },
   {
@@ -3946,6 +3983,9 @@
     "source_id": "SRC:Bamberg_115",
     "edition": "EDN:Aubry_1908",
     "edition_pages": "no. 8, p. 2:19.",
+    "edition_scan_ids": [
+      "SCN:Aubry_1908_2_19"
+    ],
     "work_key": "styrps regia armonizans cantica amen::com anonymous"
   },
   {
@@ -3959,6 +3999,9 @@
     "source_id": "SRC:Bamberg_115",
     "edition": "EDN:Aubry_1908",
     "edition_pages": "no. 52, pp. 2:111–12",
+    "edition_scan_ids": [
+      "SCN:Aubry_1908_2_111–12"
+    ],
     "work_key": "entre copin je me cudoie bele ysabelot::com anonymous"
   },
   {
@@ -4086,7 +4129,10 @@
     "composer_id": "COM:Jacob_Obrecht",
     "source_id": "SRC:Florence_107bis",
     "edition": "EDN:Obrecht_1921",
-    "edition_pages": "no. 19, pp. 173–74",
+    "edition_pages": "no. 18, pp. 173–74",
+    "edition_scan_ids": [
+      "SCN:Obrecht_1921_173–74"
+    ],
     "work_key": "o vos omnes::com jacob obrecht"
   },
   {
@@ -4100,6 +4146,9 @@
     "source_id": "SRC:sHertogenbosch_153",
     "edition": "EDN:Willaert_1915",
     "edition_pages": "pp. 23–26",
+    "edition_scan_ids": [
+      "SCN:Willaert_1915_23–26"
+    ],
     "work_key": "agnus dei aus der missa super benedicta::com adrian willaert"
   },
   {
@@ -4305,6 +4354,9 @@
     "source_id": "SRC:Paris_1584",
     "edition": "EDN:Ludwig_1924b",
     "edition_pages": "pp. 232–33",
+    "edition_scan_ids": [
+      "SCN:Ludwig_1924b_232–33"
+    ],
     "work_key": "ne quir veoir quant theseus::com guillaume de machaut"
   },
   {
@@ -4377,6 +4429,9 @@
     "composer_id": "COM:Josquin_des_Prez",
     "edition": "EDN:Ambros_Kade_1882",
     "edition_pages": "no. 14, pp. 79–124",
+    "edition_scan_ids": [
+      "SCN:Ambros_Kade_1882_118–24"
+    ],
     "work_key": "agnus dei aus der messe pange lingua::com josquin des prez"
   },
   {
@@ -4414,6 +4469,10 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
     "edition": "EDN:Aubry_1908",
+    "edition_pages": "no. 52, pp. 2:111–12",
+    "edition_scan_ids": [
+      "SCN:Aubry_1908_2_111–12"
+    ],
     "work_key": "entre copin je me cudoie bele ysabelot::com anonymous"
   },
   {
@@ -4522,6 +4581,10 @@
     "composer_name": "Adriaen Willaert",
     "composer_id": "COM:Adrian_Willaert",
     "edition": "EDN:Willaert_1915",
+    "edition_pages": "pp. 23–26",
+    "edition_scan_ids": [
+      "SCN:Willaert_1915_23–26"
+    ],
     "work_key": "agnus dei aus der missa super benedicta::com adrian willaert"
   },
   {
@@ -4683,6 +4746,10 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
     "edition": "EDN:Aubry_1908",
+    "edition_pages": "no. 52, pp. 2:111–12",
+    "edition_scan_ids": [
+      "SCN:Aubry_1908_2_111–12"
+    ],
     "work_key": "entre copin je me cuidoie bele ysabelot::com anonymous"
   },
   {
@@ -4803,6 +4870,10 @@
     "composer_id": "COM:Adrian_Willaert",
     "source_id": "SRC:sHertogenbosch_153",
     "edition": "EDN:Willaert_1915",
+    "edition_pages": "pp. 23–26",
+    "edition_scan_ids": [
+      "SCN:Willaert_1915_23–26"
+    ],
     "work_key": "agnus dei aus der missa super benedicta::com adrian willaert"
   },
   {
@@ -5068,6 +5139,9 @@
     "composer_id": "COM:Anonymous",
     "edition": "EDN:Schubiger_1858",
     "edition_pages": "no. 31, p. 31",
+    "edition_scan_ids": [
+      "SCN:Schubiger_1858_31"
+    ],
     "work_key": "psallat ecclesia::com anonymous"
   },
   {
@@ -5131,6 +5205,9 @@
     "composer_id": "COM:Anonymous",
     "edition": "EDN:Aubry_1908",
     "edition_pages": "no. 32, pp. 2:63–65",
+    "edition_scan_ids": [
+      "SCN:Aubry_1908_2_63–65"
+    ],
     "work_key": "or voi je eximium::com anonymous"
   },
   {
@@ -5166,6 +5243,9 @@
     "composer_id": "COM:Guillaume_de_Machaut",
     "edition": "EDN:Machaut_1926",
     "edition_pages": "no. 28, p. 31",
+    "edition_scan_ids": [
+      "SCN:Machaut_1926_31"
+    ],
     "work_key": "je puis trop bien::com guillaume de machaut"
   },
   {
@@ -5176,8 +5256,11 @@
     "standardized_work_name": "Gram piant'agl'occhi",
     "composer_name": "Francesco Landini",
     "composer_id": "COM:Francesco_Landini",
-    "edition": "BIB:Ludwig_1923",
-    "edition_pages": "pp. 459–60",
+    "edition": "EDN:Ludwig_1923b",
+    "edition_pages": "ex. C, pp. 232–33",
+    "edition_scan_ids": [
+      "SCN:Ludwig_1924b_232–33"
+    ],
     "work_key": "gram piant agl occhi::com francesco landini"
   },
   {
@@ -5202,6 +5285,10 @@
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
     "edition": "EDN:Schubiger_1858",
+    "edition_pages": "no. 31, p. 31",
+    "edition_scan_ids": [
+      "SCN:Schubiger_1858_31"
+    ],
     "work_key": "psallat ecclesia::com anonymous"
   },
   {
@@ -5260,6 +5347,10 @@
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
     "edition": "EDN:Aubry_1908",
+    "edition_pages": "no. 32, pp. 2:63–65",
+    "edition_scan_ids": [
+      "SCN:Aubry_1908_2_63–65"
+    ],
     "work_key": "or voi je bien eximium decus virginum::com anonymous"
   },
   {
@@ -5295,6 +5386,10 @@
     "composer_name": "Guillaume de Machaut",
     "composer_id": "COM:Guillaume_de_Machaut",
     "edition": "EDN:Machaut_1926",
+    "edition_pages": "no. 28, p. 31",
+    "edition_scan_ids": [
+      "SCN:Machaut_1926_31"
+    ],
     "work_key": "je puis trop bien ma dame comparer::com guillaume de machaut"
   },
   {
@@ -5306,6 +5401,10 @@
     "composer_name": "Francesco Landini",
     "composer_id": "COM:Francesco_Landini",
     "edition": "EDN:Ludwig_1923b",
+    "edition_pages": "ex. C, pp. 232–33",
+    "edition_scan_ids": [
+      "SCN:Ludwig_1924b_232–33"
+    ],
     "work_key": "gram piant agl occhi::com francesco landini"
   },
   {
@@ -5329,6 +5428,10 @@
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
     "edition": "EDN:Schubiger_1858",
+    "edition_pages": "no. 31, p. 31",
+    "edition_scan_ids": [
+      "SCN:Schubiger_1858_31"
+    ],
     "work_key": "psallat ecclesia::com anonymous"
   },
   {
@@ -5391,6 +5494,10 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
     "edition": "EDN:Aubry_1908",
+    "edition_pages": "no. 32, pp. 2:63–65",
+    "edition_scan_ids": [
+      "SCN:Aubry_1908_2_63–65"
+    ],
     "work_key": "or voi je eximium virgo::com anonymous"
   },
   {
@@ -5426,6 +5533,10 @@
     "composer_name": "Guillaume de Machaut",
     "composer_id": "COM:Guillaume_de_Machaut",
     "edition": "EDN:Machaut_1926",
+    "edition_pages": "no. 28, p. 31",
+    "edition_scan_ids": [
+      "SCN:Machaut_1926_31"
+    ],
     "work_key": "je puis trop bien::com guillaume de machaut"
   },
   {
@@ -5437,7 +5548,10 @@
     "composer_name": "Francesco Landini",
     "composer_id": "COM:Francesco_Landini",
     "edition": "EDN:Ludwig_1923b",
-    "edition_pages": "459 f.",
+    "edition_pages": "ex. C, pp. 232–33",
+    "edition_scan_ids": [
+      "SCN:Ludwig_1924b_232–33"
+    ],
     "work_key": "gram piant agli occhi::com francesco landini"
   },
   {
@@ -8218,7 +8332,7 @@
     "standardized_work_name": "Wesel się Polska Korona",
     "composer_name": "N. C. (Mikołaj z Krakowa)",
     "composer_id": "COM:Mikolaj_z_Krakowa",
-    "source_id": "Tabulatura organowa Jana z Lublina (c. 1540)",
+    "source_id": "SRC:Krakow_1716",
     "work_key": "wesel sie polska korona::com mikolaj z krakowa"
   },
   {
@@ -8351,7 +8465,7 @@
     "standardized_work_name": "Zaklólam się tarniem...",
     "composer_name": "N. C. (Mikołaj z Krakowa)",
     "composer_id": "COM:Mikolaj_z_Krakowa",
-    "source_id": "Tabulatura organowa Jana z Lublina (1540)",
+    "source_id": "SRC:Krakow_1716",
     "work_key": "zaklolam sie tarniem::com mikolaj z krakowa"
   },
   {
@@ -8362,7 +8476,7 @@
     "standardized_work_name": "Szewczyk idzie po ulicy szydełka nosząc...",
     "composer_name": "N. C. (Mikołaj z Krakowa)",
     "composer_id": "COM:Mikolaj_z_Krakowa",
-    "source_id": "Tabulatura organowa Jana z Lublina (1540)",
+    "source_id": "SRC:Krakow_1716",
     "work_key": "szewczyk idzie po ulicy szydełka noszac::com mikolaj z krakowa"
   },
   {
@@ -8373,7 +8487,7 @@
     "standardized_work_name": "Taniec Hajduków (Hayduczky)",
     "composer_name": "N. C. (Mikołaj z Krakowa)",
     "composer_id": "COM:Mikolaj_z_Krakowa",
-    "source_id": "Tabulatura organowa Jana z Lublina (1540)",
+    "source_id": "SRC:Krakow_1716",
     "work_key": "taniec hajdukow hayduczky::com mikolaj z krakowa"
   },
   {
@@ -10371,16 +10485,6 @@
     "piece_id": "CON:1931_12_19a_p03",
     "concert_id": "CON:1931_12_19a",
     "order": 3,
-    "work_name": "Euch ist ein Kindlein heut geborn",
-    "standardized_work_name": "Euch ist ein Kindlein heut geborn",
-    "composer_name": "Johannes Eccard",
-    "composer_id": "COM:Johann_Eccard",
-    "work_key": "euch ist ein kindlein heut geborn::com johann eccard"
-  },
-  {
-    "piece_id": "CON:1931_12_19a_p03",
-    "concert_id": "CON:1931_12_19a",
-    "order": 3,
     "work_name": "Es ist ein Ros' entsprungen",
     "standardized_work_name": "Es ist ein Ros' entsprungen",
     "composer_name": "Michael Praetorius",
@@ -10388,14 +10492,14 @@
     "work_key": "es ist ein ros entsprungen::com michael praetorius"
   },
   {
-    "piece_id": "CON:1931_12_19a_p04",
+    "piece_id": "CON:1931_12_19a_p03",
     "concert_id": "CON:1931_12_19a",
-    "order": 4,
-    "work_name": "Es ist ein Ros' entsprungen",
-    "standardized_work_name": "Es ist ein Ros' entsprungen",
-    "composer_name": "Melchior Vulpius",
-    "composer_id": "COM:Melchior_Vulpius",
-    "work_key": "es ist ein ros entsprungen::com melchior vulpius"
+    "order": 3,
+    "work_name": "Euch ist ein Kindlein heut geborn",
+    "standardized_work_name": "Euch ist ein Kindlein heut geborn",
+    "composer_name": "Johannes Eccard",
+    "composer_id": "COM:Johann_Eccard",
+    "work_key": "euch ist ein kindlein heut geborn::com johann eccard"
   },
   {
     "piece_id": "CON:1931_12_19a_p04",
@@ -10406,6 +10510,16 @@
     "composer_name": "Michael Praetorius",
     "composer_id": "COM:Michael_Praetorius",
     "work_key": "den die hirten lobeten sehre::com michael praetorius"
+  },
+  {
+    "piece_id": "CON:1931_12_19a_p04",
+    "concert_id": "CON:1931_12_19a",
+    "order": 4,
+    "work_name": "Es ist ein Ros' entsprungen",
+    "standardized_work_name": "Es ist ein Ros' entsprungen",
+    "composer_name": "Melchior Vulpius",
+    "composer_id": "COM:Melchior_Vulpius",
+    "work_key": "es ist ein ros entsprungen::com melchior vulpius"
   },
   {
     "piece_id": "CON:1931_12_19a_p05",
@@ -15906,7 +16020,7 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:London_29987",
     "edition": "EDN:Wolf_1918",
-    "edition_pages": "Jg. 1, pp. 28, 40",
+    "edition_pages": "pp. 28, 40",
     "work_key": "istampita isabella::com anonymous"
   },
   {
@@ -15919,7 +16033,7 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:London_29987",
     "edition": "EDN:Wolf_1918",
-    "edition_pages": "Jg. 1, pp. 28, 40",
+    "edition_pages": "pp. 28, 40",
     "work_key": "saltarello::com anonymous"
   },
   {

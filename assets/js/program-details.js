@@ -146,6 +146,7 @@
       citations.append(scan);
     }
     container.append(line);
+    return citations;
   }
 
   function displayProgramReferences(container, program, database) {
@@ -159,7 +160,7 @@
         linkLabels: splitReferences(program.source_id, /\bSRC:/u).map((reference) => sourceDescription(reference, database)),
       },
     );
-    appendReference(
+    const editionReferences = appendReference(
       container,
       "Edition:",
       descriptionsWithLocations(program.edition, program.edition_pages, (identifier, pages) => editionDescription(identifier, database, pages), /\b(?:EDN|BIB):/u,
@@ -170,6 +171,19 @@
         citeTitles: editionTitles(program.edition, database),
       },
     );
+    const scans = [...new Set(program.edition_scan_ids || [])]
+      .map((id) => database.editionScansById?.get(id)).filter((scan) => scan && !scan.suppress && scan.scan_url);
+    for (const scan of scans) {
+      const link = document.createElement("a");
+      link.className = "edition-score-link";
+      link.href = scan.scan_url;
+      link.dataset.editionScan = scan.id;
+      link.dataset.editionProgram = program.piece_id;
+      link.setAttribute("aria-controls", document.getElementById?.("program-scan") ? "program-scan" : "concert-program-preview");
+      link.setAttribute("aria-label", `View score: ${scan.title || program.work_name || "Edition scan"}`);
+      link.textContent = scans.length > 1 ? `View score${scan.printed_pages ? `, pp. ${scan.printed_pages}` : ""}` : "View score";
+      (editionReferences || container).append(link);
+    }
     container.hidden = container.children.length === 0;
   }
 

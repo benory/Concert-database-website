@@ -883,6 +883,11 @@
     "diamm_url": "https://www.diamm.ac.uk/sources/1569/"
   },
   {
+    "id": "SRC:Krakow_1716",
+    "sigla": "PL-Kp Ms. 1716",
+    "alias": "Tablature of Jan of Lublin"
+  },
+  {
     "id": "SRC:Warsaw_5892",
     "sigla": "PL-Wu RM 5892",
     "alias": "Wrocław Codex",

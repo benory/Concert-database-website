@@ -9,7 +9,7 @@ import zipfile
 
 DATASETS = (
     "concerts.json", "programs.json", "composers.json", "people.json",
-    "sources.json", "editions.json", "archives.json",
+    "sources.json", "editions.json", "archives.json", "edition-scans.json",
 )
 
 

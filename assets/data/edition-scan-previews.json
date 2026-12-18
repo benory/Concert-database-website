@@ -1,0 +1,1828 @@
+[
+  {
+    "id": "SCN:Josquin_1923_35–40",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Josquin_1923_35-40.pdf",
+    "source_sha256": "fb93670b65d929b7683c705796ccdde5b3ea1952646cf1a4e08ce4a575175da2",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 6,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/fb93670b65d929b7683c-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2577
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/fb93670b65d929b7683c-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2557
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/edition-scans/fb93670b65d929b7683c-w2000q85/page-003.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2559
+      },
+      {
+        "page": 4,
+        "url": "/assets/images/edition-scans/fb93670b65d929b7683c-w2000q85/page-004.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2551
+      },
+      {
+        "page": 5,
+        "url": "/assets/images/edition-scans/fb93670b65d929b7683c-w2000q85/page-005.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2570
+      },
+      {
+        "page": 6,
+        "url": "/assets/images/edition-scans/fb93670b65d929b7683c-w2000q85/page-006.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2544
+      }
+    ]
+  },
+  {
+    "id": "SCN:Adler_Koller_1900_160–61",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Adler_Koller_1900_160-61.pdf",
+    "source_sha256": "2901778ff6701ed34817bb41a2cd647957d058b323f8b63293f337c9416a9b31",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 2,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/2901778ff6701ed34817-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2527
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/2901778ff6701ed34817-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2633
+      }
+    ]
+  },
+  {
+    "id": "SCN:Adler_Koller_1900_178–83",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Adler_Koller_1900_178-83.pdf",
+    "source_sha256": "26658534b0c636f50a4e85b517e2b140e4776fdda754d2b6cb8ba137b0f21ef9",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 6,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/26658534b0c636f50a4e-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2501
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/26658534b0c636f50a4e-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2595
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/edition-scans/26658534b0c636f50a4e-w2000q85/page-003.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2346
+      },
+      {
+        "page": 4,
+        "url": "/assets/images/edition-scans/26658534b0c636f50a4e-w2000q85/page-004.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2435
+      },
+      {
+        "page": 5,
+        "url": "/assets/images/edition-scans/26658534b0c636f50a4e-w2000q85/page-005.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2332
+      },
+      {
+        "page": 6,
+        "url": "/assets/images/edition-scans/26658534b0c636f50a4e-w2000q85/page-006.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2428
+      }
+    ]
+  },
+  {
+    "id": "SCN:Adler_Koller_1900_190–91",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Adler_Koller_1900_190-91.pdf",
+    "source_sha256": "9a09ba7fb14a7578651d7849c6d43fb30a7b77680808dc79db8a5e5a53cf528d",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 2,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/9a09ba7fb14a7578651d-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2483
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/9a09ba7fb14a7578651d-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2576
+      }
+    ]
+  },
+  {
+    "id": "SCN:Adler_Koller_1900_197–98",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Adler_Koller_1900_197-98.pdf",
+    "source_sha256": "adbbb8325b25ffcf22599831ff5b88a931341375d6c6d3603367ae87b1f819e1",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 2,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/adbbb8325b25ffcf2259-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2544
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/adbbb8325b25ffcf2259-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2543
+      }
+    ]
+  },
+  {
+    "id": "SCN:Adler_Koller_1900_254",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Adler_Koller_1900_254.pdf",
+    "source_sha256": "910cb0b594d751f2dba6376034ee8f055eba4e6979a80f55223a548bd2199499",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 1,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/910cb0b594d751f2dba6-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2329
+      }
+    ]
+  },
+  {
+    "id": "SCN:Adler_Koller_1900_264–65",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Adler_Koller_1900_264-65.pdf",
+    "source_sha256": "1e9ccba02d7d140cc4e3e1ff3338ca1a13bbbdda3e6a553db901ccfc7cf25996",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 2,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/1e9ccba02d7d140cc4e3-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2343
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/1e9ccba02d7d140cc4e3-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2420
+      }
+    ]
+  },
+  {
+    "id": "SCN:Adler_Koller_1900_269–70",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Adler_Koller_1900_269-70.pdf",
+    "source_sha256": "f4ce51f31fc7842f3e851275c6b8beed4473f754e1febab0df243007566b14bc",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 2,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/f4ce51f31fc7842f3e85-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2413
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/f4ce51f31fc7842f3e85-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2344
+      }
+    ]
+  },
+  {
+    "id": "SCN:Ambros_Kade_1882_118–24",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Ambros_Kade_1882_118-24.pdf",
+    "source_sha256": "58a88cf5a87d30bd0abd0eb61d6fcdb65dfd48730de37ff0ea53303c9181d666",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 7,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/58a88cf5a87d30bd0abd-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3028
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/58a88cf5a87d30bd0abd-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3008
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/edition-scans/58a88cf5a87d30bd0abd-w2000q85/page-003.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3123
+      },
+      {
+        "page": 4,
+        "url": "/assets/images/edition-scans/58a88cf5a87d30bd0abd-w2000q85/page-004.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3040
+      },
+      {
+        "page": 5,
+        "url": "/assets/images/edition-scans/58a88cf5a87d30bd0abd-w2000q85/page-005.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3046
+      },
+      {
+        "page": 6,
+        "url": "/assets/images/edition-scans/58a88cf5a87d30bd0abd-w2000q85/page-006.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3054
+      },
+      {
+        "page": 7,
+        "url": "/assets/images/edition-scans/58a88cf5a87d30bd0abd-w2000q85/page-007.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3035
+      }
+    ]
+  },
+  {
+    "id": "SCN:Arnold_1867_118–19",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Arnold_1867_118-19.pdf",
+    "source_sha256": "daed51e6684597c9a399f6405c786abb50b4c3c218e47ee2e80810c0c42fcbdd",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 2,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/daed51e6684597c9a399-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3007
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/daed51e6684597c9a399-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2916
+      }
+    ]
+  },
+  {
+    "id": "SCN:Arnold_1867_121",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Arnold_1867_121.pdf",
+    "source_sha256": "2b5f4041548b73f67a664d67aa168b13c33c590efec1c70029bcffdeb1ebde75",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 1,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/2b5f4041548b73f67a66-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2941
+      }
+    ]
+  },
+  {
+    "id": "SCN:Arnold_1867_146–47",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Arnold_1867_146-47.pdf",
+    "source_sha256": "ee6ce695b60498351ec7b0dce5d6ca5dadd73d2a7870c8d41a1d0c2cd6207cec",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 2,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/ee6ce695b60498351ec7-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2928
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/ee6ce695b60498351ec7-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3000
+      }
+    ]
+  },
+  {
+    "id": "SCN:Aubry_1907_15–17",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Aubry_1907_15-17.pdf",
+    "source_sha256": "40aee95a9e4b6bb0221dbdcf9d0f307f0d3735f4c223f4d0b930b680d8bc3357",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 3,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/40aee95a9e4b6bb0221d-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3183
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/40aee95a9e4b6bb0221d-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3163
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/edition-scans/40aee95a9e4b6bb0221d-w2000q85/page-003.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3183
+      }
+    ]
+  },
+  {
+    "id": "SCN:Aubry_1908_2_111–12",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Aubry_1908_2_111-12.pdf",
+    "source_sha256": "a6aca79948a2f7aa249916152da3953369a8cdea0bb283b86a56ef2dc2b73436",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 2,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/a6aca79948a2f7aa2499-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2444
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/a6aca79948a2f7aa2499-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2433
+      }
+    ]
+  },
+  {
+    "id": "SCN:Aubry_1908_2_19",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Aubry_1908_2_19.pdf",
+    "source_sha256": "855a6dd0b9ef1518f23417eca6e5623ac8e893fa74d416a1a23d49a3a9ebc632",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 1,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/855a6dd0b9ef1518f234-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2463
+      }
+    ]
+  },
+  {
+    "id": "SCN:Aubry_1908_2_220",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Aubry_1908_2_220.pdf",
+    "source_sha256": "39118f8313e7c4d432dd064474cebe054cb8452e529cff151608c2f280922ec7",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 1,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/39118f8313e7c4d432dd-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2153
+      }
+    ]
+  },
+  {
+    "id": "SCN:Aubry_1908_2_63–65",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Aubry_1908_2_63-65.pdf",
+    "source_sha256": "169e4d391c1e465ee0300bc477a6193b3f785294bcb2cb0b635b3463fb74df4f",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 3,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/169e4d391c1e465ee030-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2456
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/169e4d391c1e465ee030-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2465
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/edition-scans/169e4d391c1e465ee030-w2000q85/page-003.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2453
+      }
+    ]
+  },
+  {
+    "id": "SCN:Byrd_1920_166–77",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Byrd_1920_166-77.pdf",
+    "source_sha256": "ccb65d3409d0800436e5fa24ef9c5de6960fd8b2ab5f556238489b4ef090f9e6",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 12,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/ccb65d3409d0800436e5-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2865
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/ccb65d3409d0800436e5-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2863
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/edition-scans/ccb65d3409d0800436e5-w2000q85/page-003.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2867
+      },
+      {
+        "page": 4,
+        "url": "/assets/images/edition-scans/ccb65d3409d0800436e5-w2000q85/page-004.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2857
+      },
+      {
+        "page": 5,
+        "url": "/assets/images/edition-scans/ccb65d3409d0800436e5-w2000q85/page-005.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2919
+      },
+      {
+        "page": 6,
+        "url": "/assets/images/edition-scans/ccb65d3409d0800436e5-w2000q85/page-006.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2871
+      },
+      {
+        "page": 7,
+        "url": "/assets/images/edition-scans/ccb65d3409d0800436e5-w2000q85/page-007.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2906
+      },
+      {
+        "page": 8,
+        "url": "/assets/images/edition-scans/ccb65d3409d0800436e5-w2000q85/page-008.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2869
+      },
+      {
+        "page": 9,
+        "url": "/assets/images/edition-scans/ccb65d3409d0800436e5-w2000q85/page-009.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2866
+      },
+      {
+        "page": 10,
+        "url": "/assets/images/edition-scans/ccb65d3409d0800436e5-w2000q85/page-010.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2876
+      },
+      {
+        "page": 11,
+        "url": "/assets/images/edition-scans/ccb65d3409d0800436e5-w2000q85/page-011.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2897
+      },
+      {
+        "page": 12,
+        "url": "/assets/images/edition-scans/ccb65d3409d0800436e5-w2000q85/page-012.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2880
+      }
+    ]
+  },
+  {
+    "id": "SCN:Byrd_1922_21–29",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Byrd_1922_21-29.pdf",
+    "source_sha256": "aaf797c9bf3e3f60dddb2e4d060b30b092f5a57395e697874378f6a75d187e70",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 9,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/aaf797c9bf3e3f60dddb-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2758
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/aaf797c9bf3e3f60dddb-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2793
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/edition-scans/aaf797c9bf3e3f60dddb-w2000q85/page-003.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2749
+      },
+      {
+        "page": 4,
+        "url": "/assets/images/edition-scans/aaf797c9bf3e3f60dddb-w2000q85/page-004.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2749
+      },
+      {
+        "page": 5,
+        "url": "/assets/images/edition-scans/aaf797c9bf3e3f60dddb-w2000q85/page-005.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2749
+      },
+      {
+        "page": 6,
+        "url": "/assets/images/edition-scans/aaf797c9bf3e3f60dddb-w2000q85/page-006.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2730
+      },
+      {
+        "page": 7,
+        "url": "/assets/images/edition-scans/aaf797c9bf3e3f60dddb-w2000q85/page-007.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2755
+      },
+      {
+        "page": 8,
+        "url": "/assets/images/edition-scans/aaf797c9bf3e3f60dddb-w2000q85/page-008.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2801
+      },
+      {
+        "page": 9,
+        "url": "/assets/images/edition-scans/aaf797c9bf3e3f60dddb-w2000q85/page-009.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2753
+      }
+    ]
+  },
+  {
+    "id": "SCN:Einstein_1927_2–3",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Einstein_1927_2-3.pdf",
+    "source_sha256": "af8894b9e280a627a145db6530d75403100d340d806c7d3a0005398d6b751545",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 1,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/af8894b9e280a627a145-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 1542
+      }
+    ]
+  },
+  {
+    "id": "SCN:Gerberto_1784_169–70",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Gerberto_1784_169-70.pdf",
+    "source_sha256": "2f84c5a3d5dec85eae071a62ac96d0e9866ed00136edcb51a55bd241b481de99",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 2,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/2f84c5a3d5dec85eae07-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2631
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/2f84c5a3d5dec85eae07-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2629
+      }
+    ]
+  },
+  {
+    "id": "SCN:Hagen_1838_847",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Hagen_1838_847.pdf",
+    "source_sha256": "3315cc1f0159659630fa5c4f65a407626427b576f3486f4e90dbcf29d310a1ba",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 1,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/3315cc1f0159659630fa-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2594
+      }
+    ]
+  },
+  {
+    "id": "SCN:Handschin_1928_13–14",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Handschin_1928_13-14.pdf",
+    "source_sha256": "3ee1c263b7580f6a33e60acfca7808f530ccb47b0ee2e08434848bcac0918e82",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 2,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/3ee1c263b7580f6a33e6-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2756
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/3ee1c263b7580f6a33e6-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2755
+      }
+    ]
+  },
+  {
+    "id": "SCN:Handschin_1928_15–19",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Handschin_1928_15-19.pdf",
+    "source_sha256": "db9ae334f5d8557343afb20eaef822b2914a23382979283207d17484fd4d6a2a",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 5,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/db9ae334f5d8557343af-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2756
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/db9ae334f5d8557343af-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2755
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/edition-scans/db9ae334f5d8557343af-w2000q85/page-003.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2756
+      },
+      {
+        "page": 4,
+        "url": "/assets/images/edition-scans/db9ae334f5d8557343af-w2000q85/page-004.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2755
+      },
+      {
+        "page": 5,
+        "url": "/assets/images/edition-scans/db9ae334f5d8557343af-w2000q85/page-005.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2756
+      }
+    ]
+  },
+  {
+    "id": "SCN:Handschin_1928_19–22",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Handschin_1928_19-22.pdf",
+    "source_sha256": "e8e2263d6db6c66a7b3f1e5beba86c226f468662d9c79d7180d5a52ee5d76b90",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 4,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/e8e2263d6db6c66a7b3f-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2756
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/e8e2263d6db6c66a7b3f-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2755
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/edition-scans/e8e2263d6db6c66a7b3f-w2000q85/page-003.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2756
+      },
+      {
+        "page": 4,
+        "url": "/assets/images/edition-scans/e8e2263d6db6c66a7b3f-w2000q85/page-004.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2755
+      }
+    ]
+  },
+  {
+    "id": "SCN:Isaac_1907_104–5",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Isaac_1907_104-5.pdf",
+    "source_sha256": "a4bcc2517f9a91172aed88b0493a2d256e70b5236c0850d62db7611372f4caee",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 2,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/a4bcc2517f9a91172aed-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2599
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/a4bcc2517f9a91172aed-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2600
+      }
+    ]
+  },
+  {
+    "id": "SCN:Josquin_1924_56–58",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Josquin_1924_56-58.pdf",
+    "source_sha256": "0536d1f4e79d83b0fd8c76d8da463fc4fe25550b8173735881268a93629f9eed",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 3,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/0536d1f4e79d83b0fd8c-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2624
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/0536d1f4e79d83b0fd8c-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2603
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/edition-scans/0536d1f4e79d83b0fd8c-w2000q85/page-003.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2630
+      }
+    ]
+  },
+  {
+    "id": "SCN:Ludwig_1923b_459–60",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Ludwig_1923b_459-60.pdf",
+    "source_sha256": "da4333428a5b165a87e14afe1222703292d0a883292adc04d8d68b313532c093",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 2,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/da4333428a5b165a87e1-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2944
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/da4333428a5b165a87e1-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2943
+      }
+    ]
+  },
+  {
+    "id": "SCN:Ludwig_1924b_232–33",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Ludwig_1924b_232-33.pdf",
+    "source_sha256": "64552b7283df84a03afe8469ae360a1f1fb0001e325f0c070b61d2bcc58ccf91",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 2,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/64552b7283df84a03afe-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2926
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/64552b7283df84a03afe-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2878
+      }
+    ]
+  },
+  {
+    "id": "SCN:Machaut_1926_31",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Machaut_1926_31.pdf",
+    "source_sha256": "e1be96e742a3b92be198b8768be652e42afb1ed17997e197ffd1125ebd591e7d",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 1,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/e1be96e742a3b92be198-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2518
+      }
+    ]
+  },
+  {
+    "id": "SCN:Mayer_Rietsch_1896_328–30",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Mayer_Rietsch_1896_328-30.pdf",
+    "source_sha256": "26bff31f9a20b70bdb92136926169d58f8e46aa183de0ebebea59be2fd1f642f",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 3,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/26bff31f9a20b70bdb92-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3077
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/26bff31f9a20b70bdb92-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2983
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/edition-scans/26bff31f9a20b70bdb92-w2000q85/page-003.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3016
+      }
+    ]
+  },
+  {
+    "id": "SCN:Mayer_Rietsch_1896_374",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Mayer_Rietsch_1896_374.pdf",
+    "source_sha256": "e35421e51b56084939b59b1557c8a2ac32571cb7514caa68e29f00d7425332ec",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 1,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/e35421e51b56084939b5-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3069
+      }
+    ]
+  },
+  {
+    "id": "SCN:Molitor_1911_499",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Molitor_1911_499.pdf",
+    "source_sha256": "e6de471aa637eeff5794239974297fd98b67d0dfabc51019c377c457f9915d14",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 1,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/e6de471aa637eeff5794-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3178
+      }
+    ]
+  },
+  {
+    "id": "SCN:Niemann_1902_43–46",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Niemann_1902_43-46.pdf",
+    "source_sha256": "12514c54a4ba81011a7c1e5d6aaa0241d332ca7db7c5c50164742aaabb51ab35",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 4,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/12514c54a4ba81011a7c-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3057
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/12514c54a4ba81011a7c-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3052
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/edition-scans/12514c54a4ba81011a7c-w2000q85/page-003.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3057
+      },
+      {
+        "page": 4,
+        "url": "/assets/images/edition-scans/12514c54a4ba81011a7c-w2000q85/page-004.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3048
+      }
+    ]
+  },
+  {
+    "id": "SCN:Obrecht_1921_173–74",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Obrecht_1921_173-74.pdf",
+    "source_sha256": "984d051039afcc255665cc03ec12cafadeea0e7ca043222aca27e6b70156d795",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 2,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/984d051039afcc255665-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2700
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/984d051039afcc255665-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2743
+      }
+    ]
+  },
+  {
+    "id": "SCN:Perotinus_1930",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Perotinus_1930.pdf",
+    "source_sha256": "396ac03c932dd71043bc7bfb959a9f6c47fab5bc368d45ddb090b90b556f95fd",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 40,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2829
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2837
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-003.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2837
+      },
+      {
+        "page": 4,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-004.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2829
+      },
+      {
+        "page": 5,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-005.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2826
+      },
+      {
+        "page": 6,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-006.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2833
+      },
+      {
+        "page": 7,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-007.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2811
+      },
+      {
+        "page": 8,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-008.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2818
+      },
+      {
+        "page": 9,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-009.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2833
+      },
+      {
+        "page": 10,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-010.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2837
+      },
+      {
+        "page": 11,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-011.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2814
+      },
+      {
+        "page": 12,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-012.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2822
+      },
+      {
+        "page": 13,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-013.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2833
+      },
+      {
+        "page": 14,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-014.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2837
+      },
+      {
+        "page": 15,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-015.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2826
+      },
+      {
+        "page": 16,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-016.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2833
+      },
+      {
+        "page": 17,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-017.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2814
+      },
+      {
+        "page": 18,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-018.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2822
+      },
+      {
+        "page": 19,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-019.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2811
+      },
+      {
+        "page": 20,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-020.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2829
+      },
+      {
+        "page": 21,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-021.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2814
+      },
+      {
+        "page": 22,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-022.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2829
+      },
+      {
+        "page": 23,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-023.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2818
+      },
+      {
+        "page": 24,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-024.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2807
+      },
+      {
+        "page": 25,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-025.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2833
+      },
+      {
+        "page": 26,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-026.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2822
+      },
+      {
+        "page": 27,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-027.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2818
+      },
+      {
+        "page": 28,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-028.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2822
+      },
+      {
+        "page": 29,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-029.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2814
+      },
+      {
+        "page": 30,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-030.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2818
+      },
+      {
+        "page": 31,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-031.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2803
+      },
+      {
+        "page": 32,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-032.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2807
+      },
+      {
+        "page": 33,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-033.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2833
+      },
+      {
+        "page": 34,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-034.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2822
+      },
+      {
+        "page": 35,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-035.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2833
+      },
+      {
+        "page": 36,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-036.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2822
+      },
+      {
+        "page": 37,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-037.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2829
+      },
+      {
+        "page": 38,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-038.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2833
+      },
+      {
+        "page": 39,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-039.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2837
+      },
+      {
+        "page": 40,
+        "url": "/assets/images/edition-scans/396ac03c932dd71043bc-w2000q85/page-040.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2811
+      }
+    ]
+  },
+  {
+    "id": "SCN:Rietsch_1919_67",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Rietsch_1919_67.pdf",
+    "source_sha256": "8d551c11d2eadb2c27688a618aa1bb63a04f22497f39882a3a4f07a758267059",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 1,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/8d551c11d2eadb2c2768-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2540
+      }
+    ]
+  },
+  {
+    "id": "SCN:Schubiger_1858_31",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Schubiger_1858_31.pdf",
+    "source_sha256": "af52769f24ef5bf3e02d33923cad447405abe3914d0f7e2bcc39724046c5dd7e",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 1,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/af52769f24ef5bf3e02d-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2637
+      }
+    ]
+  },
+  {
+    "id": "SCN:Squire_1901b_378–79",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Squire_1901b_378-79.pdf",
+    "source_sha256": "2718d96523d8fbf1b36d299a9246faf3c8899a1894bb5d802da8491e81a1a9ea",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 2,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/2718d96523d8fbf1b36d-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3215
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/2718d96523d8fbf1b36d-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3215
+      }
+    ]
+  },
+  {
+    "id": "SCN:Stainer_1898_118–21",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Stainer_1898_118-21.pdf",
+    "source_sha256": "1f67eb3150ff4a34dd475b3dc22aba51d0c633ee6e34bb1510613ff7808269e9",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 4,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/1f67eb3150ff4a34dd47-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2543
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/1f67eb3150ff4a34dd47-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2595
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/edition-scans/1f67eb3150ff4a34dd47-w2000q85/page-003.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2551
+      },
+      {
+        "page": 4,
+        "url": "/assets/images/edition-scans/1f67eb3150ff4a34dd47-w2000q85/page-004.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2628
+      }
+    ]
+  },
+  {
+    "id": "SCN:Stainer_1898_134–37",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Stainer_1898_134-37.pdf",
+    "source_sha256": "eb5004afe66341dcef6a06ddcf071bcaa1e9a17c9c4cb990b35d0c35df544e77",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 4,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/eb5004afe66341dcef6a-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2543
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/eb5004afe66341dcef6a-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2603
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/edition-scans/eb5004afe66341dcef6a-w2000q85/page-003.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2540
+      },
+      {
+        "page": 4,
+        "url": "/assets/images/edition-scans/eb5004afe66341dcef6a-w2000q85/page-004.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2603
+      }
+    ]
+  },
+  {
+    "id": "SCN:Stainer_1898_140–42",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Stainer_1898_140-42.pdf",
+    "source_sha256": "fd55a6462b1889e0da62799783d71e0640d86aceb019f3182dbd19f02c29d5aa",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 3,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/fd55a6462b1889e0da62-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2533
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/fd55a6462b1889e0da62-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2611
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/edition-scans/fd55a6462b1889e0da62-w2000q85/page-003.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2510
+      }
+    ]
+  },
+  {
+    "id": "SCN:Stainer_1898_74–76",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Stainer_1898_74-76.pdf",
+    "source_sha256": "c4e78d1449d8c2ddc1bc9f4c1daecadae5fd29f1596878f2c338c3dd53309a5c",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 3,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/c4e78d1449d8c2ddc1bc-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2575
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/c4e78d1449d8c2ddc1bc-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2608
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/edition-scans/c4e78d1449d8c2ddc1bc-w2000q85/page-003.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2575
+      }
+    ]
+  },
+  {
+    "id": "SCN:Stainer_1898_80–81",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Stainer_1898_80-81.pdf",
+    "source_sha256": "3b85895cb8e5ee94a4cc6c4daf5af8e1c4865094a6652808fc62ee785bba2253",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 2,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/3b85895cb8e5ee94a4cc-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2575
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/3b85895cb8e5ee94a4cc-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2608
+      }
+    ]
+  },
+  {
+    "id": "SCN:Terry_1924_54–55",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Terry_1924_54-55.pdf",
+    "source_sha256": "890df0c6f827db53530b7f1f4fd92266ad46b018246dfc317eb434c6de716745",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 2,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/890df0c6f827db53530b-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2761
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/890df0c6f827db53530b-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2757
+      }
+    ]
+  },
+  {
+    "id": "SCN:Ventadorn_1915_plate_15",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Ventadorn_1915_plate_15.pdf",
+    "source_sha256": "a339d1f8c9c1cb71ce996cb89c83c33cd1660e978c840d1ef1db9a76cf214729",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 1,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/a339d1f8c9c1cb71ce99-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2937
+      }
+    ]
+  },
+  {
+    "id": "SCN:Willaert_1915_23–26",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Willaert_1915_23-26.pdf",
+    "source_sha256": "ec3960507803fe3113212fbdc4918852c70d278efb403239f3ee65541fde50e3",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 6,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/ec3960507803fe311321-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2624
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/ec3960507803fe311321-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2639
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/edition-scans/ec3960507803fe311321-w2000q85/page-003.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2611
+      },
+      {
+        "page": 4,
+        "url": "/assets/images/edition-scans/ec3960507803fe311321-w2000q85/page-004.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2615
+      },
+      {
+        "page": 5,
+        "url": "/assets/images/edition-scans/ec3960507803fe311321-w2000q85/page-005.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2631
+      },
+      {
+        "page": 6,
+        "url": "/assets/images/edition-scans/ec3960507803fe311321-w2000q85/page-006.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2639
+      }
+    ]
+  },
+  {
+    "id": "SCN:Wolf_1904_15–19",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Wolf_1904_15-19.pdf",
+    "source_sha256": "00c31e75ccb35b0332720888367208b237beb38440764d490591f6b81b07b77b",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 5,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/00c31e75ccb35b033272-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3092
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/00c31e75ccb35b033272-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3112
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/edition-scans/00c31e75ccb35b033272-w2000q85/page-003.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3124
+      },
+      {
+        "page": 4,
+        "url": "/assets/images/edition-scans/00c31e75ccb35b033272-w2000q85/page-004.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3101
+      },
+      {
+        "page": 5,
+        "url": "/assets/images/edition-scans/00c31e75ccb35b033272-w2000q85/page-005.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3094
+      }
+    ]
+  },
+  {
+    "id": "SCN:Wolf_1904_28–32",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Wolf_1904_28-32.pdf",
+    "source_sha256": "1db0631671a904f28863365d685000906ff1fa3064c20e437143093f40adbaf7",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 5,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/1db0631671a904f28863-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3091
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/1db0631671a904f28863-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3081
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/edition-scans/1db0631671a904f28863-w2000q85/page-003.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3106
+      },
+      {
+        "page": 4,
+        "url": "/assets/images/edition-scans/1db0631671a904f28863-w2000q85/page-004.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3093
+      },
+      {
+        "page": 5,
+        "url": "/assets/images/edition-scans/1db0631671a904f28863-w2000q85/page-005.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3062
+      }
+    ]
+  },
+  {
+    "id": "SCN:Wolf_1904_61–62",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Wolf_1904_61-62.pdf",
+    "source_sha256": "83aca32f438f5884212e33fd931ec3f6aa6d6f46f23b4af6d6fa60c0f57646fb",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 2,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/83aca32f438f5884212e-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3099
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/83aca32f438f5884212e-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3119
+      }
+    ]
+  },
+  {
+    "id": "SCN:Wolf_1918_19",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Wolf_1918_19.pdf",
+    "source_sha256": "50c39c13c9d20f4be7cdcce5de842dc157659eb7f54709b723f3ec794d7b3e2a",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 1,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/50c39c13c9d20f4be7cd-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3133
+      }
+    ]
+  },
+  {
+    "id": "SCN:Wolf_1918_41",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Wolf_1918_41.pdf",
+    "source_sha256": "18e2b68c76df056ef45b69c84a7e6dc8163ebfee5da7be039f9bb1224872b098",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 1,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/18e2b68c76df056ef45b-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3133
+      }
+    ]
+  },
+  {
+    "id": "SCN:Wooldridge_1897_plates_59_and_60",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Wooldridge_1897_plates_59_and_60.pdf",
+    "source_sha256": "aa125d7b12b0b646d4a758d42a2da3d27a20ad7a333821a531e3a74185ae5b01",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 1,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/aa125d7b12b0b646d4a7-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2858
+      }
+    ]
+  },
+  {
+    "id": "SCN:Wooldridge_1901_189–90",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Wooldridge_1901_189-90.pdf",
+    "source_sha256": "ccbca8d22bc219379409fdaf56b427cfafc9cd58a65dd87aa2df33de48dfcf5a",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 2,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/ccbca8d22bc219379409-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3018
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/ccbca8d22bc219379409-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3049
+      }
+    ]
+  },
+  {
+    "id": "SCN:Wooldridge_1901_253–71",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Wooldridge_1901_253-71.pdf",
+    "source_sha256": "16f2d15fd0b6cb1446d257952c057fa41d11ea64ed8f27e7f00acd67c9378207",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 19,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/16f2d15fd0b6cb1446d2-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2946
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/16f2d15fd0b6cb1446d2-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3048
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/edition-scans/16f2d15fd0b6cb1446d2-w2000q85/page-003.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2998
+      },
+      {
+        "page": 4,
+        "url": "/assets/images/edition-scans/16f2d15fd0b6cb1446d2-w2000q85/page-004.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3043
+      },
+      {
+        "page": 5,
+        "url": "/assets/images/edition-scans/16f2d15fd0b6cb1446d2-w2000q85/page-005.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3014
+      },
+      {
+        "page": 6,
+        "url": "/assets/images/edition-scans/16f2d15fd0b6cb1446d2-w2000q85/page-006.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3017
+      },
+      {
+        "page": 7,
+        "url": "/assets/images/edition-scans/16f2d15fd0b6cb1446d2-w2000q85/page-007.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2977
+      },
+      {
+        "page": 8,
+        "url": "/assets/images/edition-scans/16f2d15fd0b6cb1446d2-w2000q85/page-008.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3063
+      },
+      {
+        "page": 9,
+        "url": "/assets/images/edition-scans/16f2d15fd0b6cb1446d2-w2000q85/page-009.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2970
+      },
+      {
+        "page": 10,
+        "url": "/assets/images/edition-scans/16f2d15fd0b6cb1446d2-w2000q85/page-010.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3024
+      },
+      {
+        "page": 11,
+        "url": "/assets/images/edition-scans/16f2d15fd0b6cb1446d2-w2000q85/page-011.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3008
+      },
+      {
+        "page": 12,
+        "url": "/assets/images/edition-scans/16f2d15fd0b6cb1446d2-w2000q85/page-012.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3024
+      },
+      {
+        "page": 13,
+        "url": "/assets/images/edition-scans/16f2d15fd0b6cb1446d2-w2000q85/page-013.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2994
+      },
+      {
+        "page": 14,
+        "url": "/assets/images/edition-scans/16f2d15fd0b6cb1446d2-w2000q85/page-014.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3016
+      },
+      {
+        "page": 15,
+        "url": "/assets/images/edition-scans/16f2d15fd0b6cb1446d2-w2000q85/page-015.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3020
+      },
+      {
+        "page": 16,
+        "url": "/assets/images/edition-scans/16f2d15fd0b6cb1446d2-w2000q85/page-016.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2999
+      },
+      {
+        "page": 17,
+        "url": "/assets/images/edition-scans/16f2d15fd0b6cb1446d2-w2000q85/page-017.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3038
+      },
+      {
+        "page": 18,
+        "url": "/assets/images/edition-scans/16f2d15fd0b6cb1446d2-w2000q85/page-018.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3008
+      },
+      {
+        "page": 19,
+        "url": "/assets/images/edition-scans/16f2d15fd0b6cb1446d2-w2000q85/page-019.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3027
+      }
+    ]
+  },
+  {
+    "id": "SCN:Wooldridge_1905_33–36",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Wooldridge_1905_33-36.pdf",
+    "source_sha256": "c95693140fd360ab1bd7963e03879f0c1a2c85f3b1ee920cab7d32599e2f2476",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 4,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/c95693140fd360ab1bd7-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3150
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/c95693140fd360ab1bd7-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3058
+      },
+      {
+        "page": 3,
+        "url": "/assets/images/edition-scans/c95693140fd360ab1bd7-w2000q85/page-003.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3075
+      },
+      {
+        "page": 4,
+        "url": "/assets/images/edition-scans/c95693140fd360ab1bd7-w2000q85/page-004.webp",
+        "pixel_width": 2000,
+        "pixel_height": 3087
+      }
+    ]
+  }
+]

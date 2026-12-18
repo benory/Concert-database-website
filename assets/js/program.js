@@ -311,6 +311,7 @@
     }
 
     function renderImageLayout() {
+      if (panel.dataset.editionScan) return;
       layoutFrame = null;
       const availableWidth = stageContentWidth();
       const availableHeight = stageContentHeight();
@@ -351,6 +352,7 @@
     }
 
     function updatePageLabel() {
+      if (panel.dataset.editionScan) return;
       pageLabelFrame = null;
       const stageTop = stage.getBoundingClientRect().top;
       const readingLine = stageTop + Math.min(102, stage.clientHeight / 3);
@@ -365,6 +367,7 @@
     }
 
     function renderPageLayouts() {
+      if (panel.dataset.editionScan) return;
       layoutFrame = null;
       const availableWidth = stageContentWidth();
       const availableHeight = stageContentHeight();
@@ -494,7 +497,7 @@
         imageShell.hidden = false;
         empty.hidden = true;
         if (zoomControls) zoomControls.hidden = false;
-        if (label) label.textContent = pdfPreview
+        if (label && !panel.dataset.editionScan) label.textContent = pdfPreview
           ? `Page 1${pageCount ? ` of ${pageCount.toLocaleString()}` : ""}`
           : "Program scan";
         scheduleImageLayout();
@@ -526,6 +529,7 @@
     }
 
     panel.querySelectorAll("[data-scan-action]").forEach((button) => button.addEventListener("click", () => {
+      if (panel.dataset.editionScan) return;
       const action = button.dataset.scanAction;
       if (action === "zoom-in") scale = Math.min(3, scale + 0.2);
       if (action === "zoom-out") scale = Math.max(0.4, scale - 0.2);

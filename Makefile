@@ -7,6 +7,7 @@ COMPOSERS_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrm
 PEOPLE_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmWzRzMWzJjjU9kShRd4KU/gviz/tq?tqx=out:json&gid=1536272733&range=A:R&headers=1
 SOURCES_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmWzRzMWzJjjU9kShRd4KU/gviz/tq?tqx=out:json&gid=1344935347&range=A:G&headers=1
 EARLY_EDITIONS_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmWzRzMWzJjjU9kShRd4KU/gviz/tq?tqx=out:json&gid=327907017&range=A:N&headers=1
+EDITION_SCANS_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmWzRzMWzJjjU9kShRd4KU/gviz/tq?tqx=out:json&gid=1014966260&range=A:F&headers=1
 BIBLIOGRAPHY_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmWzRzMWzJjjU9kShRd4KU/gviz/tq?tqx=out:json&gid=1591477092&range=A:P&headers=1
 ARCHIVES_URL ?= https://docs.google.com/spreadsheets/d/1awiufcTMCv4TptNYQgDzyrmWzRzMWzJjjU9kShRd4KU/gviz/tq?tqx=out:json&gid=1929140918&range=A:I&headers=1
 
@@ -16,7 +17,8 @@ DATA_DIR := assets/data
 DATA_ZIP := assets/downloads/early-music-concerts-data.zip
 PROGRAM_BUILD_DIR ?= ../Concert-project-build
 PROGRAM_PYTHON ?= $(PROGRAM_BUILD_DIR)/.venv/bin/python
-PROGRAM_SOURCE_DIR ?= ../Documents/Concert-database-reference/New database/Concert Programs
+EDITION_SOURCE_DIR ?= ../Concert-database/Editions Scans
+PROGRAM_SOURCE_DIR ?= ../Concert-database/Concert Programs
 PROGRAM_PDF_MANIFEST ?= $(PROGRAM_SOURCE_DIR)/r2-upload-manifest.csv
 PROGRAM_PREVIEW_DIR := assets/images/program-previews
 PROGRAM_PREVIEW_DATA := assets/data/program-previews.json
@@ -25,7 +27,9 @@ PROGRAM_THUMBNAIL_QUALITY ?= 72
 CURL := curl --fail --location --compressed --retry 3 --retry-delay 2 --connect-timeout 20 --max-time 240
 PROGRAM_ASSETS = "$(PROGRAM_PYTHON)" "$(PROGRAM_BUILD_DIR)/tools/program_assets.py" --website "$(CURDIR)" --source-dir "$(PROGRAM_SOURCE_DIR)" --manifest "$(PROGRAM_PDF_MANIFEST)" --thumbnail-width "$(PROGRAM_THUMBNAIL_WIDTH)" --thumbnail-quality "$(PROGRAM_THUMBNAIL_QUALITY)"
 
-.PHONY: all data data-zip download normalize program-assets uploads assets-plan assets-audit previews build serve check clean clean-data
+EDITION_ASSETS = "$(PROGRAM_PYTHON)" "$(PROGRAM_BUILD_DIR)/tools/edition_assets.py" --website "$(CURDIR)" --source-dir "$(EDITION_SOURCE_DIR)"
+
+.PHONY: edition-assets all data data-zip download normalize program-assets uploads assets-plan assets-audit previews build serve check clean clean-data
 
 all: data
 	$(MAKE) program-assets
@@ -61,6 +65,10 @@ download:
 	@$(CURL) "$(EARLY_EDITIONS_URL)" --output "$(RAW_DIR)/editions.json.tmp"
 	@ruby -e 'text = File.read(ARGV.fetch(0)); abort "Early Editions download is not a JSON or Google Visualization response" unless text.lstrip.start_with?("[", "{", "/*O_o*/")' "$(RAW_DIR)/editions.json.tmp"
 	@mv "$(RAW_DIR)/editions.json.tmp" "$(RAW_DIR)/editions.json"
+	@echo "Downloading edition scans…"
+	@$(CURL) "$(EDITION_SCANS_URL)" --output "$(RAW_DIR)/edition-scans.json.tmp"
+	@ruby -e 'text = File.read(ARGV.fetch(0)); abort "Edition scans download is not a JSON or Google Visualization response" unless text.lstrip.start_with?("[", "{", "/*O_o*/")' "$(RAW_DIR)/edition-scans.json.tmp"
+	@mv "$(RAW_DIR)/edition-scans.json.tmp" "$(RAW_DIR)/edition-scans.json"
 	@echo "Downloading bibliography records…"
 	@$(CURL) "$(BIBLIOGRAPHY_URL)" --output "$(RAW_DIR)/bibliography.json.tmp"
 	@ruby -e 'text = File.read(ARGV.fetch(0)); abort "Bibliography download is not a JSON or Google Visualization response" unless text.lstrip.start_with?("[", "{", "/*O_o*/")' "$(RAW_DIR)/bibliography.json.tmp"
@@ -72,7 +80,7 @@ download:
 
 normalize:
 	@mkdir -p "$(DATA_DIR)"
-	@ruby scripts/normalize_data.rb "$(RAW_DIR)/concerts.json" "$(RAW_DIR)/programs.json" "$(or $(wildcard $(COMPOSERS_FEED)),$(RAW_DIR)/composers.json)" "$(RAW_DIR)/people.json" "$(RAW_DIR)/sources.json" "$(RAW_DIR)/editions.json" "$(RAW_DIR)/bibliography.json" "$(RAW_DIR)/archives.json" "$(DATA_DIR)"
+	@ruby scripts/normalize_data.rb "$(RAW_DIR)/concerts.json" "$(RAW_DIR)/programs.json" "$(or $(wildcard $(COMPOSERS_FEED)),$(RAW_DIR)/composers.json)" "$(RAW_DIR)/people.json" "$(RAW_DIR)/sources.json" "$(RAW_DIR)/editions.json" "$(RAW_DIR)/bibliography.json" "$(RAW_DIR)/archives.json" "$(RAW_DIR)/edition-scans.json" "$(DATA_DIR)"
 	$(MAKE) data-zip
 
 data-zip:
@@ -80,17 +88,23 @@ data-zip:
 
 program-assets:
 	$(PROGRAM_ASSETS)
+	$(MAKE) edition-assets
+
+edition-assets:
+	$(EDITION_ASSETS)
 
 uploads: program-assets
 
 assets-plan:
 	$(PROGRAM_ASSETS) --plan
+	$(EDITION_ASSETS) --plan
 
 assets-audit:
 	$(PROGRAM_ASSETS) --audit
 
 previews:
 	$(PROGRAM_ASSETS) --previews-only
+	$(EDITION_ASSETS) --previews-only
 
 build: data-zip
 	bundle exec jekyll build
@@ -99,8 +113,9 @@ serve: data-zip
 	bundle exec jekyll serve --livereload --port 7777
 
 check: data-zip
+	@ruby -rjson -e 'scans = JSON.parse(File.read(ARGV[0])); editions = JSON.parse(File.read(ARGV[1])).to_h { |row| [row["id"], row] }; programs = JSON.parse(File.read(ARGV[2])); ids = scans.map { |row| row["id"] }; missing = programs.flat_map { |row| row.fetch("edition_scan_ids", []) }.uniq - ids; abort "Unresolved edition scan IDs: #{missing.join(", ")}" unless missing.empty?; invalid = scans.reject { |row| !row["edition_id"] || editions.key?(row["edition_id"]) }; abort "Edition scans reference unknown editions" unless invalid.empty?; previews = JSON.parse(File.read(ARGV[3])).to_h { |row| [row["id"], row] }; scans.select { |row| row["suppress"] }.each { |row| abort "Suppressed scan still has public assets: #{row["id"]}" if row["scan_url"] || previews.key?(row["id"]) }; scans.reject { |row| row["suppress"] }.each { |row| preview = previews[row["id"]]; abort "Missing score pages for #{row["id"]}" unless preview && preview["pages"].is_a?(Array) && !preview["pages"].empty?; preview["pages"].each { |page| abort "Missing score image #{page["url"]}" unless page["url"].start_with?("/assets/images/edition-scans/") && File.size?(File.join(ARGV[4], page["url"].split("?").first.delete_prefix("/"))) } }; puts "All edition scan links and score pages resolve"' "$(DATA_DIR)/edition-scans.json" "$(DATA_DIR)/editions.json" "$(DATA_DIR)/programs.json" "$(DATA_DIR)/edition-scan-previews.json" "$(CURDIR)"
 	@ruby scripts/check_program_pages.rb "$(CURDIR)"
-	@ruby -rjson -e 'ARGV.each { |path| value = JSON.parse(File.read(path)); abort "#{path} is not an array" unless value.is_a?(Array); puts "#{path}: #{value.length} records" }' "$(DATA_DIR)/concerts.json" "$(DATA_DIR)/programs.json" "$(DATA_DIR)/composers.json" "$(DATA_DIR)/people.json" "$(DATA_DIR)/sources.json" "$(DATA_DIR)/editions.json" "$(DATA_DIR)/archives.json"
+	@ruby -rjson -e 'ARGV.each { |path| value = JSON.parse(File.read(path)); abort "#{path} is not an array" unless value.is_a?(Array); puts "#{path}: #{value.length} records" }' "$(DATA_DIR)/concerts.json" "$(DATA_DIR)/programs.json" "$(DATA_DIR)/composers.json" "$(DATA_DIR)/people.json" "$(DATA_DIR)/sources.json" "$(DATA_DIR)/editions.json" "$(DATA_DIR)/archives.json" "$(DATA_DIR)/edition-scans.json"
 	@ruby -rjson -e 'concerts = JSON.parse(File.read(ARGV.fetch(0))); errors = concerts.filter_map { |row| stem = row["id"]&.sub(/\ACON:/, "CON-"); expected = "https://programs.concertsdatabase.org/pdf/#{stem}.pdf" if row["image_permissions"] == "yes" && stem; actual = row["scan_url"]; protected = row["image_permissions"] == "yes" || !row.key?("image_url"); next if actual == expected && protected; "#{row["id"]}: permission=#{row["image_permissions"].inspect}, scan=#{actual.inspect}, expected=#{expected.inspect}" }; abort "Invalid program scan access:\n#{errors.join("\n")}" unless errors.empty?; puts "Program scan URLs respect image permissions"' "$(DATA_DIR)/concerts.json"
 	@ruby -rjson -rset -e 'concerts = JSON.parse(File.read(ARGV.fetch(0))); previews = JSON.parse(File.read(ARGV.fetch(2))); permissioned = concerts.filter_map { |row| row["id"] if row["image_permissions"] == "yes" }.to_set; valid = previews.filter_map { |row| row["id"] if row["page_count"].to_i.positive? && row["pixel_width"].to_i.positive? && row["pixel_height"].to_i.positive? && row["source_sha256"].to_s.match?(/\A[0-9a-f]{64}\z/) }.to_set; missing = permissioned - valid; extras = valid - permissioned; absent_files = permissioned.filter_map { |id| stem = id&.sub(/\ACON:/, "CON-"); id unless stem && File.size?(File.join(ARGV.fetch(1), "#{stem}.webp")) }; abort "Missing program preview records: #{missing.to_a.join(", ")}" unless missing.empty?; abort "Unexpected program preview records: #{extras.to_a.join(", ")}" unless extras.empty?; abort "Missing program preview files: #{absent_files.join(", ")}" unless absent_files.empty?; puts "All permissioned program scans have responsive previews"' "$(DATA_DIR)/concerts.json" "$(PROGRAM_PREVIEW_DIR)" "$(PROGRAM_PREVIEW_DATA)"
 	@ruby -rjson -e 'concerts = JSON.parse(File.read(ARGV.fetch(0))); previews = JSON.parse(File.read(ARGV.fetch(2))).to_h { |row| [row["id"], row] }; width = ARGV.fetch(3).to_i; permissioned = concerts.filter_map { |row| row["id"] if row["image_permissions"] == "yes" }; invalid = permissioned.filter_map { |id| stem = id&.sub(/\ACON:/, "CON-"); row = previews[id]; expected_prefix = "/assets/images/program-previews/#{stem}-thumb.webp?v="; valid = stem && row && row["thumbnail_url"].to_s.start_with?(expected_prefix) && row["thumbnail_render_width"].to_i == width && row["thumbnail_pixel_width"].to_i == width && row["thumbnail_pixel_height"].to_i.positive? && File.size?(File.join(ARGV.fetch(1), "#{stem}-thumb.webp")); id unless valid }; abort "Missing or invalid map thumbnails: #{invalid.join(", ")}" unless invalid.empty?; puts "All permissioned program scans have #{width}px map thumbnails"' "$(DATA_DIR)/concerts.json" "$(PROGRAM_PREVIEW_DIR)" "$(PROGRAM_PREVIEW_DATA)" "$(PROGRAM_THUMBNAIL_WIDTH)"
@@ -113,4 +128,4 @@ clean:
 	@rm -rf _site .jekyll-cache
 
 clean-data:
-	@rm -rf "$(DATA_ZIP)" "$(RAW_DIR)" "$(DATA_DIR)/concerts.json" "$(DATA_DIR)/programs.json" "$(DATA_DIR)/composers.json" "$(DATA_DIR)/people.json" "$(DATA_DIR)/sources.json" "$(DATA_DIR)/editions.json" "$(DATA_DIR)/archives.json"
+	@rm -rf "$(DATA_ZIP)" "$(RAW_DIR)" "$(DATA_DIR)/concerts.json" "$(DATA_DIR)/programs.json" "$(DATA_DIR)/composers.json" "$(DATA_DIR)/people.json" "$(DATA_DIR)/sources.json" "$(DATA_DIR)/editions.json" "$(DATA_DIR)/archives.json" "$(DATA_DIR)/edition-scans.json"
