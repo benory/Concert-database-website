@@ -5,6 +5,8 @@
       <a class="footer-email" href="mailto:{{ site.email }}">{{ site.email }}</a>
     </div>
     <div class="footer-right">
+      <a href="{{ '/data-access-and-reuse/' | relative_url }}"{% if page.url == '/data-access-and-reuse/' %} aria-current="page"{% endif %}>Data Access and Reuse</a>
+      <span class="footer-separator" aria-hidden="true">·</span>
       <a href="{{ site.github_url }}" target="_blank" rel="noopener noreferrer">Github</a>
     </div>
   </div>
