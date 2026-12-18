@@ -5,6 +5,7 @@ baseurl: ""
 email: concertsdatabase@gmail.com
 github_url: https://github.com/benory/EMCD-website
 timezone: Europe/Zurich
+google_analytics_id: "G-6800WTNQQ1"
 permalink: pretty
 markdown: kramdown
 exclude:

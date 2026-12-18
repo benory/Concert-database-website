@@ -1,0 +1,24 @@
+{% assign measurement_id = site.google_analytics_id | default: '' %}
+{% if measurement_id != '' %}
+<script>
+  (function () {
+    "use strict";
+    var measurementId = {{ measurement_id | jsonify }};
+    if (!/^G-[A-Z0-9]+$/.test(measurementId)
+        || !["concertsdatabase.org", "www.concertsdatabase.org"].includes(window.location.hostname)) return;
+
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+    window.gtag("js", new Date());
+    window.gtag("config", measurementId, {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+
+    var tag = document.createElement("script");
+    tag.async = true;
+    tag.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(measurementId);
+    document.head.appendChild(tag);
+  }());
+</script>
+{% endif %}
