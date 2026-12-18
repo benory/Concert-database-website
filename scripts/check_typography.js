@@ -28,6 +28,7 @@ const compactLabels = new Set([
   ".authority-links a, .authority-links > span",
   ".analysis-controls label, .metric-switcher legend",
   ".analysis-card figcaption span, .analysis-card-heading span",
+  ".analysis-chart-unit",
   ".analysis-card-actions > span",
   ".analysis-range-heading",
   ".metric-switcher button",

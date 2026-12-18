@@ -25,7 +25,7 @@ class Element {
   trigger(key) { this.events[key]?.(); }
 }
 
-const ids = ["edition-unit", "edition-count", "page", "year-chart", "ranking-chart", "place-table", "summary", "group", "place-filter", "ranking-more", "place-more",
+const ids = ["edition-count", "page", "year-chart", "ranking-chart", "place-table", "summary", "group", "place-filter", "ranking-more", "place-more",
   "ranking-visible-count", "place-visible-count", "start", "end", "date-output", "date-track", "date-reset", "first-year", "last-year",
   "ranking-title", "ranking-unit", "ranking-note", "activity-title", "country-filter", "place-title",
   "secondary-card", "places-panel", "performers-panel", "performers-title", "performers-unit", "performers-note",
@@ -313,14 +313,12 @@ async function main() {
       "Edition links return precisely the concerts counted by the analysis ranking");
   });
   assert.equal(get("edition-count").hidden, false);
-  assert.equal(get("ranking-unit").hidden, true);
-  assert.equal(get("edition-unit").hidden, false);
-  assert.equal(get("edition-unit").textContent, "Concerts");
+  assert.equal(get("ranking-unit").hidden, false);
+  assert.equal(get("ranking-unit").textContent, "Concerts");
   const performersBeforeEditionToggle = get("performers-chart").innerHTML;
   editionCounts[1].trigger("click");
   const perPieceEditions = A.ranking(database, database.concerts, "editions", "pieces");
   assert.equal(get("ranking-unit").textContent, "Pieces");
-  assert.equal(get("edition-unit").textContent, "Pieces");
   assert.match(get("ranking-chart").attributes["aria-label"], /ranked by pieces/);
   assert.match(get("ranking-note").textContent, /once per performed piece/);
   assert.match(persisted, /edition_count=pieces/);
@@ -344,7 +342,6 @@ async function main() {
   categories[0].trigger("click");
 
   assert.equal(get("edition-count").hidden, true);
-  assert.equal(get("edition-unit").hidden, true);
   assert.equal(get("ranking-unit").hidden, false);
   const allPerformers = A.ranking(database, database.concerts, "performers");
   const performerDetails = [...get("performers-chart").innerHTML.matchAll(/<div class="ranked-bar"[^>]*>(.*?)<span class="rank-track"/g)].map((match) => match[1]);

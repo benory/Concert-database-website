@@ -4392,13 +4392,15 @@ select.record-dialog-button { max-width: 100%; appearance: auto; color: var(--in
   box-shadow: 0 0.85px 2.55px rgb(20 46 71 / 8%);
 }
 
-.analysis-edition-unit {
+.analysis-chart-unit {
   display: block;
-  margin-bottom: 4px;
+  margin: 0 0 4px;
   color: var(--muted);
-  font-size: 14px;
+  font-size: 0.75rem;
+  font-weight: 400;
   line-height: 1.25;
   text-align: right;
+  white-space: nowrap;
 }
 
 .analysis-edition-count {

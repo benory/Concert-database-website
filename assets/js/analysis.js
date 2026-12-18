@@ -249,13 +249,6 @@
     if (panel === "ranking") {
       const countToggle = document.getElementById("analysis-edition-count");
       if (countToggle) countToggle.hidden = !editionsSelected;
-      const headingUnit = document.getElementById("analysis-ranking-unit");
-      if (headingUnit) headingUnit.hidden = editionsSelected;
-      const editionUnit = document.getElementById("analysis-edition-unit");
-      if (editionUnit) {
-        editionUnit.hidden = !editionsSelected;
-        editionUnit.textContent = perPiece ? "Pieces" : "Concerts";
-      }
     }
     const allRanked = Analysis.ranking(database, concerts, state.ranking, state.editionCount);
     const expanded = expandedRankings.has(state.ranking);
@@ -265,6 +258,8 @@
     const maximum = ranked[0]?.count || 1;
     DB.setText(`#analysis-${panel}-title`, `${type.title}${selectionSuffix(state)}`);
     DB.setText(`#analysis-${panel}-unit`, unit === "concerts" ? "Concerts" : unit === "pieces" ? "Pieces" : "Performed items");
+    const countUnit = document.getElementById(`analysis-${panel}-unit`);
+    if (countUnit) countUnit.hidden = !ranked.length;
     DB.setText(`#analysis-${panel}-note`, note);
     chart.setAttribute("role", ranked.length ? "list" : "status");
     chart.setAttribute("aria-label", `${ranked.length} of ${allRanked.length} ${type.label} ranked by ${unit}.`);
