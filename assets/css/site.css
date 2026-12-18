@@ -5196,15 +5196,22 @@ select.record-dialog-button { max-width: 100%; appearance: auto; color: var(--in
   }
 
   .featured-program-card {
-    grid-template-columns: minmax(153px, 42%) minmax(0, 1fr);
-    grid-template-rows: 1fr;
+    grid-template-columns: clamp(88px, 28vw, 120px) minmax(0, 1fr);
+    grid-template-rows: auto;
   }
 
   .featured-program-image {
-    height: 100%;
-    min-height: 187px;
+    height: auto;
+    min-height: 0;
+    aspect-ratio: auto;
+    padding: 6px;
     border-right: 0.85px solid var(--line);
     border-bottom: 0;
+  }
+
+  .featured-program-image img {
+    height: auto;
+    max-height: 160px;
   }
 
   .featured-program-copy {
@@ -5299,7 +5306,12 @@ select.record-dialog-button { max-width: 100%; appearance: auto; color: var(--in
   }
 
   .program-order-table {
-    min-width: 433.5px;
+    min-width: 0;
+  }
+
+  .program-order-table th:last-child,
+  .program-order-table td:last-child {
+    width: 44%;
   }
 
   .scan-stage {
@@ -5410,18 +5422,6 @@ select.record-dialog-button { max-width: 100%; appearance: auto; color: var(--in
     align-items: flex-start;
     flex-direction: column;
     gap: 5.1px;
-  }
-
-  .featured-program-card {
-    grid-template-columns: 1fr;
-    grid-template-rows: auto 1fr;
-  }
-
-  .featured-program-image {
-    height: auto;
-    min-height: 0;
-    border-right: 0;
-    border-bottom: 0.85px solid var(--line);
   }
 
   .concerts-toolbar {
