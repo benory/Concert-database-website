@@ -9768,6 +9768,66 @@
     "work_key": "cuckoo::com richard nicholson"
   },
   {
+    "piece_id": "CON:1931_06_25a_p01",
+    "concert_id": "CON:1931_06_25a",
+    "order": 1,
+    "work_name": "Altdeutsche gesellige Lieder",
+    "standardized_work_name": "Altdeutsche gesellige Lieder",
+    "composer_name": "Anonymous",
+    "composer_id": "COM:Anonymous",
+    "work_key": "altdeutsche gesellige lieder::com anonymous"
+  },
+  {
+    "piece_id": "CON:1931_06_25a_p02",
+    "concert_id": "CON:1931_06_25a",
+    "order": 2,
+    "work_name": "3 Altdeutsche Lieder",
+    "standardized_work_name": "3 Altdeutsche Lieder",
+    "composer_name": "Isaac Senfl",
+    "composer_id": "COM:Heinrich_Isaac; COM:Ludwig_Senfl",
+    "work_key": "3 altdeutsche lieder::com heinrich isaac com ludwig senfl"
+  },
+  {
+    "piece_id": "CON:1931_06_25a_p03",
+    "concert_id": "CON:1931_06_25a",
+    "order": 3,
+    "work_name": "Chormadrigale",
+    "standardized_work_name": "Chormadrigale",
+    "composer_name": "Claudio Monteverdi",
+    "composer_id": "COM:Claudio_Monteverdi",
+    "work_key": "chormadrigale::com claudio monteverdi"
+  },
+  {
+    "piece_id": "CON:1931_06_25a_p04",
+    "concert_id": "CON:1931_06_25a",
+    "order": 4,
+    "work_name": "Klagegesang der Arianna",
+    "standardized_work_name": "Klagegesang der Arianna",
+    "composer_name": "Claudio Monteverdi",
+    "composer_id": "COM:Claudio_Monteverdi",
+    "work_key": "klagegesang der arianna::com claudio monteverdi"
+  },
+  {
+    "piece_id": "CON:1931_06_25a_p05",
+    "concert_id": "CON:1931_06_25a",
+    "order": 5,
+    "work_name": "Combattimento di Tancredi e Clorinda",
+    "standardized_work_name": "Combattimento di Tancredi e Clorinda",
+    "composer_name": "Claudio Monteverdi",
+    "composer_id": "COM:Claudio_Monteverdi",
+    "work_key": "combattimento di tancredi e clorinda::com claudio monteverdi"
+  },
+  {
+    "piece_id": "CON:1931_06_25a_p06",
+    "concert_id": "CON:1931_06_25a",
+    "order": 6,
+    "work_name": "Heitere Chöre",
+    "standardized_work_name": "Heitere Chöre",
+    "composer_name": "Orlando di Lasso",
+    "composer_id": "COM:Orlando_di_Lasso",
+    "work_key": "heitere chore::com orlando di lasso"
+  },
+  {
     "piece_id": "CON:1931_10_04a_p01",
     "concert_id": "CON:1931_10_04a",
     "order": 1,

@@ -4146,6 +4146,29 @@
     "source_sha256": "b6ac5356baff11905802b1131663f95ab9909ebd9035804da61f7954877b1673"
   },
   {
+    "id": "CON:1931_06_25a",
+    "preview_url": "/assets/images/program-previews/CON-1931_06_25a.webp?v=8c9be2b82aa6",
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/program-previews/CON-1931_06_25a.webp?v=8c9be2b82aa6",
+        "pixel_width": 1800,
+        "pixel_height": 2326
+      }
+    ],
+    "thumbnail_url": "/assets/images/program-previews/CON-1931_06_25a-thumb.webp?v=8c9be2b8w320q72",
+    "source_url": "https://programs.concertsdatabase.org/pdf/CON-1931_06_25a.pdf",
+    "page_count": 1,
+    "render_width": 1800,
+    "pixel_width": 1800,
+    "pixel_height": 2326,
+    "thumbnail_render_width": 320,
+    "thumbnail_quality": 72,
+    "thumbnail_pixel_width": 320,
+    "thumbnail_pixel_height": 414,
+    "source_sha256": "8c9be2b82aa60ce5b0a6f69d723287b2586034a54d4252cfb7bb1434b06dde01"
+  },
+  {
     "id": "CON:1931_10_04a",
     "preview_url": "/assets/images/program-previews/CON-1931_10_04a.webp?v=051a76b5e933",
     "pages": [

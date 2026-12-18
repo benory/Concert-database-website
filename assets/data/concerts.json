@@ -3983,6 +3983,31 @@
     "date_modified": "2025-1-29"
   },
   {
+    "id": "CON:1931_06_25a",
+    "title": "Chorkonzert des Münchener Domchor",
+    "year": 1931,
+    "month": 6,
+    "day": 25,
+    "date": "25 June 1931",
+    "ensemble": "Münchener Kammermusikfest für Alte Musik",
+    "city": "Munich",
+    "country": "Germany",
+    "google_maps_url": "https://maps.app.goo.gl/FmP5zt3bNKeNziLo7",
+    "latitude": 48.135180321159524,
+    "longitude": 11.583667344513128,
+    "introduction": [],
+    "direction": [],
+    "performers": [],
+    "archive_ids": [
+      "ARC:DE_SA_Munchen"
+    ],
+    "signature": "DE-1992-KULA-0081",
+    "image_permissions": "yes",
+    "image_source": "ARC:DE_SA_Munchen",
+    "scan_url": "https://programs.concertsdatabase.org/pdf/CON-1931_06_25a.pdf",
+    "date_added": "2026-12-18"
+  },
+  {
     "id": "CON:1931_10_04a",
     "title": "Musik des Mittelalters",
     "year": 1931,
