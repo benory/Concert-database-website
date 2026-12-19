@@ -1411,7 +1411,10 @@
     "composer_name": "Anonymous",
     "composer_id": "COM:Anonymous",
     "edition": "EDN:Aubry_1908",
-    "edition_pages": "No. 53",
+    "edition_pages": "no. 53, pp. 2:113–14",
+    "edition_scan_ids": [
+      "SCN:Aubry_1908_2_113–14"
+    ],
     "work_key": "jolietement mi tient li mal d amer ja ne m en departirai d amer au cuer ai un mal::com anonymous"
   },
   {
@@ -1458,7 +1461,10 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
     "edition": "EDN:Aubry_1908",
-    "edition_pages": "No. 105",
+    "edition_pages": "no. 105, pp. 2:226–27",
+    "edition_scan_ids": [
+      "SCN:Aubry_1908_2_226–27"
+    ],
     "work_key": "in seculum viellatoris::com anonymous"
   },
   {
@@ -1858,7 +1864,10 @@
     "source_id": "SRC:Bamberg_115",
     "folios": "fol. 3v",
     "edition": "EDN:Aubry_1908",
-    "edition_pages": "Nr. 5",
+    "edition_pages": "no. 5, pp. 2:12–13",
+    "edition_scan_ids": [
+      "SCN:Aubry_1908_2_12–13"
+    ],
     "work_key": "alma redemptoris mater::com anonymous"
   },
   {
@@ -1872,7 +1881,10 @@
     "source_id": "SRC:Bamberg_115",
     "folios": "fols. 48v–49r",
     "edition": "EDN:Aubry_1908",
-    "edition_pages": "Nr. 75",
+    "edition_pages": "no. 75, pp. 2:168–69",
+    "edition_scan_ids": [
+      "SCN:Aubry_1908_2_168–69"
+    ],
     "work_key": "o maria maris stella::com anonymous"
   },
   {
@@ -1914,7 +1926,10 @@
     "source_id": "SRC:Bamberg_115",
     "folios": "fols. 31v–32r",
     "edition": "EDN:Aubry_1908",
-    "edition_pages": "Nr. 53",
+    "edition_pages": "no. 53, pp. 2:113–14",
+    "edition_scan_ids": [
+      "SCN:Aubry_1908_2_113–14"
+    ],
     "work_key": "je ne m en departirai d amer::com anonymous"
   },
   {
@@ -1927,7 +1942,10 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
     "edition": "EDN:Aubry_1908",
-    "edition_pages": "Nr. 37",
+    "edition_pages": "no. 37, pp. 2:74–75",
+    "edition_scan_ids": [
+      "SCN:Aubry_1908_2_74–75"
+    ],
     "work_key": "homo miserabilis tu nunquam es stabilis::com anonymous"
   },
   {
@@ -2722,7 +2740,10 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
     "edition": "EDN:Aubry_1908",
-    "edition_pages": "No. 5",
+    "edition_pages": "no. 5, pp. 2:12–13",
+    "edition_scan_ids": [
+      "SCN:Aubry_1908_2_12–13"
+    ],
     "work_key": "alma redemptoris mater::com anonymous"
   },
   {
@@ -2735,7 +2756,10 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
     "edition": "EDN:Aubry_1908",
-    "edition_pages": "No. 75",
+    "edition_pages": "no. 75, pp. 2:168–69",
+    "edition_scan_ids": [
+      "SCN:Aubry_1908_2_168–69"
+    ],
     "work_key": "o maria maris stella::com anonymous"
   },
   {
@@ -2940,6 +2964,9 @@
     "source_id": "SRC:Trent_1376",
     "edition": "EDN:Adler_Koller_1900",
     "edition_pages": "pp. 269–70",
+    "edition_scan_ids": [
+      "SCN:Adler_Koller_1900_269–70"
+    ],
     "work_key": "sendliche pein hat mich verwundt::com anonymous"
   },
   {
@@ -3043,6 +3070,9 @@
     "source_id": "SRC:Trent_1376",
     "edition": "EDN:Adler_Koller_1900",
     "edition_pages": "pp. 178–83",
+    "edition_scan_ids": [
+      "SCN:Adler_Koller_1900_178–83"
+    ],
     "work_key": "salve regina::com guillaume du fay"
   },
   {
@@ -3395,6 +3425,10 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
     "edition": "EDN:Aubry_1908",
+    "edition_pages": "no. 37, pp. 2:74–75",
+    "edition_scan_ids": [
+      "SCN:Aubry_1908_2_74–75"
+    ],
     "work_key": "homo luge homo miserabilis brumans est mors::com anonymous"
   },
   {
@@ -3549,7 +3583,10 @@
     "source_id": "SRC:Trent_1376; SRC:Munich_3154",
     "folios": "fol. 86b;",
     "edition": "EDN:Adler_Koller_1900",
-    "edition_pages": "178 ff.",
+    "edition_pages": "pp. 178–83",
+    "edition_scan_ids": [
+      "SCN:Adler_Koller_1900_178–83"
+    ],
     "work_key": "salve regina::com guillaume du fay"
   },
   {
@@ -3783,7 +3820,7 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
     "edition": "EDN:Aubry_1908",
-    "edition_pages": "no. 8, p. 2:19.",
+    "edition_pages": "no. 8, p. 2:19",
     "edition_scan_ids": [
       "SCN:Aubry_1908_2_19"
     ],
@@ -3982,7 +4019,7 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
     "edition": "EDN:Aubry_1908",
-    "edition_pages": "no. 8, p. 2:19.",
+    "edition_pages": "no. 8, p. 2:19",
     "edition_scan_ids": [
       "SCN:Aubry_1908_2_19"
     ],
@@ -4080,6 +4117,9 @@
     "source_id": "SRC:Trent_1376",
     "edition": "EDN:Adler_Koller_1900",
     "edition_pages": "pp. 178–83",
+    "edition_scan_ids": [
+      "SCN:Adler_Koller_1900_178–83"
+    ],
     "work_key": "salve regina::com guillaume du fay"
   },
   {
@@ -5574,7 +5614,10 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
     "edition": "EDN:Aubry_1908",
-    "edition_pages": "No. 30",
+    "edition_pages": "no. 30, pp. 2:60–61",
+    "edition_scan_ids": [
+      "SCN:Aubry_1908_2_60–61"
+    ],
     "work_key": "psallat chorus eximie pater aptatur::com anonymous"
   },
   {
@@ -5601,7 +5644,10 @@
     "composer_id": "COM:Anonymous",
     "source_id": "SRC:Bamberg_115",
     "edition": "EDN:Aubry_1908",
-    "edition_pages": "No. 105",
+    "edition_pages": "no. 105, pp. 2:226–27",
+    "edition_scan_ids": [
+      "SCN:Aubry_1908_2_226–27"
+    ],
     "work_key": "in seculum viellatoris::com anonymous"
   },
   {
@@ -5689,7 +5735,10 @@
     "source_id": "SRC:Trent_1376",
     "folios": "fol. 349b",
     "edition": "EDN:Adler_Koller_1900",
-    "edition_pages": "VII/1, p. 178",
+    "edition_pages": "pp. 178–83",
+    "edition_scan_ids": [
+      "SCN:Adler_Koller_1900_178–83"
+    ],
     "work_key": "salve regina::com guillaume du fay"
   },
   {

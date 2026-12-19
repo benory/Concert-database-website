@@ -112,6 +112,30 @@
     "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Aubry_1908_2_111-12.pdf"
   },
   {
+    "id": "SCN:Aubry_1908_2_113–14",
+    "edition_id": "EDN:Aubry_1908",
+    "composer_name": "Anonymous",
+    "title": "Au cuer ai un mal / Ja ne m'en departirai / Jolietement mi tient",
+    "printed_pages": "vol. 2, pp. 113–14",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Aubry_1908_2_113-14.pdf"
+  },
+  {
+    "id": "SCN:Aubry_1908_2_12–13",
+    "edition_id": "EDN:Aubry_1908",
+    "composer_name": "Anonymous",
+    "title": "Ave regina celorum / Alma redemptoris mater",
+    "printed_pages": "vol. 2, pp. 12–13",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Aubry_1908_2_12-13.pdf"
+  },
+  {
+    "id": "SCN:Aubry_1908_2_168–69",
+    "edition_id": "EDN:Aubry_1908",
+    "composer_name": "Anonymous",
+    "title": "O Maria, virgo davitica / O Maria, maris stella / Misit Dominus",
+    "printed_pages": "vol. 2, pp. 168–69",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Aubry_1908_2_168-69.pdf"
+  },
+  {
     "id": "SCN:Aubry_1908_2_19",
     "edition_id": "EDN:Aubry_1908",
     "composer_name": "Anonymous",
@@ -128,12 +152,36 @@
     "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Aubry_1908_2_220.pdf"
   },
   {
+    "id": "SCN:Aubry_1908_2_226–27",
+    "edition_id": "EDN:Aubry_1908",
+    "composer_name": "Anonymous",
+    "title": "In seculum viellatoris",
+    "printed_pages": "vol. 2, pp. 226–27",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Aubry_1908_2_226-27.pdf"
+  },
+  {
+    "id": "SCN:Aubry_1908_2_60–61",
+    "edition_id": "EDN:Aubry_1908",
+    "composer_name": "Anonymous",
+    "title": "Psallat chorus in novo / Eximie pater / Aptatur",
+    "printed_pages": "vol. 2, pp. 60–61",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Aubry_1908_2_60-61.pdf"
+  },
+  {
     "id": "SCN:Aubry_1908_2_63–65",
     "edition_id": "EDN:Aubry_1908",
     "composer_name": "Anonymous",
-    "title": "Or voi je/Eximium",
+    "title": "Or voi je / Eximium",
     "printed_pages": "vol. 2, pp. 63–65",
     "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Aubry_1908_2_63-65.pdf"
+  },
+  {
+    "id": "SCN:Aubry_1908_2_74–75",
+    "edition_id": "EDN:Aubry_1908",
+    "composer_name": "Anonymous",
+    "title": "Homo, luge! / Homo miserabilis / Brumans est mors",
+    "printed_pages": "vol. 2, pp. 74–75",
+    "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Aubry_1908_2_74-75.pdf"
   },
   {
     "id": "SCN:Byrd_1920_166–77",
@@ -147,7 +195,7 @@
     "id": "SCN:Byrd_1922_21–29",
     "edition_id": "EDN:Byrd_1922",
     "composer_name": "William Byrd",
-    "title": "Sanctus, Benedictus and Agnus Dei from Mass for Three Voices",
+    "title": "Mass for Three Voices, Sanctus, Benedictus and Agnus Dei",
     "printed_pages": "21–29",
     "scan_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Byrd_1922_21-29.pdf"
   },

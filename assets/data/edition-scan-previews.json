@@ -380,6 +380,72 @@
     ]
   },
   {
+    "id": "SCN:Aubry_1908_2_113–14",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Aubry_1908_2_113-14.pdf",
+    "source_sha256": "89e0b16fd4831e3c476ef3b1be41d816e09f07007c820cd41222e2847a4c885c",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 2,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/89e0b16fd4831e3c476e-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2481
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/89e0b16fd4831e3c476e-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2422
+      }
+    ]
+  },
+  {
+    "id": "SCN:Aubry_1908_2_12–13",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Aubry_1908_2_12-13.pdf",
+    "source_sha256": "6609a6af4c4b4ad17b52566fa6f45adf3913c0394ddf9d2f2e3d61d86e62574c",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 2,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/6609a6af4c4b4ad17b52-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2474
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/6609a6af4c4b4ad17b52-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2458
+      }
+    ]
+  },
+  {
+    "id": "SCN:Aubry_1908_2_168–69",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Aubry_1908_2_168-69.pdf",
+    "source_sha256": "adc40263e336f3e4dd33694fde881da0cce6a03f31713801d6826a33c05ebc99",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 2,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/adc40263e336f3e4dd33-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2469
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/adc40263e336f3e4dd33-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2492
+      }
+    ]
+  },
+  {
     "id": "SCN:Aubry_1908_2_19",
     "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Aubry_1908_2_19.pdf",
     "source_sha256": "855a6dd0b9ef1518f23417eca6e5623ac8e893fa74d416a1a23d49a3a9ebc632",
@@ -412,6 +478,50 @@
     ]
   },
   {
+    "id": "SCN:Aubry_1908_2_226–27",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Aubry_1908_2_226-27.pdf",
+    "source_sha256": "346045a9e6b5739f25b4101791707ce26b341900da735f38841cd18dc51deba3",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 2,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/346045a9e6b5739f25b4-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2166
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/346045a9e6b5739f25b4-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2446
+      }
+    ]
+  },
+  {
+    "id": "SCN:Aubry_1908_2_60–61",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Aubry_1908_2_60-61.pdf",
+    "source_sha256": "c1d25d72f70755ca0b4e5acd2acbb2c108f24271b2e9321fb4262264969d7e7d",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 2,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/c1d25d72f70755ca0b4e-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2299
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/c1d25d72f70755ca0b4e-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2442
+      }
+    ]
+  },
+  {
     "id": "SCN:Aubry_1908_2_63–65",
     "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Aubry_1908_2_63-65.pdf",
     "source_sha256": "169e4d391c1e465ee0300bc477a6193b3f785294bcb2cb0b635b3463fb74df4f",
@@ -436,6 +546,28 @@
         "url": "/assets/images/edition-scans/169e4d391c1e465ee030-w2000q85/page-003.webp",
         "pixel_width": 2000,
         "pixel_height": 2453
+      }
+    ]
+  },
+  {
+    "id": "SCN:Aubry_1908_2_74–75",
+    "source_url": "https://programs.concertsdatabase.org/edition-scans/pdf/SCN-Aubry_1908_2_74-75.pdf",
+    "source_sha256": "f4b1874f13d32586c083324cbef32d979a9cc01eacd40070058cb9bb3bbebab0",
+    "render_width": 2000,
+    "quality": 85,
+    "page_count": 2,
+    "pages": [
+      {
+        "page": 1,
+        "url": "/assets/images/edition-scans/f4b1874f13d32586c083-w2000q85/page-001.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2453
+      },
+      {
+        "page": 2,
+        "url": "/assets/images/edition-scans/f4b1874f13d32586c083-w2000q85/page-002.webp",
+        "pixel_width": 2000,
+        "pixel_height": 2501
       }
     ]
   },
